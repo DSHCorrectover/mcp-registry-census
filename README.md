@@ -57,3 +57,11 @@ Weekly census update per the 2026-11-24 government registration commitment (upda
 Honest status note: the T+7 (2026-12-01) full endpoint re-judgment diff was planned but not completed (tool `census-t7-delta.py` exists; artifacts were not produced). The full 6,423-endpoint re-judgment is scheduled in the next weekly window; this T22 snapshot does not claim full-universe re-coverage.
 
 All new artifacts are SHA-256 pinned in `MANIFEST.sha256`. `verify.py` ALL PASS.
+
+## T22 full endpoint re-judgment — 2026-12-08 (T0+14d)
+
+Full-universe delta completed today (closes the honest gap noted above):
+- 6,423 endpoints (b2-b8, endpoint-level; b1 aggregate exception per methodology) re-judged with the unchanged v1 five-class schema, zero-injection methodology unchanged.
+- `results/delta-t22-20261208.json` + `results/verdicts-t0-t22-20261208.jsonl`: 1,398 verdict changes vs T0 (21.8% over 14 days); added=0, removed=0 (same-universe panel).
+- Shards: `shards/t22full-b{2..8}-shard-part*.json` (257 parts, 25 endpoints each), reproducible via `tools/b4runner-x32.py` (32-thread b4runner variant) and `tools/t22full-chain.sh`.
+- All artifacts SHA-256 pinned in MANIFEST.sha256; verify.py ALL PASS.
