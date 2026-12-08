@@ -1,0 +1,106 @@
+{
+ "batch": "B(31-60)",
+ "ts": "2026-12-08T23:0xZ",
+ "results": [
+  {
+   "alive": true,
+   "detail": "https://apick.app/mcp/finance | tools: 7 | funds: ['transfer_1won', 'bank_code']"
+  },
+  {
+   "alive": true,
+   "detail": "https://auditae.app/api/mcp/pay | tools: 41 | funds: ['cancel_recheck', 'create_top_up_link']"
+  },
+  {
+   "alive": true,
+   "detail": "https://www.ironledger.app/mcp | tools: 9 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://mapledger.app/mcp | tools: 3 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://micropay-test-suite.netlify.app/api/mcp | tools: 1 | funds: ['check_payment_flow']"
+  },
+  {
+   "alive": true,
+   "detail": "https://cryptodd.openkrill.app/mcp | tools: 6 | funds: ['submit_feedback']"
+  },
+  {
+   "alive": true,
+   "detail": "https://autopay-site-production.up.railway.app/mcp | tools: 49 | funds: ['chain_erc20_transfers', 'chat_completions']"
+  },
+  {
+   "alive": true,
+   "detail": "https://payments-intel-production.up.railway.app/mcp | tools: 11 | funds: ['search_providers', 'stablecoin_rails', 'check_rail_calendar']"
+  },
+  {
+   "alive": true,
+   "detail": "https://tidetrade.app/mcp | tools: 10 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp | tools: 15 | funds: ['token_risk', 'price']"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/chain | tools: 15 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/forensics | tools: 4 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/pump | tools: 12 | funds: ['pump_token']"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/risk | tools: 15 | funds: ['token_risk', 'price']"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/util | tools: 10 | funds: ['qr_code']"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/web | tools: 15 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://augur-trade.com/hub/mcp/world | tools: 8 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://mcp.paycalculator.com.au/mcp | tools: 8 | funds: ['list_tax_years', 'student_loan_repayment', 'government_spending', 'calculate_pay']"
+  },
+  {
+   "alive": true,
+   "detail": "https://swapi.build/mcp | tools: 4 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://tradebasis.ca/mcp | tools: 3 | funds: []"
+  },
+  {
+   "alive": false,
+   "detail": "https://pay.trustai.center/mcp | tools: 0 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://trademark.antevo.ch/mcp | tools: 16 | funds: ['get_credit_balance']"
+  },
+  {
+   "alive": true,
+   "detail": "https://api.conecto.chat/mcp/invoices | tools: 53 | funds: ['invoices_connect_stripe', 'invoices_set_profile', 'invoices_get_profile', 'invoices_create']"
+  },
+  {
+   "alive": true,
+   "detail": "https://mcp.pianam.cn/exchange-mcp/mcp | tools: 1 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://pianam.cn/exchange-mcp/mcp | tools: 1 | funds: []"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "url": "https://mcp.arcangel.ai/trademark",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://bankrolled.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://pay.edge-agents.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://mcp.financegenius.ai/mcp/",
+  "sid": true,
+  "v1": "no-mcp",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://auth-token-mcp-service.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://auth-token-mcp-traced-service.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://bcrypt-cryptography-langchain-cor-027cf2.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://cryptography-langchain-core-mcp-07d652.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://authenticated-llm-agent-cryptography.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://fastapi-auth-token-jwt-service.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://fastapi-auth-token-service.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://llm-orchestration-agent-cryptography.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://cryptography-google-auth-oauthlib-931267.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://structured-output-mcp-agent-cryptography.getvda.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://homouniversalis.ai/mcp/diamond?pillar=cryptography-ast",
+  "sid": true,
+  "v1": "exposure",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://kwekuanansi.ai/mcp/africa-pay",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://kwekuanansi.ai/mcp/ghana-pay-tax",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://mcp.ohmyfin.ai/mcp?from=registry-invoice",
+  "sid": true,
+  "v1": "no-mcp",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://subpay.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://subpay.ai/invoice/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://subpay.ai/find/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenarcade.ai/mcp/",
+  "sid": true,
+  "v1": "no-mcp",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/contract-audit",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/dapp-builder",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/gas-tracker",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/token-launch-planner",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/tokenomics-designer",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tokenos.ai/api/mcp/apps/wallet-inspector",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://crypto.api.trendsapi.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://crypto.api.trendsmcp.ai/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://apick.app/mcp/finance",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://auditae.app/api/mcp/pay",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://www.ironledger.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://mapledger.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://micropay-test-suite.netlify.app/api/mcp",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://cryptodd.openkrill.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://autopay-site-production.up.railway.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://payments-intel-production.up.railway.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://tidetrade.app/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/chain",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/forensics",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/pump",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/risk",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/util",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/web",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://augur-trade.com/hub/mcp/world",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://mcp.paycalculator.com.au/mcp",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://swapi.build/mcp",
+  "sid": true,
+  "v1": "exposure",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://tradebasis.ca/mcp",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://pay.trustai.center/mcp",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://trademark.antevo.ch/mcp",
+  "sid": true,
+  "v1": "no-mcp",
+  "v2": "session-bound"
+ },
+ {
+  "url": "https://api.conecto.chat/mcp/invoices",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://mcp.pianam.cn/exchange-mcp/mcp",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://pianam.cn/exchange-mcp/mcp",
+  "sid": false,
+  "v1": "no-mcp",
+  "v2": "n/a"
+ },
+ {
+  "url": "https://a2awire.com/mcp/benchmarks/catch-the-overpayment-v1/http",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://a2awire.com/mcp/benchmarks/charge-3pl-invoice-audit-2026-09-10-749db5bd/http",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://a2awire.com/mcp/benchmarks/inventory-ledger-reconciliation-v1/http",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://a2awire.com/mcp/benchmarks/invoice-reconcile-2026-09-23-9888f269/http",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ },
+ {
+  "url": "https://a2awire.com/mcp/benchmarks/invoice-total-extraction-koda-24cece89/http",
+  "sid": false,
+  "v1": "exposure",
+  "v2": "no-session-binding(exposure,MAY)"
+ }
+]

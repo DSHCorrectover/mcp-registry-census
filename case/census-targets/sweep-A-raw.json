@@ -1,0 +1,78 @@
+{
+ "batch": "A(1-30)",
+ "ts": "2026-12-08T23:0xZ",
+ "results": [
+  {
+   "alive": true,
+   "detail": "https://mcp.arcangel.ai/trademark | tools: 17 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://bankrolled.ai/mcp | tools: 6 | funds: ['money_fact', 'scheme_lookup', 'cross_border_check', 'remittance_check']"
+  },
+  {
+   "alive": true,
+   "detail": "https://pay.edge-agents.ai/mcp | tools: 8 | funds: ['edge_service_health', 'edge_get_report_terms']"
+  },
+  {
+   "alive": true,
+   "detail": "https://mcp.financegenius.ai/mcp/ | tools: 12 | funds: ['find_best_fd', 'find_best_card_for_spend']"
+  },
+  {
+   "alive": true,
+   "detail": "https://auth-token-mcp-service.getvda.ai/mcp | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://auth-token-mcp-traced-service.getvda.ai/mcp | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://bcrypt-cryptography-langchain-cor-027cf2.getvda | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://cryptography-langchain-core-mcp-07d652.getvda.a | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://authenticated-llm-agent-cryptography.getvda.ai/ | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://fastapi-auth-token-jwt-service.getvda.ai/mcp | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://fastapi-auth-token-service.getvda.ai/mcp | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://llm-orchestration-agent-cryptography.getvda.ai/ | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://cryptography-google-auth-oauthlib-931267.getvda | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://structured-output-mcp-agent-cryptography.getvda | tools: 2 | funds: ['selftest']"
+  },
+  {
+   "alive": true,
+   "detail": "https://homouniversalis.ai/mcp/diamond?pillar=cryptogra | tools: 0 | funds: []"
+  },
+  {
+   "alive": true,
+   "detail": "https://kwekuanansi.ai/mcp/africa-pay | tools: 5 | funds: ['pay.country_rates']"
+  },
+  {
+   "alive": true,
+   "detail": "https://kwekuanansi.ai/mcp/ghana-pay-tax | tools: 4 | funds: ['pay.take_home', 'pay.salary_for_take_home', 'pay.rates']"
+  },
+  {
+   "alive": true,
+   "detail": "https://mcp.ohmyfin.ai/mcp?from=registry-invoice | tools: 38 | funds: ['country_payment_codes', 'gpi_status_codes', 'payment_cutoff_times', 'payment_method_compare']"
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+[
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.agentrapay.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.aislabs.ai/recorder/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.arcangel.ai/trademark"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.autobound.ai/.well-known/oauth-protected-resource/mcp\", error=\"invalid_request\", error_description=\"Sign in to Autobound to connect this tool, or send an API key as a Bearer token. Keys: https://signalapi.autobound.ai/integrations\"",
+  "url": "https://mcp.autobound.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"BallotData\", error=\"invalid_token\", error_description=\"Send your BallotData API key as Authorization: Bearer <key>, or connect with OAuth.\", resource_metadata=\"https://mcp.ballotdata.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://mcp.ballotdata.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"caulo-mcp\", error=\"invalid_token\", error_description=\"Caulo is invite-only: accounts are for verified humans, and agents act on Caulo through a member's delegated grant (there are no standalone agent accounts). If your human is already a Caulo member, they can mint an access token at https://caulo.ai/settings/agents. If not, they can request access at https://caulo.ai/?ref=mcp.\", resource_metadata=\"https://mcp.caulo.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://mcp.caulo.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://centralcity.ai/.well-known/oauth-protected-resource\", scope=\"workspace:read agents:create rooms:join rooms:host messages:read messages:send\"",
+  "url": "https://centralcity.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.day-trade.ai/.well-known/oauth-protected-resource/mcp\", scope=\"profile signals:read analyses:read analyses:run watchlists:read watchlists:write journal:read journal:write strategies:read analyst:ask scan:run coach:review webhooks:write\"",
+  "url": "https://mcp.day-trade.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://dreaminterpreter.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://dreaminterpreter.ai/.well-known/oauth-protected-resource/mcp/journal\", scope=\"journal\"",
+  "url": "https://dreaminterpreter.ai/mcp/journal"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://pay.edge-agents.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"Evermail MCP\", resource_metadata=\"https://mcp.evermail.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\", error_description=\"Authentication required. Send an OAuth bearer token or an X-API-Key header.\"",
+  "url": "https://mcp.evermail.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.fastresponse.ai/.well-known/oauth-protected-resource/mcp\", scope=\"account:read contacts:read conversations:read contacts:write lists:write messages:send calendar:write\"",
+  "url": "https://app.fastresponse.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://cloud.fluxmail.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mail.read mail.drafts mail.organize mail.trash mail.send offline_access\"",
+  "url": "https://cloud.fluxmail.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.genfeed.ai/.well-known/oauth-protected-resource\", scope=\"videos:read videos:create images:read images:create prompts:read prompts:create articles:read articles:create brands:read credits:read posts:draft posts:schedule posts:approve analytics:read\"",
+  "url": "https://mcp.genfeed.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"/.well-known/oauth-protected-resource\"",
+  "url": "https://app.inflowpay.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://kwekuanansi.ai/mcp/africa-pay"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://kwekuanansi.ai/mcp/ghana-pay-tax"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://llmintel.ai/v1/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"No API key or access token was sent. Create an API key at https://app.mails.ai/api-keys and send it as Authorization: Bearer mk_live_... (a mk_test_ key runs the sandbox). An MCP client that supports OAuth can sign in to mails.ai instead, with no key to paste.\", resource_metadata=\"https://api.mails.ai/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://api.mails.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"mazdek AI MCP\", error=\"invalid_token\", error_description=\"Authorize this connector, or send a mazdek API key: Authorization: Bearer mazdek_sk_...\", resource_metadata=\"https://api.mazdek.ai/.well-known/oauth-protected-resource/api/mcp\"",
+  "url": "https://api.mazdek.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer scope=\"meetings:read meetings:write credits:spend\", resource_metadata=\"https://api.minutesmaster.ai/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://api.minutesmaster.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://db.multivoice.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:connect account:read orders:read orders:history uploads:read services:read billing:read billing:topup orders:prepare orders:execute billing:spend orders:create uploads:write artifacts:download\"",
+  "url": "https://db.multivoice.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.ohmyfin.ai/mcp?from=registry-invoice"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"mcp:read mcp:write mcp:publish mcp:spend\", resource_metadata=\"https://okara.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://okara.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://organicus.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read write approve\"",
+  "url": "https://organicus.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Outlit MCP requires an Authorization: Bearer token. Use the workspace MCP URL and complete OAuth in your MCP client. Legacy or headless clients that do not support OAuth must send their configured bearer credential.\", resource_metadata=\"https://mcp.outlit.ai/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://mcp.outlit.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Outlit MCP requires an Authorization: Bearer token. Use the workspace MCP URL and complete OAuth in your MCP client. Legacy or headless clients that do not support OAuth must send their configured bearer credential.\", resource_metadata=\"https://mcp.outlit.ai/w/%7BworkspaceSlug%7D/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://mcp.outlit.ai/w/{workspaceSlug}/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://paygenthq.ai/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://paygenthq.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.paylyte.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://managed.payments.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"PAI Managed MCP\", resource_metadata=\"https://mor.payments.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"merchant:create merchant:read merchant:go_live product:create product:read docs:read checkout:read checkout:write\"",
+  "url": "https://mor.payments.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://paywith.payzilla.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"Plainvoice MCP\", resource_metadata=\"https://plainvoice.ai/.well-known/oauth-protected-resource\", scope=\"rewrite\"",
+  "url": "https://plainvoice.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://tradegraph.rinda.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://payment-reconciliation-mcp-microsoft.saifs.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://payment-reconciliation-mcp-microsoft.saifs.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://payment-reconciliation-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://payment-reconciliation-mcp.saifs.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://synthetic-mint-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://synthetic-mint-mcp.saifs.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.send4.ai/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://mcp.send4.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"sendafax\", resource_metadata=\"https://sendafax.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://sendafax.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://sendfast.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.sendguard.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://sendinel.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://sendinel.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.sendraven.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://app.sendshort.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://server.smithery.ai/@CollectiveSpend/collectivespend-"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://www.spendline.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://spendpoint.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://subpay.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://subpay.ai/invoice/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://subpay.ai/find/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://swapwire.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"agent-mcp\", scope=\"read:tasks write:tasks cancel:tasks approve:tasks\", resource_metadata=\"https://app.talktogina.ai/.well-known/oauth-protected-resource\"",
+  "url": "https://app.talktogina.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://userapi.theautomate.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read contacts.add sends.request\"",
+  "url": "https://userapi.theautomate.ai/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://thepayday.ai/.well-known/oauth-protected-resource/mcp\", scope=\"payday\"",
+  "url": "https://thepayday.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://tokenos.ai/api/mcp/apps/wallet-inspector"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://tunapay.ai/gw/.well-known/oauth-protected-resource\", scope=\"pay\"",
+  "url": "https://tunapay.ai/gw/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://tunapay.ai/gw/p/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.unitrader.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"veltake\", resource_metadata=\"https://mcp.veltake.ai/.well-known/oauth-protected-resource/mcp\", scope=\"design:read design:write design:spend\"",
+  "url": "https://mcp.veltake.ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://api.aisend.app/.well-known/oauth-protected-resource/mcp\", scope=\"email\"",
+  "url": "https://api.aisend.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://api.asks.app/.well-known/oauth-protected-resource/v1/mcp\", scope=\"agent:read agent:write agent:chat knowledge_base:read knowledge_base:write knowledge_base:delete conversations:read conversations:write messages:write tickets:read tickets:write customers:read customers:write products:read orders:read orders:write channels:read analytics:read\"",
+  "url": "https://api.asks.app/v1/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://auditae.app/api/mcp/pay"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"brightly\", resource_metadata=\"https://api.brightlyai.app/.well-known/oauth-protected-resource/mcp\", scope=\"leads:read leads:write leads:delete appointments:read appointments:write appointments:cancel tasks:read tasks:write conversations:read messages:write org:read org:write branding:read branding:write products:read products:write sequences:read sequences:write sequences:enroll inventory:read inventory:write parts:read parts:write work_orders:read work_orders:write billing:read team:read invoices:read port_requests:read build_status:read quotes:read quotes:write quotes:approve\"",
+  "url": "https://api.brightlyai.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://api.clipbeat.app/.well-known/oauth-protected-resource/mcp\", scope=\"create:video read:video read:balance\"",
+  "url": "https://api.clipbeat.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.cosend.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.electronic-invoice.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://api.euinvoice.app/.well-known/oauth-protected-resource\"",
+  "url": "https://api.euinvoice.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.geneh.app/.well-known/oauth-protected-resource/mcp\", error_description=\"Sign in with your Geneh account, or send your API key as a Bearer token.\"",
+  "url": "https://mcp.geneh.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://hooksend.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://invoicetable.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://peppol-invoice-compass.lovable.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer scope=\"maylee:read maylee:write maylee:send offline_access\", resource_metadata=\"https://mcp.maylee.app/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://mcp.maylee.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"This is the Needle MCP server. Connect it from an MCP app, which signs you in or sends your API key. Setup: https://needle.app/docs/mcp/introduction\", scope=\"all\", resource_metadata=\"https://needle.app/.well-known/oauth-protected-resource/mcp/v1\"",
+  "url": "https://needle.app/mcp/v1"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://micropay-test-suite.netlify.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://shigoto-dogu.netlify.app/mcp/order-eval"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://sendout.openkrill.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payperwork.app/ai/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payperwork.app/decide/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payperwork.app/drop/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payperwork.app/image/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payperwork.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://prismintel.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.pulltrader.app/.well-known/oauth-protected-resource/mcp\", scope=\"collection:read collection:write research:spend seller:read\"",
+  "url": "https://mcp.pulltrader.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://autopay-site-production.up.railway.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payments-intel-production.up.railway.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://sendar.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"email:read\"",
+  "url": "https://sendar.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://www.sendcove.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://sendhey.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_request\", error_description=\"Missing bearer token\", resource_metadata=\"https://swapwallet.app/.well-known/oauth-protected-resource\"",
+  "url": "https://swapwallet.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://tabtree.app/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"Sign in to TabTree, or send a connector key (TabTree Settings Claude connector) as Authorization: Bearer tt_live_\"",
+  "url": "https://tabtree.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://tidetrade.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.tradeit.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Missing access token\", resource_metadata=\"https://mcp.tradeit.app/.well-known/oauth-protected-resource/sse\"",
+  "url": "https://mcp.tradeit.app/sse"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.tradereview.app/.well-known/oauth-protected-resource/mcp\", scope=\"journal:read\"",
+  "url": "https://mcp.tradereview.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.traderspy.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://chainshift-preview.vercel.app/api/order/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://my.votawallet.app/.well-known/oauth-protected-resource/mcp\"",
+  "url": "https://my.votawallet.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://walletprofit.app/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://whatsync.app/.well-known/oauth-protected-resource\", scope=\"whatsapp.messages:read whatsapp.messages:send whatsapp.messages:manage whatsapp.settings:manage whatsapp.groups:manage whatsapp.templates:manage whatsapp.campaigns:manage\"",
+  "url": "https://whatsync.app/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://whatsync.app/.well-known/oauth-protected-resource/api/mcp/business\", scope=\"whatsapp.business.messages:read whatsapp.business.messages:send whatsapp.templates:manage whatsapp.campaigns:manage\"",
+  "url": "https://whatsync.app/api/mcp/business"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/chain"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/forensics"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/pump"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/risk"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/util"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/web"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://augur-trade.com/hub/mcp/world"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.druckflotte.at/.well-known/oauth-protected-resource/mcp\", scope=\"catalog orders:read orders:write\"",
+  "url": "https://mcp.druckflotte.at/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://cgctransfers.com.au/wp-json/cgc-gateway/v1/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.nexpay.com.au/v2/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.paycalculator.com.au/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.paymid.com.br/.well-known/oauth-protected-resource/mcp/claude\", scope=\"bridges:read bridges:write\"",
+  "url": "https://mcp.paymid.com.br/mcp/claude"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://swapi.build/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://905trades.ca/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://canada-payroll.ca/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"honkio\", resource_metadata=\"https://mcp.honkio.ca/.well-known/oauth-protected-resource/mcp\", scope=\"messages:read messages:send numbers:read numbers:manage compliance:read compliance:write verify webhooks:read webhooks:manage account:read email:read email:send email:manage push:read push:send recipients:read recipients:manage notifications:read notifications:send\"",
+  "url": "https://mcp.honkio.ca/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://tradebasis.ca/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://mcp.sendhq.cc/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://pay.trustai.center/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://trademark.antevo.ch/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.conecto.chat/mcp/invoices"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payments.worker.myinfrastructure.click/mcp/{project_"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://payments.worker.myinfrastructure.click/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://basebalance.cloud/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://files.projectsend.site/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:own mcp:read mcp:write\"",
+  "url": "https://files.projectsend.site/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://{subdomain}.projectsend.site/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://worldorder.club/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://aipay.sixu-ai.net.cn/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.antalyatransfers.co/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer resource_metadata=\"https://mcp.churnkey.co/.well-known/oauth-protected-resource\", scope=\"cancel_flows.blueprints.read cancel_flows.blueprints.write cancel_flows.metrics.read cancel_flows.sessions.read cancel_flows.adaptive_offers.read cancel_flows.adaptive_offers.write stripe_settings.read stripe_settings.write dns.read dns.write ab_test.read ab_test.write payment_recovery.metrics.read payment_recovery.blueprints.read payment_recovery.blueprints.write payment_recovery.campaigns.read payment_recovery.campaigns.write account.api_usage.read account.audit_log.read dsr.read\"",
+  "url": "https://mcp.churnkey.co/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://elyreon-payload-validator.colt2822.workers.dev/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://frostsa2.ed1.jacktrade.xyz/api/v2/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://frostsa2.ed1.jacktrade.xyz/jacktrade/mcp_api/v1/mess"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://ordergroup.co/mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"PolicyForge MCP\", error=\"invalid_token\", error_description=\"Authorization required. Connect via OAuth, or send an API key from https://policyforge.co/api-dashboard.\", resource_metadata=\"https://policyforge.co/.well-known/oauth-protected-resource\", scope=\"policies:read policies:write\"",
+  "url": "https://policyforge.co/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://pay.sivut.co/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://solidinvoice.app/_mcp"
+ },
+ {
+  "name": null,
+  "auth": "Bearer realm=\"workouter\", error=\"invalid_token\", scope=\"read:user read:workouts write:workouts send:workout-links\", resource_metadata=\"https://workouter.co/.well-known/oauth-protected-resource\"",
+  "url": "https://workouter.co/api/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://api.youraitools.co/payguard/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://usaspending.1102tools.com/mcp"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://a2awire.com/mcp/connectors/spend-guard/http"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://a2awire.com/mcp/benchmarks/catch-the-overpayment-v1/"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://a2awire.com/mcp/benchmarks/charge-3pl-invoice-audit-"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://a2awire.com/mcp/benchmarks/invoice-reconcile-2026-09"
+ },
+ {
+  "name": null,
+  "auth": "?",
+  "url": "https://a2awire.com/mcp/benchmarks/invoice-total-extraction-"
+ }
+]
