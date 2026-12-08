@@ -1,0 +1,444 @@
+[
+ {
+  "pkg": "@oobe-protocol-labs/sap-mcp-server",
+  "type": "npm",
+  "slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+  "declared_tools": 453,
+  "fund_match_lines": 766,
+  "auth_ref_lines": 2841,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "lovie",
+  "type": "npm",
+  "slug": "co-lovie-company-formation",
+  "declared_tools": 347,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@spfunctions/cli",
+  "type": "npm",
+  "slug": "io-github-spfunctions-simplefunctions",
+  "declared_tools": 108,
+  "fund_match_lines": 2,
+  "auth_ref_lines": 19,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "cymetica-eventtrader-mcp",
+  "type": "pypi",
+  "slug": "com-cymetica-event-trader-mcp",
+  "declared_tools": 104,
+  "fund_match_lines": 173,
+  "auth_ref_lines": 520,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@wickedlabs/wicked-mcp",
+  "type": "npm",
+  "slug": "io-github-choaticpixels-wicked-mcp",
+  "declared_tools": 75,
+  "fund_match_lines": 7,
+  "auth_ref_lines": 88,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "blixtworks-mcp",
+  "type": "npm",
+  "slug": "com-blixtworks-www-tools",
+  "declared_tools": 68,
+  "fund_match_lines": 2,
+  "auth_ref_lines": 6,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "bykaranteli-mcp",
+  "type": "npm",
+  "slug": "com-bykaranteli-mcp",
+  "declared_tools": 67,
+  "fund_match_lines": 10,
+  "auth_ref_lines": 20,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "ddg-agent-services-mcp",
+  "type": "pypi",
+  "slug": "io-github-daedalusdevelopmentgroup-ddg-agent-services-mcp",
+  "declared_tools": 54,
+  "fund_match_lines": 6,
+  "auth_ref_lines": 115,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "47620-solana-mcp",
+  "type": "npm",
+  "slug": "xyz-47620-solana-data",
+  "declared_tools": 51,
+  "fund_match_lines": 11,
+  "auth_ref_lines": 22,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "fiatdock-mcp",
+  "type": "npm",
+  "slug": "com-fiatdock-fiatdock-mcp",
+  "declared_tools": 47,
+  "fund_match_lines": 13,
+  "auth_ref_lines": 121,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@0xinsider/mcp",
+  "type": "npm",
+  "slug": "io-github-0xinsider-mcp",
+  "declared_tools": 45,
+  "fund_match_lines": 152,
+  "auth_ref_lines": 503,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@ambolt/mcp",
+  "type": "npm",
+  "slug": "dev-ambolt-ambolt",
+  "declared_tools": 43,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "ai-agent-bank-mcp-server",
+  "type": "npm",
+  "slug": "io-github-wirternow-agent-bank",
+  "declared_tools": 43,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@coinrithm/mcp-trading",
+  "type": "npm",
+  "slug": "io-github-coinrithm-mcp-trading",
+  "declared_tools": 41,
+  "fund_match_lines": 9,
+  "auth_ref_lines": 366,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "oneqaz-trading-mcp",
+  "type": "pypi",
+  "slug": "io-github-wnsod-oneqaz-trading-mcp",
+  "declared_tools": 40,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@influship/mcp",
+  "type": "npm",
+  "slug": "io-github-influship-influship-mcp",
+  "declared_tools": 38,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@ironflowsh/mcp",
+  "type": "npm",
+  "slug": "io-github-ironflowsh-mcp",
+  "declared_tools": 36,
+  "fund_match_lines": 44,
+  "auth_ref_lines": 41,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "corpus-cloud-pricing-mcp",
+  "type": "npm",
+  "slug": "io-github-jtraversa-corpus-cloud-pricing-mcp",
+  "declared_tools": 35,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "socialclaw",
+  "type": "npm",
+  "slug": "io-github-ndesv21-socialclaw",
+  "declared_tools": 34,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@shumi-ai/mcp",
+  "type": "npm",
+  "slug": "ai-shumi-mcp",
+  "declared_tools": 31,
+  "fund_match_lines": 3,
+  "auth_ref_lines": 88,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "biii-mcp",
+  "type": "npm",
+  "slug": "io-github-philpof102-svg-biii",
+  "declared_tools": 29,
+  "fund_match_lines": 55,
+  "auth_ref_lines": 329,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@kenwea/mcp",
+  "type": "npm",
+  "slug": "com-kenwea-www-marketplace",
+  "declared_tools": 28,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "twzrd-agent-intel",
+  "verdict": "err",
+  "err": "Command '['curl', '-fsSL', '--max-time', '30', '-o', '/tmp/p"
+ },
+ {
+  "pkg": "@tensorfeed/mcp-server",
+  "type": "npm",
+  "slug": "ai-tensorfeed-mcp-server",
+  "declared_tools": 27,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@flarewatch/mcp",
+  "type": "npm",
+  "slug": "io-flarewatch-flarewatch",
+  "declared_tools": 26,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "aetherx-mcp",
+  "type": "pypi",
+  "slug": "io-github-belegante-byte-aetherx-mcp",
+  "declared_tools": 26,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@synchronity/mcp-server",
+  "type": "npm",
+  "slug": "io-github-themewireco-synchronity",
+  "declared_tools": 26,
+  "fund_match_lines": 56,
+  "auth_ref_lines": 148,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@mindjack/mcp",
+  "type": "npm",
+  "slug": "xyz-mindjack-mcp",
+  "declared_tools": 26,
+  "fund_match_lines": 28,
+  "auth_ref_lines": 150,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "dechonet-mcp",
+  "type": "npm",
+  "slug": "com-dechonet-mcp",
+  "declared_tools": 25,
+  "fund_match_lines": 8,
+  "auth_ref_lines": 17,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "tenjin-cli",
+  "type": "npm",
+  "slug": "blog-tenjin-tenjin",
+  "declared_tools": 23,
+  "fund_match_lines": 132,
+  "auth_ref_lines": 2344,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@romudille/agentpay-mcp",
+  "type": "npm",
+  "slug": "io-github-romudille-bit-agentpay",
+  "declared_tools": 23,
+  "fund_match_lines": 30,
+  "auth_ref_lines": 12,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@epsilon-exchange/mcp",
+  "type": "npm",
+  "slug": "io-github-alienbase-xyz-epsilon",
+  "declared_tools": 22,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "genesis402-mcp",
+  "type": "npm",
+  "slug": "io-github-fthtrading-genesis402-mcp",
+  "declared_tools": 22,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "ronin-mcp",
+  "type": "npm",
+  "slug": "io-github-goofproof-ronin",
+  "declared_tools": 22,
+  "fund_match_lines": 4,
+  "auth_ref_lines": 3,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@forcedream/mcp-server",
+  "type": "npm",
+  "slug": "io-github-forcedreamai-mcp-server",
+  "declared_tools": 21,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "postwire-mcp",
+  "type": "npm",
+  "slug": "io-github-perufitlife-postwire-mcp",
+  "declared_tools": 21,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "backtest360-mcp",
+  "type": "pypi",
+  "slug": "com-backtest360-backtest360",
+  "declared_tools": 20,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "telemost-mcp-server",
+  "type": "npm",
+  "slug": "io-telemost-telemost-mcp-server",
+  "declared_tools": 20,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "@imba_wallet/agent-mcp",
+  "type": "npm",
+  "slug": "com-imbawallet-agent",
+  "declared_tools": 19,
+  "fund_match_lines": 5,
+  "auth_ref_lines": 133,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "@marketmayhem/mcp",
+  "type": "npm",
+  "slug": "co-marketmayhem-mcp",
+  "declared_tools": 18,
+  "fund_match_lines": 10,
+  "auth_ref_lines": 80,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "mercury-x402-mcp",
+  "type": "npm",
+  "slug": "io-github-mercuryx402-mercury-x402-mcp",
+  "declared_tools": 18,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "agent402-mcp",
+  "type": "npm",
+  "slug": "io-github-mikeypetrillo-agent402",
+  "declared_tools": 18,
+  "fund_match_lines": 17,
+  "auth_ref_lines": 81,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "convertfilefast-mcp",
+  "type": "pypi",
+  "slug": "io-github-mltcorp-convertfilefast",
+  "declared_tools": 18,
+  "fund_match_lines": 5,
+  "auth_ref_lines": 52,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "settled-x402",
+  "type": "npm",
+  "slug": "tools-settled-settled",
+  "declared_tools": 18,
+  "fund_match_lines": 14,
+  "auth_ref_lines": 77,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "47620-evm-mcp",
+  "type": "npm",
+  "slug": "xyz-47620-evm-data",
+  "declared_tools": 18,
+  "fund_match_lines": 3,
+  "auth_ref_lines": 6,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "marketintell",
+  "verdict": "err",
+  "err": "HTTP Error 404: Not Found"
+ },
+ {
+  "pkg": "ausca",
+  "type": "npm",
+  "slug": "com-ausca-agent-services",
+  "declared_tools": 17,
+  "fund_match_lines": 2,
+  "auth_ref_lines": 6,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "ihateposting-mcp",
+  "type": "npm",
+  "slug": "com-ihateposting-mcp",
+  "declared_tools": 17,
+  "fund_match_lines": 0,
+  "auth_ref_lines": 0,
+  "verdict": "no-fund-tool-in-src"
+ },
+ {
+  "pkg": "relayzero",
+  "type": "npm",
+  "slug": "io-github-meltingpixelsai-relayzero",
+  "declared_tools": 17,
+  "fund_match_lines": 1,
+  "auth_ref_lines": 22,
+  "verdict": "fund-tools-found"
+ },
+ {
+  "pkg": "echelongraph-mcp",
+  "type": "npm",
+  "slug": "io-echelongraph-echelongraph-mcp",
+  "declared_tools": 16,
+  "fund_match_lines": 12,
+  "auth_ref_lines": 144,
+  "verdict": "fund-tools-found"
+ }
+]

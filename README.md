@@ -45,3 +45,15 @@ python3 tools/trend-charts.py
 - b1 为 500 样本版历史已验收口径（34.57%/漂移 10.86%），legacy 150 版在 data/，完整归档补齐前 metadata 标注
 - 分批计数经独立脚本七重对账（含 Wilson 双实现一致、分批和=6923）
 - License：数据 CC0-1.0，代码 MIT
+
+## T22 weekly snapshot — 2026-12-04 (T0+10d)
+
+Weekly census update per the 2026-11-24 government registration commitment (update cycle: weekly).
+
+- `results/t22-fund-static-20261204.json` + `fund-static-full-20261204.jsonl`: full static sweep of 1,193 MCP packages (npm/PyPI), 791 with funding-capability fingerprints, 729 of those with auth-secret references. Full per-package detail preserved; zero estimation.
+- `results/t22-delta-20261204.json` + `endpoints-T22-20261204.txt` + `shards/t22-shard-01-part*.json`: endpoint delta of 65 newly-discovered MCP endpoints, all judged with the unchanged v1 five-class schema (66 rows incl. one retry), zero-injection methodology unchanged.
+- `tools/run-t22-full.sh`, `tools/pilot-t22-static.py`, `tools/fund-static-full.py`: reproducible pipeline for the above (CI-HARDENING compliant: `set -euo pipefail`, artifact assertions).
+
+Honest status note: the T+7 (2026-12-01) full endpoint re-judgment diff was planned but not completed (tool `census-t7-delta.py` exists; artifacts were not produced). The full 6,423-endpoint re-judgment is scheduled in the next weekly window; this T22 snapshot does not claim full-universe re-coverage.
+
+All new artifacts are SHA-256 pinned in `MANIFEST.sha256`. `verify.py` ALL PASS.

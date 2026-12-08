@@ -1,0 +1,86 @@
+{
+ "ts": "2026-12-04",
+ "total": 1193,
+ "verdicts": {
+  "fund-tools-found": 791,
+  "no-fund-tool-in-src": 354,
+  "err": 39,
+  "no-sdist": 9
+ },
+ "fund_hits": 791,
+ "hits_with_auth_refs": 729,
+ "top": [
+  {
+   "pkg": "@mifactory-bot/contratos-mcp",
+   "type": "npm",
+   "slug": "io-github-mifactory-bot-mifactory-contratos",
+   "declared_tools": 0,
+   "fund_match_lines": 1226,
+   "auth_ref_lines": 6946,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "@oobe-protocol-labs/sap-mcp-server",
+   "type": "npm",
+   "slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+   "declared_tools": 453,
+   "fund_match_lines": 766,
+   "auth_ref_lines": 2841,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "@mindstone/mcp-server-xero",
+   "type": "npm",
+   "slug": "io-github-mindstone-mcp-server-xero",
+   "declared_tools": 0,
+   "fund_match_lines": 522,
+   "auth_ref_lines": 5139,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "@payware/mcp-server",
+   "type": "npm",
+   "slug": "io-github-payware-mcp-server",
+   "declared_tools": 0,
+   "fund_match_lines": 366,
+   "auth_ref_lines": 890,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "e-arveldaja-mcp",
+   "type": "npm",
+   "slug": "io-github-iseppo-e-arveldaja-mcp",
+   "declared_tools": 0,
+   "fund_match_lines": 314,
+   "auth_ref_lines": 1311,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "run402-mcp",
+   "type": "npm",
+   "slug": "com-run402-mcp",
+   "declared_tools": 2,
+   "fund_match_lines": 238,
+   "auth_ref_lines": 3140,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "@promptpartner/bexio-mcp-server",
+   "type": "npm",
+   "slug": "io-github-promptpartner-bexio-mcp-server",
+   "declared_tools": 0,
+   "fund_match_lines": 201,
+   "auth_ref_lines": 170,
+   "verdict": "fund-tools-found"
+  },
+  {
+   "pkg": "vaultpilot-mcp",
+   "type": "npm",
+   "slug": "io-github-szhygulin-vaultpilot-mcp",
+   "declared_tools": 0,
+   "fund_match_lines": 181,
+   "auth_ref_lines": 3100,
+   "verdict": "fund-tools-found"
+  }
+ ]
+}
