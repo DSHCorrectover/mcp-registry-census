@@ -1,6 +1,6 @@
 # mcp-registry-census — MCP 官方 Registry 全量安全普查 T0 快照（确权 v1.0）
 
-> 🎯 **[Battlefield record](https://correctover-api.pages.dev/battlefield)** — independent, reproducible verification results against upstream projects. Every claim carries its evidence anchor; replay everything, trust nothing.
+> Notes, vectors, and replay scripts for our upstream verification work are collected at [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield)
 
 **Correctover = AI Reliability** | 确权主体：王桂桂（Guigui Wang）| T0: 2026-11-24
 
