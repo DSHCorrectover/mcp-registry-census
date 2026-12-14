@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://crypto.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://ecommerce.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://google-trends.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://market-research.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://news-sentiment.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://news-volume.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://npm.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://reddit.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://seo.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://social-media.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://spotify.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://steam.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://tiktok.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://wikipedia.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://x-twitter.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://youtube.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://mcp.trent.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.trent.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://mcp.eu.trent.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.eu.trent.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://mcp.trenz.ai/mcp/oauth?src=mcp-registry",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.trenz.ai/.well-known/oauth-protected-resource/mcp/oauth\"",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://triggerfetch.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://www.triptime.ai/mcp/v1",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://tronmode.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://tronmode.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://troquel.ai/api/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://troquel.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp\"",
@@ -311,7 +311,7 @@
   },
   {
    "url": "https://api.trovefield.ai/mcp",
-   "ts": "2026-12-08T03:55:29Z",
+   "ts": "2026-12-14T01:55:18Z",
    "status": 0,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.microburbs.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mog-concierge.33guruge.workers.dev/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.motorloop.com.au/{storefront}/api/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.nationaldigital.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://nempulse.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://api.nexpay.com.au/v2/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://mcp.nexwin.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://mcp.paycalculator.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://premrest.com.au/mcp?provider=agent",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://app.preventionlabs.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://paper.primitiveai.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Invalid or expired access token\", scope=\"paper:read paper:write paper:responses\", resource_metadata=\"https://paper.primitiveai.com.au/.well-known/oauth-protected-resource/mcp\"",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://retirementwealth.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://mcp.rtopacks.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://sharemates.scaleupconsulting.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sharemates.scaleupconsulting.com.au/.well-known/oauth-protected-resource\"",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://mcp.searchscope.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://shopsafe.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"shopsafe-agent\", resource_metadata=\"https://shopsafe.com.au/.well-known/oauth-protected-resource/mcp\", scope=\"lookup verify\"",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://agents.souldriver.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://staylonger.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://suburbscanner.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://tools.sysconaustralia.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://tix.com.au/_hcms/api/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://tix.com.au/hs/serverless/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://mcp.totalparks.com.au/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -292,7 +292,7 @@
   },
   {
    "url": "https://agent.travellersgroup.com.au/v1/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -305,7 +305,7 @@
   },
   {
    "url": "https://app.trip-planner.com.au/api/mcp",
-   "ts": "2026-12-08T04:10:35Z",
+   "ts": "2026-12-14T02:08:34Z",
    "status": 200,
    "sid": true,
    "auth": "",

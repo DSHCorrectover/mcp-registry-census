@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.agentmsgr.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.agentmsgr.com/.well-known/oauth-protected-resource\", scope=\"agent\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://app.agentmsgr.com/mcp/shared",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.agentnewsstand.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.agentonair.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://agentoolrank.com/api/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://agentopsboard.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.agentorist.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://agentosaurus.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://agentpaystore.com/muskox3/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mcp.agentpaywire.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://api.agentpmt.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource=\"https://api.agentpmt.com/mcp\", resource_metadata=\"https://api.agentpmt.com/.well-known/oauth-protected-resource/mcp\"",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://safepay.agentposhq.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -156,7 +156,7 @@
   },
   {
    "url": "https://agentpromptsatoz.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -168,20 +168,20 @@
   },
   {
    "url": "https://agentproofchain.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
-   "status": 0,
+   "ts": "2026-12-14T02:19:09Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agentready-tools.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -194,7 +194,7 @@
   },
   {
    "url": "https://agentresourcemarket.com/api/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -206,7 +206,7 @@
   },
   {
    "url": "https://www.agentrevenuenetwork.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -219,7 +219,7 @@
   },
   {
    "url": "https://api.agentrux.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"agentrux-mcp\", scope=\"topic.read topic.write\", resource_metadata=\"https://api.agentrux.com/.well-known/oauth-protected-resource/mcp\"",
@@ -231,7 +231,7 @@
   },
   {
    "url": "https://mcp.agentrxi.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -243,7 +243,7 @@
   },
   {
    "url": "https://api.agentry.com/mcp/sse",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://agents-agents-agents.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -268,32 +268,31 @@
   },
   {
    "url": "https://agents-wiki.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
-   "status": 200,
+   "ts": "2026-12-14T02:19:09Z",
+   "status": 503,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agents-wiki.com/mcp/write",
-   "ts": "2026-12-08T04:22:07Z",
-   "status": 401,
+   "ts": "2026-12-14T02:19:09Z",
+   "status": 503,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://agents-wiki.com/.well-known/oauth-protected-resource/mcp/write\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agentsalonsf.com/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -306,7 +305,7 @@
   },
   {
    "url": "https://agentsbooks.com/api/commons/mcp",
-   "ts": "2026-12-08T04:22:07Z",
+   "ts": "2026-12-14T02:19:09Z",
    "status": 200,
    "sid": false,
    "auth": "",

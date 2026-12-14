@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://kulhad.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.kwery.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kwery\", resource_metadata=\"https://api.kwery.co/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.kwery.co/mcp?ref=registry",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kwery\", resource_metadata=\"https://api.kwery.co/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://feeds.kymac.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://inbox.kymac.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://ocr.kymac.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://pdf.kymac.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://shelf.kymac.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://mcp.laboriq.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mcp.launchtrust.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://lbm.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://leadproof.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://leafwright.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://www.leviathansystems.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -180,19 +180,19 @@
   },
   {
    "url": "https://app.lifeable.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
-   "status": 401,
+   "ts": "2026-12-14T02:15:36Z",
+   "status": 402,
    "sid": false,
-   "auth": "Bearer realm=\"Lifeable\", resource_metadata=\"https://app.lifeable.co/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.listdrop.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://mcp.logbrew.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -218,7 +218,7 @@
   },
   {
    "url": "https://logbrew.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -231,7 +231,7 @@
   },
   {
    "url": "https://www.loopgolf.co/api/ai/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -243,7 +243,7 @@
   },
   {
    "url": "https://mcp.lovie.co/mcp/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://books.lumman.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"lumman-books\", resource_metadata=\"https://books.lumman.co/.well-known/oauth-protected-resource/mcp\"",
@@ -267,7 +267,7 @@
   },
   {
    "url": "https://calendar.lumman.co/mcp/calendar",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"lumman-calendars\", resource_metadata=\"https://calendar.lumman.co/.well-known/oauth-protected-resource/mcp/calendar\"",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://calendar.lumman.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"lumman-calendars\", resource_metadata=\"https://calendar.lumman.co/.well-known/oauth-protected-resource/mcp\"",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://lumman.co/mcp/mail",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"lumman-mailboxes\", resource_metadata=\"https://lumman.co/.well-known/oauth-protected-resource/mcp/mail\"",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mail.lumman.co/mcp",
-   "ts": "2026-12-08T04:17:47Z",
+   "ts": "2026-12-14T02:15:36Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"lumman-mailboxes\", resource_metadata=\"https://mail.lumman.co/.well-known/oauth-protected-resource/mcp\"",

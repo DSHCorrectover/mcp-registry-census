@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://paperjoy.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,19 +17,19 @@
   },
   {
    "url": "https://api.parahuman.co/mcp/v1",
-   "ts": "2026-12-08T04:18:15Z",
-   "status": 401,
+   "ts": "2026-12-14T02:16:05Z",
+   "status": 404,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://api.parahuman.co/.well-known/oauth-protected-resource/mcp/v1\", scope=\"workspaces:read mentions:read keywords:read keywords:write views:write replies:draft\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://patchfirst.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.pentatrail.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.pentatrail.co/.well-known/oauth-protected-resource/mcp\", scope=\"email\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://peptidecompare.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://peptidesacademy.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://pepys.co/api/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pepys.co/.well-known/oauth-protected-resource/api/mcp\", scope=\"transcribe\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://pinli.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://google-ads.mcp.pipeboard.co/",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", resource_metadata=\"https://google-ads.mcp.pipeboard.co/.well-known/oauth-protected-resource?platform=google-ads\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.pipeboard.co/meta-ads-mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", resource_metadata=\"https://mcp.pipeboard.co/.well-known/oauth-protected-resource?platform=meta-ads\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://snap-ads.mcp.pipeboard.co/",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", resource_metadata=\"https://snap-ads.mcp.pipeboard.co/.well-known/oauth-protected-resource?platform=snap-ads\"",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://tiktok-ads.mcp.pipeboard.co/",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", resource_metadata=\"https://tiktok-ads.mcp.pipeboard.co/.well-known/oauth-protected-resource?platform=tiktok-ads\"",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://citation-tracker.pixelcove.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://topic-scorer.pixelcove.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://pixelglass.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pixelglass.co/.well-known/oauth-protected-resource/mcp\"",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://app.podseeker.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://policyforge.co/api/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"PolicyForge MCP\", error=\"invalid_token\", error_description=\"Authorization required. Connect via OAuth, or send an API key from https://policyforge.co/api-dashboard.\", resource_metadata=\"https://policyforge.co/.well-known/oauth-protected-resource\", scope=\"policies:read policies:write\"",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://mcp.portant.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.portant.co/.well-known/oauth-protected-resource/mcp\", scope=\"sign\"",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://pressfront.co/api/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"pressfront\", resource_metadata=\"https://pressfront.co/.well-known/oauth-protected-resource/api/mcp\"",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://api.pricedna.co/v1/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://productaura.co/api/mcp/account",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -258,7 +258,7 @@
   },
   {
    "url": "https://productaura.co/api/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -270,7 +270,7 @@
   },
   {
    "url": "https://productize.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -282,7 +282,7 @@
   },
   {
    "url": "https://productupload.co/api/mcp",
-   "ts": "2026-12-08T04:18:15Z",
+   "ts": "2026-12-14T02:16:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -294,13 +294,14 @@
   },
   {
    "url": "https://api.promptguard.co/mcp",
-   "ts": "2026-12-08T04:18:15Z",
-   "status": 503,
-   "sid": false,
+   "ts": "2026-12-14T02:16:05Z",
+   "status": 200,
+   "sid": true,
    "auth": "",
    "serverInfo": false,
-   "v1": "unreachable",
-   "v2": "n/a",
+   "note": "event: message\r data: {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"pro",
+   "v1": "no-mcp",
+   "v2": "session-bound",
    "v4": "n/a",
    "v6": "https-ok"
   }

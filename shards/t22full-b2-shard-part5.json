@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.craneledger.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.craneledger.ai/.well-known/oauth-protected-resource\", scope=\"ledger:read ledger:write ledger:admin\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.craterview.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.crayonz.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.createprints.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.createprints.ai/sse",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://api.creatify.ai/ad_agent/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.creatify.ai/.well-known/oauth-protected-resource/ad_agent/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://creationloop.ai/api/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.creativescope.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://creditpolicy.ai/api/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Sign in to CreditPolicy to use this connector.\", resource_metadata=\"https://creditpolicy.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://crossprobe.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"crossprobe\", resource_metadata=\"https://crossprobe.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://api.crowdos.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.crowdos.ai/.well-known/oauth-protected-resource\"",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://mcp.crub.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.crub.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.ctxstore.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.cubrik.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://api.cueframe.ai/v1/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://cursu.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://api.custodo.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://mcp.customdomain.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://mcp.apify.com/?tools=cybernative-ai/ats-jobs-watch",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://pdf-check.cybernative.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.apify.com/?tools=cybernative-ai/upgrade-xray",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://mcp.cybret.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://app.d50.ai/api/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://dablock.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://dabyte.ai/mcp",
-   "ts": "2026-12-08T03:41:55Z",
+   "ts": "2026-12-14T01:41:02Z",
    "status": 200,
    "sid": false,
    "auth": "",

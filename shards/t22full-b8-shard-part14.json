@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://aeolookup.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://aeonport.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://aeonport.com/.well-known/oauth-protected-resource/mcp\", scope=\"buyer observer seller\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://aeonproxy.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://maps.aeralas.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://aeroleads.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.aerset.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://aether-layer.com/api/mcp?src=mcpreg",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://rpc.aex402.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.afdinstitute.com/api/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.afdinstitute.com/.well-known/oauth-protected-resource\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://api.afefehub.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://affiliateprogramterms.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.affiliaterail.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"AffiliateRail\", scope=\"mcp:read mcp:write\", resource_metadata=\"https://mcp.affiliaterail.com/.well-known/oauth-protected-resource\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://app.affiligato.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://www.affilitizer.com/api/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://mcp.affitor.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.affitor.com/.well-known/oauth-protected-resource/mcp\", scope=\"read\"",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://www.affix-io.com/mcp/",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.affix-io.com/.well-known/oauth-protected-resource/mcp/\", scope=\"mcp:read mcp:write offline_access\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://ai.affix-io.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://app.affogata.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Doorkeeper\", error=\"invalid_token\", error_description=\"The access token is invalid\"",
@@ -226,19 +226,19 @@
   },
   {
    "url": "https://api.aframeonline.com/api-pub/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://api.aframeonline.com/api-pub/.well-known/oauth-protected-resource/mcp\", scope=\"aframe:read aframe:write aframe:delete\"",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://api.africacompliancedata.com/mcp",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,20 +250,19 @@
   },
   {
    "url": "https://afterns.com/api/mcp",
-   "ts": "2026-12-08T04:24:29Z",
-   "status": 0,
+   "ts": "2026-12-14T02:21:43Z",
+   "status": 403,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "blocked-403",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.aftership.com/tracking/public",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,20 +274,20 @@
   },
   {
    "url": "https://agencygrowth.com/api/mcp",
-   "ts": "2026-12-08T04:24:29Z",
-   "status": 0,
+   "ts": "2026-12-14T02:21:43Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.agencyhandy.com/",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"agencyhandy-mcp\", resource_metadata=\"https://mcp.agencyhandy.com/.well-known/oauth-protected-resource\"",
@@ -300,7 +299,7 @@
   },
   {
    "url": "https://agencysearchtool.com/mcp.php",
-   "ts": "2026-12-08T04:24:29Z",
+   "ts": "2026-12-14T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",

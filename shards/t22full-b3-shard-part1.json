@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mailmcp.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mailmcp\", error=\"invalid_token\", error_description=\"Missing bearer token\", resource_metadata=\"https://mailmcp.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://agent-api.mailrun.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,19 +29,20 @@
   },
   {
    "url": "https://api.mails.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
-   "status": 401,
+   "ts": "2026-12-14T01:48:10Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"No API key or access token was sent. Create an API key at https://app.mails.ai/api-keys and send it as Authorization: Bearer mk_live_... (a mk_test_ key runs the sandbox). An MCP client that supports OAuth can sign in to mails.ai instead, with no key to paste.\", resource_metadata=\"https://api.mails.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.mainbook.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +55,7 @@
   },
   {
    "url": "https://mcp.mainroom.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://app.makeaivideo.ai/api/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MakeAIVideo MCP\", resource_metadata=\"https://app.makeaivideo.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://mcp.makeaivideo.ai",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MakeAIVideo MCP\", resource_metadata=\"https://mcp.makeaivideo.ai/.well-known/oauth-protected-resource\"",
@@ -90,7 +91,7 @@
   },
   {
    "url": "https://mcp.makebox.ai/ghl/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.makebox.ai/.well-known/oauth-protected-resource/ghl/mcp\", scope=\"openid mcp:access offline_access\"",
@@ -102,7 +103,7 @@
   },
   {
    "url": "https://makememoneynomistakes.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +115,7 @@
   },
   {
    "url": "https://makerportal.ai/api/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +128,7 @@
   },
   {
    "url": "https://www.makeviral.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +140,7 @@
   },
   {
    "url": "https://mallary.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mallary\", resource_metadata=\"https://mallary.ai/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"OAuth authentication is required to connect this Mallary account.\"",
@@ -151,7 +152,7 @@
   },
   {
    "url": "https://mandatelaw.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +164,7 @@
   },
   {
    "url": "https://mcp.mangii.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://manpage.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -189,7 +190,7 @@
   },
   {
    "url": "https://mcp.mapmap.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -202,7 +203,7 @@
   },
   {
    "url": "https://mappit.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +215,7 @@
   },
   {
    "url": "https://api.mappu.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,7 +228,7 @@
   },
   {
    "url": "https://mapsdata.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +241,7 @@
   },
   {
    "url": "https://mcp.marcora.ai/",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.marcora.ai/.well-known/oauth-protected-resource\"",
@@ -252,7 +253,7 @@
   },
   {
    "url": "https://brew.marketbrew.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +266,7 @@
   },
   {
    "url": "https://mcp.marketcode.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -278,7 +279,7 @@
   },
   {
    "url": "https://mcp.marketcore.ai/",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -290,7 +291,7 @@
   },
   {
    "url": "https://marketcrew.ai/mcp",
-   "ts": "2026-12-08T03:48:58Z",
+   "ts": "2026-12-14T01:48:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -302,14 +303,15 @@
   },
   {
    "url": "https://markethq.ai/api/mcp",
-   "ts": "2026-12-08T03:48:58Z",
-   "status": 401,
+   "ts": "2026-12-14T01:48:10Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"markethq\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   }
  ]

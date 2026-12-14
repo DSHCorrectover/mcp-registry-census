@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.xentropy.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.xentropy.ai/.well-known/oauth-protected-resource/mcp\", scope=\"artifacts:read artifacts:write artifacts:render dashboards:read dashboards:write data:read data:write connections:read\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.xfix.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.xodia.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=xomiadata/fr-company-check,xomiadata/fr-product-recalls,xomiadata/boamp-tenders-ai,xomiadata/ted-tenders-ai,xomiadata/company-health-history,xomiadata/job-postings-history,xomiadata/domain-trust-score",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.xorventa.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.xpoz.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.xpoz.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://h-index.xr-utilities.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://xurprise.ai/api/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://app.xyla.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://api.yahad.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://yarda-mcp-server-production.up.railway.app/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.yellowkey.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.yellowkey.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.yempik.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.yempik.ai/.well-known/oauth-protected-resource\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://yentaknows.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://mcp.yentaknows.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://yeow.ai/mcp.php",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://mcp.yetty.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://gateway.yir.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://api.yokka.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"yokka\"",
@@ -240,20 +240,20 @@
   },
   {
    "url": "https://yourhuman.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
-   "status": 200,
+   "ts": "2026-12-14T01:57:18Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.yourmelody.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://youtube-transcript.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://api.youtubetotext.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.youtubetotext.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://aisub.yuanwu.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://mcp.zabio.ai/mcp",
-   "ts": "2026-12-08T03:57:53Z",
+   "ts": "2026-12-14T01:57:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"read ask\", resource_metadata=\"https://mcp.zabio.ai/.well-known/oauth-protected-resource/mcp\"",

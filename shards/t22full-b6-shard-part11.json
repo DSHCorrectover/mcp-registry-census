@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://aimport.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.almanac.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://app.atentina.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://www.consignatarias.com.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://app.creatucurso.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://escaparate.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.facturel.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.muovi.com.ar/",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.ninox.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.ninox.com.ar/.well-known/oauth-protected-resource\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://screenshot.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,20 +127,20 @@
   },
   {
    "url": "https://www.sofiaferro.com.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
-   "status": 0,
+   "ts": "2026-12-14T02:07:29Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://talo.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.tendapos.com.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://eltablero.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://energetica.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://energyia.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://fiveb.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://fiveb.ar/.well-known/oauth-protected-resource/api/mcp\", scope=\"stats:read\"",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://indicadores.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://www.mueblito.ar/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://pampaia.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.superonline.ar/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://collab.archi/api/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://collab.archi/.well-known/oauth-protected-resource/api/mcp\"",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://mcp.den.archi/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://aidating.art/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://aieventpro.art/mcp",
-   "ts": "2026-12-08T04:09:27Z",
+   "ts": "2026-12-14T02:07:29Z",
    "status": 403,
    "sid": false,
    "auth": "",

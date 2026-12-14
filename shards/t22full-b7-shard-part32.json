@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.101globalcapital.com",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.101globalcapital.com/.well-known/oauth-protected-resource\", authorization_uri=\"https://mcp.101globalcapital.com/oauth/authorize\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.101soundboards.com/mcp/search",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.1099policy.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.1099policy.com/.well-known/oauth-protected-resource\", scope=\"t99:read\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.10life.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.10ml.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://acquisition-gov.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://bls-oews.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://ecfr.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://federal-register.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://gsa-calc.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://gsa-perdiem.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://regulations-gov.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://sam.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://usaspending.1102tools.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://1211holding.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://mcp.1234asdf.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.1234asdf.com/.well-known/oauth-protected-resource/mcp\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://12chinesezodiacsigns.com/api/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://www.163yu.com/agent/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://tracker.18cores.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp\", resource_metadata=\"https://tracker.18cores.com/.well-known/oauth-protected-resource/mcp\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://1folderapp.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://api.1inch.com/mcp/protocol",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://1network.com/mcp/readonly",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.1of10.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.1of10.com/.well-known/oauth-protected-resource/mcp\"",
@@ -289,19 +289,20 @@
   },
   {
    "url": "https://mcp.1stcollab.com/mcp",
-   "ts": "2026-12-08T04:19:49Z",
-   "status": 401,
+   "ts": "2026-12-14T02:17:37Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://mcp.1stcollab.com/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:TimeoutError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.1stdibs.com/soa/mcp/",
-   "ts": "2026-12-08T04:19:49Z",
+   "ts": "2026-12-14T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",

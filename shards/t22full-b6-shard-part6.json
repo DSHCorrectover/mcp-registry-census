@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://inv-gr.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp-gr.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://mcp-gt.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://mcp-hk.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://inv-hu.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://mcp-hu.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://inv-in.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://logi-in.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://mcp-in.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://logi-id.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://mcp-id.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://mcp-ie.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp-il.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://inv-it.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://logi-it.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp-it.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://mcp-ci.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://logi-jp.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://mcp-jp.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp-jo.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://mcp-kz.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://mcp-ke.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://inv-kr.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://mcp-kr.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://mcp-kw.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:53Z",
+   "ts": "2026-12-14T02:07:12Z",
    "status": 0,
    "sid": false,
    "auth": "",

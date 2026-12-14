@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.deadbrands.co/arena/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://api.dealwize.co/api/v1/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.dealwize.co/api/v1/mcp/sse",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://www.developh.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://mcp.dijin.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"dijin\", resource_metadata=\"https://dijin.co/.well-known/oauth-protected-resource\"",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://mcp.dockai.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -82,7 +82,7 @@
   },
   {
    "url": "https://mcp.docsautomator.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.docsautomator.co/.well-known/oauth-protected-resource\"",
@@ -94,7 +94,7 @@
   },
   {
    "url": "https://mcp.dopost.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://mcp.draftbase.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.draftbase.co/.well-known/oauth-protected-resource\"",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://economi.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://mcp.embeddable.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://mcp.encorehq.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:read mcp:write\", resource_metadata=\"https://mcp.encorehq.co/.well-known/oauth-protected-resource/mcp\"",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://encore-pages-mcp.vercel.app/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://api.enform.co/api/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://epish.co/api/connect/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -191,20 +191,20 @@
   },
   {
    "url": "https://esimcompare.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
-   "status": 0,
+   "ts": "2026-12-14T02:14:55Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.evai.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.evai.co/.well-known/oauth-protected-resource\"",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://everypage.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://api.fastaf.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://fastformat.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -253,32 +253,32 @@
   },
   {
    "url": "https://fastgpu.co/api/mcp",
-   "ts": "2026-12-08T04:16:55Z",
-   "status": 0,
+   "ts": "2026-12-14T02:14:55Z",
+   "status": 200,
+   "sid": false,
+   "auth": "",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
+   "v4": "n/a",
+   "v6": "https-ok"
+  },
+  {
+   "url": "https://fayvi.co/api/mcp",
+   "ts": "2026-12-14T02:14:55Z",
+   "status": 503,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
-   "url": "https://fayvi.co/api/mcp",
-   "ts": "2026-12-08T04:16:55Z",
-   "status": 401,
-   "sid": false,
-   "auth": "Bearer realm=\"mcp\"",
-   "serverInfo": false,
-   "v1": "proper-auth-challenge",
-   "v2": "n/a",
-   "v4": "401-no-metadata",
-   "v6": "https-ok"
-  },
-  {
    "url": "https://feeder.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://mcp.fictura.co/mcp",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://mcp.finalpeace.co/mcp?src=registry",
-   "ts": "2026-12-08T04:16:55Z",
+   "ts": "2026-12-14T02:14:55Z",
    "status": 403,
    "sid": false,
    "auth": "",

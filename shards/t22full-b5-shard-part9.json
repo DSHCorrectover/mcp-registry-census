@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.kyro.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://lacartelera.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.lance.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.lance.app/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://landingboost.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.laporra.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://api.laporra.app/mcp/cuenta",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.laporra.app/.well-known/oauth-protected-resource/mcp/cuenta\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://laudanza.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,20 +90,20 @@
   },
   {
    "url": "https://launchfiles.app/api/mcp",
-   "ts": "2026-12-08T04:03:26Z",
-   "status": 0,
+   "ts": "2026-12-14T02:01:20Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://my.launchray.app/api/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://my.launchray.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://launchscene.app/api/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://app.lazyjack.app/api/v1/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.lazyjack.app/.well-known/oauth-protected-resource/api/v1/mcp\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://bjmsxprjidjdyquiroxy.supabase.co/functions/v1/mcp-server",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"leadsmarts-mcp\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.leadsmarts.app",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"leadsmarts-mcp\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.leafchat.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://api.learnhouse.io/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.learnhouse.io/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read mcp:write mcp:admin\"",
@@ -187,19 +187,19 @@
   },
   {
    "url": "https://learnwithagents.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
-   "status": 401,
+   "ts": "2026-12-14T02:01:20Z",
+   "status": 404,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://learnwithagents.app/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://leavehacker.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://api.ledgy.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.manilo.app/.well-known/oauth-protected-resource\"",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://lediv.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://office.leftblank.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://mcp.lenius.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://letterin.app/api/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"letterin-mcp\"",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://mcp.letterly.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://api.letx.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.letx.app/.well-known/oauth-protected-resource\", scope=\"templates:read projects:read projects:write compile\"",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://api.lexpad.app/mcp",
-   "ts": "2026-12-08T04:03:26Z",
+   "ts": "2026-12-14T02:01:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.lexpad.app/.well-known/oauth-protected-resource\", scope=\"words:read words:write words:delete practice:write\"",

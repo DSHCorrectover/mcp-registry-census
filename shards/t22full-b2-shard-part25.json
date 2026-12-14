@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://career.graphlog.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.graphsheets.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.graphsheets.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,19 +29,20 @@
   },
   {
    "url": "https://app.grapp.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
-   "status": 401,
+   "ts": "2026-12-14T01:45:04Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.grapp.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.greatarrow.ai/api/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://www.greatarrow.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -53,7 +54,7 @@
   },
   {
    "url": "https://mcp.greenlandai.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://gregbenza.ai/mcp/meet",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://gregbenza.ai/mcp/openhouse",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +93,7 @@
   },
   {
    "url": "https://www.grepped.ai/api/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.grepped.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"grepped\"",
@@ -104,7 +105,7 @@
   },
   {
    "url": "https://business-verification-mcp.sigrunner.workers.dev/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -117,7 +118,7 @@
   },
   {
    "url": "https://claimfinder-mcp.sigrunner.workers.dev/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -130,7 +131,7 @@
   },
   {
    "url": "https://sports-scores-mcp.sigrunner.workers.dev/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -143,7 +144,7 @@
   },
   {
    "url": "https://api.greyridgesignals.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -155,7 +156,7 @@
   },
   {
    "url": "https://x402-data-api.sigrunner.workers.dev/sse",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -168,7 +169,7 @@
   },
   {
    "url": "https://gridzen.ai/developers/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -181,7 +182,7 @@
   },
   {
    "url": "https://api.groundroute.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"GroundRoute MCP\"",
@@ -193,7 +194,7 @@
   },
   {
    "url": "https://api.grupr.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -205,7 +206,7 @@
   },
   {
    "url": "https://gtfi.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -217,7 +218,7 @@
   },
   {
    "url": "https://gtinfetch.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -230,7 +231,7 @@
   },
   {
    "url": "https://x402.gtinfetch.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -243,7 +244,7 @@
   },
   {
    "url": "https://mcp.gtinfetch.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -256,7 +257,7 @@
   },
   {
    "url": "https://app.gtmworks.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.gtmworks.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -268,7 +269,7 @@
   },
   {
    "url": "https://guestlogic.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -281,7 +282,7 @@
   },
   {
    "url": "https://guises.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -293,7 +294,7 @@
   },
   {
    "url": "https://mcp.guizzo.ai/mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -305,7 +306,7 @@
   },
   {
    "url": "https://core-api.gvrn.ai/incorporation-mcp",
-   "ts": "2026-12-08T03:46:35Z",
+   "ts": "2026-12-14T01:45:04Z",
    "status": 403,
    "sid": false,
    "auth": "",

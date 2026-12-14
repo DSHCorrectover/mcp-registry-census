@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://esim.getosmo.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.getosmo.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.getosmo.app/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.getosmo.app/mcp/receptionist",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.getosmo.app/.well-known/oauth-protected-resource/mcp/receptionist\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://getquieta.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://clean.getrigged.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.getsalta.app",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://www.getshouting.app/api/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.getshouting.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://extract.getstringer.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://synthesis.getstringer.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://ghlmcp.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://mcp.gigxchange.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://gingerguide.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://ginta.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://glif.app/api/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"glif-mcp\", resource_metadata=\"https://glif.app/api/mcp/.well-known/oauth-protected-resource\"",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://goaichat.app/mcp-tools/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://mcp.goldenratio.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://goodwatch.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:read mcp:write\", resource_metadata=\"https://goodwatch.app/.well-known/oauth-protected-resource/mcp\"",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://goshipyard.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://gotsol.app/api/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://govauctions.app/api/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://govir.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"govir\", resource_metadata=\"https://govir.app/.well-known/oauth-protected-resource/mcp\"",
@@ -260,7 +260,7 @@
   },
   {
    "url": "https://grailhound.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://scheduly.gravex.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://scheduly.gravex.app/.well-known/oauth-protected-resource\"",
@@ -284,7 +284,7 @@
   },
   {
    "url": "https://mcp.gravitynotes.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +296,7 @@
   },
   {
    "url": "https://api.greenscreenmemes.app/mcp",
-   "ts": "2026-12-08T04:02:04Z",
+   "ts": "2026-12-14T02:00:22Z",
    "status": 403,
    "sid": false,
    "auth": "",

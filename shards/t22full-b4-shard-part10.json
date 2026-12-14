@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://thumbnailcreator.ai/api/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.tickerscout.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.ticketdesk.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.tickettailor.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.tickettailor.ai/sse",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.tigertiger.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.timefire.ai/mcp/",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,20 +91,19 @@
   },
   {
    "url": "https://api.timeml.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:55:10Z",
-   "status": 0,
+   "ts": "2026-12-14T01:54:53Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://api.timeml.ai/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://chat.timeplex.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -117,7 +116,7 @@
   },
   {
    "url": "https://api.timix.ai/api/integration/v1/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -130,7 +129,7 @@
   },
   {
    "url": "https://timothe.ai/mcp/growth-calendar",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -142,7 +141,7 @@
   },
   {
    "url": "https://api.tineo.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,7 +153,7 @@
   },
   {
    "url": "https://agent.tinyfish.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://agent.tinyfish.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -166,7 +165,7 @@
   },
   {
    "url": "https://titleman.ai/_mcp/titleman",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -178,7 +177,7 @@
   },
   {
    "url": "https://api.todofor.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.todofor.ai/.well-known/oauth-protected-resource/mcp\", scope=\"todos offline_access\"",
@@ -190,7 +189,7 @@
   },
   {
    "url": "https://mcp.toffu.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://mcp.toffu.ai\", resource_metadata=\"https://mcp.toffu.ai/.well-known/oauth-protected-resource\"",
@@ -202,7 +201,7 @@
   },
   {
    "url": "https://tokenarcade.ai/mcp/",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -215,7 +214,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/contract-audit",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -228,7 +227,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/dapp-builder",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +240,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/gas-tracker",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -254,7 +253,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/token-launch-planner",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -267,7 +266,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/tokenomics-designer",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -280,7 +279,7 @@
   },
   {
    "url": "https://tokenos.ai/api/mcp/apps/wallet-inspector",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -293,7 +292,7 @@
   },
   {
    "url": "https://tokentender.ai/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -305,7 +304,7 @@
   },
   {
    "url": "https://app.tommos.ai/api/mcp",
-   "ts": "2026-12-08T03:55:10Z",
+   "ts": "2026-12-14T01:54:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.tommos.ai/.well-known/oauth-protected-resource/api/mcp\"",

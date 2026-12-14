@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.ponta.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://popdot.ai/api/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.portablecontext.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://porteur.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://app.postbeam.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.postbeam.ai/mcp/.well-known/oauth-protected-resource\"",
@@ -65,19 +65,19 @@
   },
   {
    "url": "https://postd.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
-   "status": 401,
+   "ts": "2026-12-14T01:50:50Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://postd.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.posteverywhere.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://srvr.postey.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://srvr.postey.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://mcp.postey.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.postey.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://api.postfleet.ai/api/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Postfleet API\", error=\"invalid_request\", error_description=\"Provide an Authorization: Bearer pf_... header\", resource_metadata=\"https://api.postfleet.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://mcp.posthero.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://mcp.postnitro.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Authorization required\", scope=\"postnitro offline_access\", resource_metadata=\"https://mcp.postnitro.ai/.well-known/oauth-protected-resource\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://mcp.postpen.ai",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp.postpiper.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://www.postquick.ai/api/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://mcp.postreach.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.postreach.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://mcp.povver.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\"",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://mcp.powerbeat.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://powerline.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://api.powerline.ai/v1/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://pozeidon.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pozeidon.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -258,7 +258,7 @@
   },
   {
    "url": "https://mcp.preape.ai",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -270,7 +270,7 @@
   },
   {
    "url": "https://api.precip.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -282,7 +282,7 @@
   },
   {
    "url": "https://preclick.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -294,7 +294,7 @@
   },
   {
    "url": "https://www.preferly.ai/mcp",
-   "ts": "2026-12-08T03:51:16Z",
+   "ts": "2026-12-14T01:50:50Z",
    "status": 200,
    "sid": false,
    "auth": "",

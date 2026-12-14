@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://signsimple.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://simfuse.app/agentic/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://simple-host.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://simple-host.app/.well-known/oauth-protected-resource/mcp\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.simple-host.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://simple-host.app/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://app.singitai.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.sitejar.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.sitejar.app/.well-known/oauth-protected-resource\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://siteprint.app/api/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://sixfigs.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://skaler.app/api/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://skaler.app/api/mcp/.well-known/oauth-protected-resource\", scope=\"email\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://aiapipricing.slxd.app/mcp/aiapipricing",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/creator",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/finance",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/lmsmcp/{connection}",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/lrs",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/people",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/projects",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -206,7 +206,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/sharescorm",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -219,7 +219,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/tender",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -232,7 +232,7 @@
   },
   {
    "url": "https://{tenant}.slxd.app/mcp/training",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://app.smacros.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://admin.smartcompanion.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://admin.smartcompanion.app/.well-known/oauth-protected-resource/mcp\"",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://api.smartgenius.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -282,7 +282,7 @@
   },
   {
    "url": "https://smsportal.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://smsportal.app/.well-known/oauth-protected-resource/mcp\"",
@@ -294,7 +294,7 @@
   },
   {
    "url": "https://api.snapcount.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -306,7 +306,7 @@
   },
   {
    "url": "https://snowbelly.app/mcp",
-   "ts": "2026-12-08T04:06:43Z",
+   "ts": "2026-12-14T02:04:51Z",
    "status": 403,
    "sid": false,
    "auth": "",

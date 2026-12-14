@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://ad4agent.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.adadiamonds.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://adakti.com/api/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://adanos.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://adanos.com/.well-known/oauth-protected-resource/mcp\", scope=\"read watchlist\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.adaptlypost.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.adaptlypost.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Authentication required\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.adbloop.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://mcp.adbtd.com",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.adbtd.com/.well-known/oauth-protected-resource\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.adbutler.com/sse",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.adbutler.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://sitebuilder.adcreator-ai.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://adcreator-ai.com/mcp-ads",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://mcp.adcritter.com/mcp/agent",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.adcritter.com/.well-known/oauth-protected-resource/mcp/agent\"",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.adcritter.com/mcp/dev",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://api.addrbook.com/v1/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://addressriskreport.com/mcp/",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://app.addshuffle.com/api/v1/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.addshuffle.com/.well-known/oauth-protected-resource/api/v1/mcp\", scope=\"playables:create playables:read research:create research:read accounts:read accounts:manage\"",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://api.addsynapse.com/mcp/ads",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"addsynapse-mcp\", resource_metadata=\"https://api.addsynapse.com/.well-known/oauth-protected-resource/mcp/ads\", scope=\"ops:read ops:write\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://api.addsynapse.com/mcp/analytics",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"addsynapse-mcp\", resource_metadata=\"https://api.addsynapse.com/.well-known/oauth-protected-resource/mcp/analytics\", scope=\"ops:read\"",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://api.addsynapse.com/mcp/rooms",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://api.addsynapse.com/mcp/woocommerce",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"addsynapse-mcp\", resource_metadata=\"https://api.addsynapse.com/.well-known/oauth-protected-resource/mcp/woocommerce\", scope=\"ops:read ops:write\"",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://addtheshop.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://mcp.addtocrm.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://mcp.adflipr.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://adflitz.com/api/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://adflitz.com/.well-known/oauth-protected-resource/api/mcp\", scope=\"adflitz.read adflitz.draft\"",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mcp.adfraudit.com/mcp",
-   "ts": "2026-12-08T04:23:49Z",
+   "ts": "2026-12-14T02:20:55Z",
    "status": 403,
    "sid": false,
    "auth": "",

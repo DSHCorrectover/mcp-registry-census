@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp-signups.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=tuper/companies-house",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://games-api.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=tuper/github-repos",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=tuper/hacker-news",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp-maps.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp-npi.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://mcp.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=tuper/openalex-papers",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://mcp-sheets.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://mcp-check.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://mcp.apify.com?tools=tuper/ted-tenders",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://mcp-templates.tuper.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp.turnale.app",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://twelvebit.app/api/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"twelvebit\", resource_metadata=\"https://twelvebit.app/.well-known/oauth-protected-resource\"",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://api.twiceshy.app",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://ucad.app/api/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://uiprompt.app/api/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 402,
    "sid": false,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://api.uivoid.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.uivoid.app/.well-known/oauth-protected-resource/mcp\"",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://attest.ulapcybo.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://attest.ulapcybo.app/.well-known/oauth-protected-resource/mcp\", scope=\"applications:read applications:write scans:write scans:read justifications:write evidence:read\"",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://us-central1-contentum-97362.cloudfunctions.net/carousel/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://carousel.uniscript.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://carousel.uniscript.app/.well-known/oauth-protected-resource/mcp\"",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://api.unlimitedmessaging.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://mcp.unlimitedmessaging.app",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://unmerge.app/mcp",
-   "ts": "2026-12-08T04:07:34Z",
+   "ts": "2026-12-14T02:05:53Z",
    "status": 403,
    "sid": false,
    "auth": "",

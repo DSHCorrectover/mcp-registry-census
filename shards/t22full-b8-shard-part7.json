@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://ai-rete-rag.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://ai-rete-rag.com/mcp/auth",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://agents.ai-rook.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,19 +42,20 @@
   },
   {
    "url": "https://mcp.ai-semantica.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
-   "status": 401,
+   "ts": "2026-12-14T02:20:02Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.ai-semantica.com/.well-known/oauth-protected-resource\", error=\"invalid_request\", error_description=\"Authorization required.\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://app.ai-tiles.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.ai-tiles.com/.well-known/oauth-protected-resource/mcp\", scope=\"tiles\", error=\"invalid_token\", error_description=\"sign in from a terminal (Claude Code: claude mcp login tiles; Codex: codex mcp login tiles)\"",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://www.ai-translators.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://taxmcp.ai2fin.com",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +91,7 @@
   },
   {
    "url": "https://api.ai2fin.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +103,7 @@
   },
   {
    "url": "https://ai360feedback.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://aiactdatasummary.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +128,7 @@
   },
   {
    "url": "https://mcp.aiactradar.com/mcp/v1",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +140,7 @@
   },
   {
    "url": "https://mcp.aiagentcycle.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -152,7 +153,7 @@
   },
   {
    "url": "https://mcp.aiakiv.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.aiakiv.com/.well-known/oauth-protected-resource\"",
@@ -164,7 +165,7 @@
   },
   {
    "url": "https://mcp.aiakiv.com/mcp?apps=all",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.aiakiv.com/.well-known/oauth-protected-resource\"",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://aialtfinder.com/api/mcp/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,7 +189,7 @@
   },
   {
    "url": "https://mcp.aianyone.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -200,7 +201,7 @@
   },
   {
    "url": "https://aiapi-pro.com/api/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://aiappsthatwork.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +227,7 @@
   },
   {
    "url": "https://aibenchmarkindex.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +239,7 @@
   },
   {
    "url": "https://silent.aibitious.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -251,7 +252,7 @@
   },
   {
    "url": "https://www.aiblogly.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -263,7 +264,7 @@
   },
   {
    "url": "https://api.aibooma.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +276,7 @@
   },
   {
    "url": "https://api.aibuildermarketplace.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +289,7 @@
   },
   {
    "url": "https://aicapitalindex.com/api/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -301,7 +302,7 @@
   },
   {
    "url": "https://mcp.aicarvideo.com/mcp",
-   "ts": "2026-12-08T04:22:59Z",
+   "ts": "2026-12-14T02:20:02Z",
    "status": 403,
    "sid": false,
    "auth": "",

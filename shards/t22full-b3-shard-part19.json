@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.promptarch.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.promptev.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.promptev.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://promptsharp.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.propamp.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.propamp.ai/mcp/sse",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://proreach.ai/api/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.prosodyai.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://protojoint.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://app.protyus.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://proven-decisions.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.provenskills.ai/labs/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.provenskills.ai/.well-known/oauth-protected-resource/labs/mcp\"",
@@ -139,20 +139,20 @@
   },
   {
    "url": "https://api.provian.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
-   "status": 200,
+   "ts": "2026-12-14T01:51:06Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://gateway.proxygate.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://psbl.ai/api/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://psbl.ai/.well-known/oauth-protected-resource\"",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://app.ptally.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://mcp.pubfi.ai",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://publishwith.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://publishwith.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://pubspace.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://api.pullpush.ai/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.pullpush.ai/.well-known/oauth-protected-resource\", scope=\"mcp:read mcp:write\"",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://www.pulsegate.ai/api/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://punchneedle.ai/api/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://purple8-docintel.fly.dev/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://purple8-graph-sandbox.fly.dev/mcp?profile=starter",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://purple8-graph-sandbox.fly.dev/mcp/sse?profile=starter",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://app.purrplan.ai/api/mcp",
-   "ts": "2026-12-08T03:51:33Z",
+   "ts": "2026-12-14T01:51:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"PurrPlan MCP\", error=\"invalid_request\", error_description=\"Provide a scoped MCP token as a Bearer credential.\", resource_metadata=\"https://app.purrplan.ai/.well-known/oauth-protected-resource\"",

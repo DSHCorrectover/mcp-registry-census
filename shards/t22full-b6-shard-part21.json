@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agents.ai-beauty.bot/beauty-os/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://bommel.bot/api/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://botmarket.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://com.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://mcp.cornelius.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.cornelius.bot/.well-known/oauth-protected-resource\", error=\"invalid_token\"",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://mcp.forum.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://goodbotbad.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://loro.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://mailbox.bot/api/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -119,7 +119,7 @@
   },
   {
    "url": "https://mcp.mamo.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://match.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -144,12 +144,12 @@
   },
   {
    "url": "https://mcp.meet.bot",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": true,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message id: event_1796703090804_ia0vxib8i data: {\"res",
+   "note": "event: message id: event_1797214162421_gq0izliov data: {\"res",
    "v1": "no-mcp",
    "v2": "session-bound",
    "v4": "n/a",
@@ -157,7 +157,7 @@
   },
   {
    "url": "https://myagi.bot/api/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -170,7 +170,7 @@
   },
   {
    "url": "https://mcp.nonplayer.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -183,7 +183,7 @@
   },
   {
    "url": "https://mcp.okapi.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -195,7 +195,7 @@
   },
   {
    "url": "https://persnickety.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -208,7 +208,7 @@
   },
   {
    "url": "https://qed.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -220,7 +220,7 @@
   },
   {
    "url": "https://backroom.sites.tab.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -232,7 +232,7 @@
   },
   {
    "url": "https://mcp.thott.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.thott.bot/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -244,7 +244,7 @@
   },
   {
    "url": "https://api.ttrpg.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -256,7 +256,7 @@
   },
   {
    "url": "https://yeehaw.bot/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -268,7 +268,7 @@
   },
   {
    "url": "https://how.box/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://mcp.snapshot.box",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://mcp.fipe.api.br/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -305,7 +305,7 @@
   },
   {
    "url": "https://rendafixa.api.br/mcp",
-   "ts": "2026-12-08T04:11:28Z",
+   "ts": "2026-12-14T02:09:20Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://hub.rssa.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://structured-output-agent.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://structured-output-agent-c2ddcc.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://structured-output-agent-openai.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://structured-output-mcp-agent-authlib.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://structured-output-mcp-agent-cryptography.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -82,7 +82,7 @@
   },
   {
    "url": "https://structured-output-mcp-agent-instructor.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -95,7 +95,7 @@
   },
   {
    "url": "https://structured-output-mcp-agent-langchain-core.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -108,7 +108,7 @@
   },
   {
    "url": "https://structured-output-mcp-traced-agent.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -121,7 +121,7 @@
   },
   {
    "url": "https://traced-llm-proxy-anthropic.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -134,7 +134,7 @@
   },
   {
    "url": "https://traced-llm-mcp-proxy.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -147,7 +147,7 @@
   },
   {
    "url": "https://traced-llm-proxy.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -160,7 +160,7 @@
   },
   {
    "url": "https://traced-multi-llm-proxy.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://authenticated-mcp-agent-opentelemetry-api.getvda.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://www.getverde.ai/api/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.getverde.ai/.well-known/oauth-protected-resource\"",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://mcp.getwerk.ai",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.getwerk.ai/.well-known/oauth-protected-resource\", scope=\"werk\"",
@@ -210,19 +210,20 @@
   },
   {
    "url": "https://mcp.ghostedit.ai",
-   "ts": "2026-12-08T03:46:21Z",
-   "status": 401,
+   "ts": "2026-12-14T01:44:37Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.ghostedit.ai/.well-known/oauth-protected-resource\", scope=\"posts:read posts:schedule\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.ghostengine.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.ghostengine.ai/.well-known/oauth-protected-resource/api/v1/mcp\"",
@@ -234,7 +235,7 @@
   },
   {
    "url": "https://app.ghostmotion.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -246,7 +247,7 @@
   },
   {
    "url": "https://giantmind.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -258,7 +259,7 @@
   },
   {
    "url": "https://gigaverse.ai/api/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -270,7 +271,7 @@
   },
   {
    "url": "https://giggy.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -282,7 +283,7 @@
   },
   {
    "url": "https://mcp.gighq.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -295,7 +296,7 @@
   },
   {
    "url": "https://amh.giljo.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", scope=\"mcp:read mcp:write mcp:agent\", resource_metadata=\"https://amh.giljo.ai/.well-known/oauth-protected-resource\"",
@@ -307,7 +308,7 @@
   },
   {
    "url": "https://app.giljo.ai/mcp",
-   "ts": "2026-12-08T03:46:21Z",
+   "ts": "2026-12-14T01:44:37Z",
    "status": 403,
    "sid": false,
    "auth": "",

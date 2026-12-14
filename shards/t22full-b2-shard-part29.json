@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://humanproblems.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://humansfix.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://huntboard.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://hustlin.ai/api/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.husverket.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://api.hypaware.ai/v1/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.hypaware.ai/.well-known/oauth-protected-resource/v1/mcp\", scope=\"read report-publish\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://hypernatural.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://api.hypernatural.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://answers.hyperresearch.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.hyperresearch.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://hyperscale0.ai/v1/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://hypnothera.ai/api/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://api.hypotize.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.hypotize.ai/.well-known/oauth-protected-resource\", scope=\"hypotize:read hypotize:write hypotize:delete offline_access\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://recruit.hyreflow.ai/api/v2/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://mcp.i18nagent.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.i18nagent.ai/.well-known/oauth-protected-resource\"",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://i22.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://app.iam360.ai/api/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"fitness\", resource_metadata=\"https://app.iam360.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://mcp.iamcoach.ai",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.iamcoach.ai/.well-known/oauth-protected-resource\"",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://asgi.data.iblai.app/mcp/agent-chat/",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://asgi.data.iblai.app/.well-known/oauth-protected-resource/mcp/agent-chat\"",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://www.iceflower.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"iceflower\", error=\"invalid_token\", scope=\"mcp:read\", resource_metadata=\"https://www.iceflower.ai/.well-known/oauth-protected-resource\"",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://mcp.iceshore.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -261,19 +261,20 @@
   },
   {
    "url": "https://ictihad.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
-   "status": 401,
+   "ts": "2026-12-14T01:46:08Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://ictihad.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.idphoto.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://postie.ieverse.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://mcp.iforgot.ai/mcp",
-   "ts": "2026-12-08T03:47:39Z",
+   "ts": "2026-12-14T01:46:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.iforgot.ai/.well-known/oauth-protected-resource\"",

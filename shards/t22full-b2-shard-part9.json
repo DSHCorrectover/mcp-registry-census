@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.docuguru.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://app.docuwriter.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://doklad.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://doklad.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.donethat.ai/",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.donethat.ai/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.dopamyn.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.dopamyn.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://www.dotpad.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.dotpad.ai/.well-known/oauth-protected-resource/mcp\", scope=\"dotpad:read dotpad:write\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.dotsy.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://nexus.api.dragoneye.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 307,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://api.drastro.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://api.drastro.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://mcp.dravr.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.dravr.ai/.well-known/oauth-protected-resource/mcp\", scope=\"fitness:read fitness:write profile:read profile:write\"",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://app.drawmode.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"drawmode\"",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://dreaminterpreter.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://dreaminterpreter.ai/mcp/journal",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://dreaminterpreter.ai/.well-known/oauth-protected-resource/mcp/journal\", scope=\"journal\"",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://mcp.dreamlit.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://dreamwild.ai/api/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://gateway.drillr.ai/mcp/data",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://gateway.drillr.ai/.well-known/oauth-protected-resource\"",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://mcp.dripmetrics.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://droneintelligence.ai/api/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://{instance}.druks.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://api.dryos.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.dryos.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://www.dryos.ai/api/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -260,7 +260,7 @@
   },
   {
    "url": "https://www.dsght.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://dualsoft.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://duami.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://duskly.ai/mcp",
-   "ts": "2026-12-08T03:43:09Z",
+   "ts": "2026-12-14T01:42:06Z",
    "status": 403,
    "sid": false,
    "auth": "",

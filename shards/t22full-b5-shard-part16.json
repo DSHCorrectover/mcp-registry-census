@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://micropay-test-suite.netlify.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://shigoto-dogu.netlify.app/mcp/order-eval",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://tenderdelta.netlify.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://chess-coach-246271308938.europe-west1.run.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://chess-coach-246271308938.europe-west1.run.app/.well-known/oauth-protected-resource/mcp\"",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://uncork.netlify.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://x402-preflight-grokbot.netlify.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://netrack.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://netrack.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"netrack:read netrack:write offline_access\"",
@@ -93,10 +93,10 @@
   },
   {
    "url": "https://networkly.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://networkly.app/.well-known/oauth-protected-resource\"",
+   "auth": "Bearer resource_metadata=\"https://networkly.app/.well-known/oauth-protected-resource\", scope=\"integrations:read integrations:manage events:read events:write events:publish events:media events:partners events:friendly_communities registrations:read registrations:attributes registrations:checkin registrations:moderate communities:read communities:write messages:send cfp:read cfp:manage proposal_workspace:read proposal_workspace:write speaker_consents:read speaker_consents:decide\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://www.neurorank.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://api.neverblank.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://api.neverblank.app/.well-known/oauth-protected-resource/mcp\"",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://newsmind.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://api.newsmind.app/functions/v1/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"newsmind\", resource_metadata=\"https://newsmind.app/.well-known/oauth-protected-resource/mcp\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.nextanalytica.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://nextconstraint.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://nexusol.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://www.nftm.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://mcp.niar.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://nicetohave.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://nimbli.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://ninedot.app/api/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://nishka.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://apps.noback.page/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://noemic.app/mcp",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://noemic.app/.well-known/oauth-protected-resource/mcp\"",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://mcp.nomac.app/all",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.nomac.app/.well-known/oauth-protected-resource/all\"",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mcp.nomac.app/appstore",
-   "ts": "2026-12-08T04:04:48Z",
+   "ts": "2026-12-14T02:02:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.nomac.app/.well-known/oauth-protected-resource/appstore\"",

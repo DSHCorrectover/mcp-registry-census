@@ -5,20 +5,20 @@
  "results": [
   {
    "url": "https://api.conecto.chat/mcp/email",
-   "ts": "2026-12-08T04:14:25Z",
-   "status": 200,
+   "ts": "2026-12-14T02:12:51Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.conecto.chat/mcp/forms",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/helpdesk",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/invoices",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/newsletters",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/chat",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://mcp.grupy.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.grupy.chat/.well-known/oauth-protected-resource/mcp\", scope=\"grupy:read\"",
@@ -95,7 +95,7 @@
   },
   {
    "url": "https://mumo.chat/api/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -108,7 +108,7 @@
   },
   {
    "url": "https://mumo.chat/api/mcp/oauth",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mumo.chat/.well-known/oauth-protected-resource/api/mcp/oauth\"",
@@ -120,7 +120,7 @@
   },
   {
    "url": "https://muro.chat/api/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -132,7 +132,7 @@
   },
   {
    "url": "https://ocr.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"ocr.chat\", resource_metadata=\"https://ocr.chat/.well-known/oauth-protected-resource\", scope=\"ocr\"",
@@ -144,7 +144,7 @@
   },
   {
    "url": "https://ouragents.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://ouragents.chat/.well-known/oauth-protected-resource\", error=\"invalid_token\"",
@@ -156,7 +156,7 @@
   },
   {
    "url": "https://pdf.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"pdf.chat\", resource_metadata=\"https://pdf.chat/.well-known/oauth-protected-resource\", scope=\"documents\"",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://api.pinku.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://mcp.prelim.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.prelim.chat/.well-known/oauth-protected-resource\", scope=\"mcp:tools\"",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://mcp.probed.chat",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://prowl.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"prowl-mcp\", resource_metadata=\"https://prowl.chat/.well-known/oauth-protected-resource\"",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://api.smat.chat/api/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://splitscreen.chat/api/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"splitscreen\", error=\"invalid_token\", error_description=\"token_invalid\", resource_metadata=\"https://splitscreen.chat/.well-known/oauth-protected-resource/api/mcp\", scope=\"rooms:read messages:write ask\"",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://theorem.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"theorem.chat\", resource_metadata=\"https://theorem.chat/.well-known/oauth-protected-resource\", scope=\"runs\"",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://api.trilo.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.trilo.chat/.well-known/oauth-protected-resource\", scope=\"mcp:read mcp:write\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://uproar.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://uproar.chat/.well-known/oauth-protected-resource\"",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://mcp.vitalink.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://wireup.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://mcp.zorgverzekering.chat/mcp",
-   "ts": "2026-12-08T04:14:25Z",
+   "ts": "2026-12-14T02:12:51Z",
    "status": 403,
    "sid": false,
    "auth": "",

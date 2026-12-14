@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://incorporation-mcp.gvrn.ai",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.gwix.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.gwix.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://gymup.ai/api/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://www.haggl.ai/api/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://www.haggl.ai/api/mcp/merchant",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.haggl.ai/.well-known/oauth-protected-resource/api/mcp/merchant\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.hallwaytest.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.hanare.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.hanare.ai/.well-known/oauth-protected-resource\"",
@@ -90,31 +90,33 @@
   },
   {
    "url": "https://check.hanria.ai/v1/mcp",
-   "ts": "2026-12-08T03:46:48Z",
-   "status": 403,
+   "ts": "2026-12-14T01:45:16Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "v1": "blocked-403",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://check.hanria.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
-   "status": 403,
+   "ts": "2026-12-14T01:45:16Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "v1": "blocked-403",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.harcourtvaluations.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +129,7 @@
   },
   {
    "url": "https://mcp.hardal.ai",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.hardal.ai/.well-known/oauth-protected-resource\", error=\"unauthorized\", error_description=\"Authentication is required to use the Hardal MCP server.\"",
@@ -139,7 +141,7 @@
   },
   {
    "url": "https://harmny.ai/api/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +153,7 @@
   },
   {
    "url": "https://mcp.harny.ai/accounts",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -164,7 +166,7 @@
   },
   {
    "url": "https://mcp.harny.ai/record",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -177,7 +179,7 @@
   },
   {
    "url": "https://mcp.harny.ai/actions",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +192,7 @@
   },
   {
    "url": "https://api.harny.ai/v1/mcp/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +205,7 @@
   },
   {
    "url": "https://mcp.harny.ai/memory",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -216,7 +218,7 @@
   },
   {
    "url": "https://mcp.harny.ai",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +231,7 @@
   },
   {
    "url": "https://dna.hashgrid.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -242,7 +244,7 @@
   },
   {
    "url": "https://healthysleep.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -255,7 +257,7 @@
   },
   {
    "url": "https://mcp.helixar.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -267,19 +269,20 @@
   },
   {
    "url": "https://mcp.hellorep.ai/mcp/v1",
-   "ts": "2026-12-08T03:46:48Z",
-   "status": 401,
+   "ts": "2026-12-14T01:45:16Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"Rep AI MCP\", resource_metadata=\"https://mcp.hellorep.ai/.well-known/oauth-protected-resource/mcp/v1\", scope=\"analytics.read tickets.read\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.hellou.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -291,7 +294,7 @@
   },
   {
    "url": "https://app.helpwell.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.helpwell.ai/.well-known/oauth-protected-resource/mcp\", scope=\"helpwell:read\"",
@@ -303,7 +306,7 @@
   },
   {
    "url": "https://hermitsh.ai/mcp",
-   "ts": "2026-12-08T03:46:48Z",
+   "ts": "2026-12-14T01:45:16Z",
    "status": 403,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://evoost.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://evre.ai/api/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.exa.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.example4.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.guardcell.dev/api/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.guardcell.dev/.well-known/oauth-protected-resource/api/mcp\", error=\"invalid_token\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://sketchpad.exceedloop.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sketchpad.exceedloop.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://app.exceedloop.ai/api/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.exceedloop.ai/.well-known/oauth-protected-resource/api/mcp\", error=\"invalid_token\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://excessionlabs.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://exducer.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.eximagent.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.eximagent.ai/.well-known/oauth-protected-resource\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://exitvalue.ai/api/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://connect.exobench.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.expenselm.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"expenses\", resource_metadata=\"https://mcp.expenselm.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://mcp.explorescience.ai",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"explore-science\", resource_metadata=\"https://mcp.explorescience.ai/.well-known/oauth-protected-resource\"",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://mcp-github-registry.explorium.ai/sse",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://mcp-github-registry.explorium.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://mcp.extend.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authorization required\", resource_metadata=\"https://mcp.extend.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://eykon.ai/api/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://app.ezel.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -235,7 +235,7 @@
   },
   {
    "url": "https://mcp.fabeo.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.fabeo.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -247,7 +247,7 @@
   },
   {
    "url": "https://mcp.facesign.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -260,7 +260,7 @@
   },
   {
    "url": "https://mcp.factori.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.factori.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://project-context.fairmind.ai/mcp/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -284,7 +284,7 @@
   },
   {
    "url": "https://agent.falpha.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://familylore.ai/mcp",
-   "ts": "2026-12-08T03:45:11Z",
+   "ts": "2026-12-14T01:42:49Z",
    "status": 200,
    "sid": false,
    "auth": "",

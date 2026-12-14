@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://dados.anotae.app.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://classificado.app.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://dmcommerce.app.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.9bot.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.9bot.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://corrida.metroquadrado.workers.dev/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://api.adoteca.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://app.adseditor.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.adseditor.com.br/.well-known/oauth-protected-resource\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.adseditor.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://app.advplan.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://agentspace.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://agentspace.com.br/.well-known/oauth-protected-resource\", scope=\"space\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://api.all4clinic.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://andreprazeresimoveis.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://apipj.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://app.asking.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://www.asttec.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://plataforma.auroraconcierge.com.br/api/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://mcp.agents.trydak.com/mcp-monetize",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://plugin.babacerta.com.br/claude/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,19 +227,19 @@
   },
   {
    "url": "https://api.bfocus.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
-   "status": 403,
+   "ts": "2026-12-14T02:09:34Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://api.bfocus.com.br/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://www.binobo.com.br/tabelas/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://bitvisual.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://catalogo.blucher.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,19 +278,20 @@
   },
   {
    "url": "https://api.brasilnfe.com.br/services/Mcp",
-   "ts": "2026-12-08T04:11:42Z",
-   "status": 403,
+   "ts": "2026-12-14T02:09:34Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.bridgeaibrasil.com.br/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -302,7 +303,7 @@
   },
   {
    "url": "https://www.brindesbrasil.com.br/wp-json/bb/v1/mcp",
-   "ts": "2026-12-08T04:11:42Z",
+   "ts": "2026-12-14T02:09:34Z",
    "status": 200,
    "sid": true,
    "auth": "",

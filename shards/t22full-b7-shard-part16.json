@@ -5,19 +5,20 @@
  "results": [
   {
    "url": "https://api.clienzo.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
-   "status": 401,
+   "ts": "2026-12-14T02:14:41Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://api.clienzo.co/.well-known/oauth-protected-resource/mcp\", scope=\"posts:read posts:write media:write connections:read comments:read comments:write offline_access\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://bot.clutch.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +30,7 @@
   },
   {
    "url": "https://mcp.colossalcapital.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -42,7 +43,7 @@
   },
   {
    "url": "https://elyreon-payload-validator.colt2822.workers.dev/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -55,7 +56,7 @@
   },
   {
    "url": "https://elyraon.com.co/agents/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +68,7 @@
   },
   {
    "url": "https://api.met.meteor.com.co/api/v1/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.met.meteor.com.co/.well-known/oauth-protected-resource/api/v1/mcp\"",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://mcp.connic.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://contextovigente.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://mcp.contraption.co/",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://mcp.cookie-compliance.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +128,7 @@
   },
   {
    "url": "https://mcp.cookie-compliance.co/mcp/account",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +140,7 @@
   },
   {
    "url": "https://plan.corpushq.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +152,7 @@
   },
   {
    "url": "https://api.cosign.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"cosign-mcp\", resource_metadata=\"https://api.cosign.co/.well-known/oauth-protected-resource/mcp\", scope=\"member:read member:write\"",
@@ -163,7 +164,7 @@
   },
   {
    "url": "https://cosmicchemistry.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +176,7 @@
   },
   {
    "url": "https://app.creativeclaw.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +188,7 @@
   },
   {
    "url": "https://mcp.crevio.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,33 +200,33 @@
   },
   {
    "url": "https://crossandcovenant.co/api/mcp/bible",
-   "ts": "2026-12-08T04:16:41Z",
-   "status": 0,
+   "ts": "2026-12-14T02:14:41Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://crossandcovenant.co/api/mcp/church-year",
-   "ts": "2026-12-08T04:16:41Z",
-   "status": 0,
+   "ts": "2026-12-14T02:14:41Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://chat.curie.app/api/mcp/global",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://chat.curie.app/api/mcp/{shop_id}",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +250,7 @@
   },
   {
    "url": "https://cuvo.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +262,7 @@
   },
   {
    "url": "https://cave-motion.darkknightcave.workers.dev/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -274,7 +275,7 @@
   },
   {
    "url": "https://datacandy.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://api.datafiniti.co/v4/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.datafiniti.co/.well-known/oauth-protected-resource/v4/mcp\"",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://mcp.datamagnet.co/mcp",
-   "ts": "2026-12-08T04:16:41Z",
+   "ts": "2026-12-14T02:14:41Z",
    "status": 403,
    "sid": false,
    "auth": "",

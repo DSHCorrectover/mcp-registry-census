@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.patentdata.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.patentreply.ai/mcp/v2",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.pathbound.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://app.pathhub.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.pathhub.ai/.well-known/oauth-protected-resource/mcp\", scope=\"read write ai\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.pauhu.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://paygenthq.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://paygenthq.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://api.paylyte.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://managed.payments.ai/api/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mor.payments.ai/api/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"PAI Managed MCP\", resource_metadata=\"https://mor.payments.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"merchant:create merchant:read merchant:go_live product:create product:read docs:read checkout:read checkout:write\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://paywith.payzilla.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://chat.pdfassistant.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"openid email\", resource_metadata=\"https://chat.pdfassistant.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -140,19 +140,19 @@
   },
   {
    "url": "https://api.peakflo.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
-   "status": 401,
+   "ts": "2026-12-14T01:50:27Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://api.peakflo.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://pechincha.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://holdkit.peerfoundry.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://run.peerfoundry.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://typedpull.peerfoundry.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://api.penholder.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://pensero.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Pensero MCP\", resource_metadata=\"https://pensero.ai/.well-known/oauth-protected-resource\"",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://eu.pensero.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Pensero MCP\", resource_metadata=\"https://eu.pensero.ai/.well-known/oauth-protected-resource\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://mcp.pensionhunter.ai",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.peoplescourt.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.peoplescourt.ai/.well-known/oauth-protected-resource/mcp\", scope=\"cases:read\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://playground.percia.ai/mcp/directory",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://www.peregrini.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://proxy.perfectmemory.ai/api/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://proxy.perfectmemory.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp\"",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://app.perfloop.ai/mcp",
-   "ts": "2026-12-08T03:50:38Z",
+   "ts": "2026-12-14T01:50:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"unauthorized\", error_description=\"Authorization needed\", resource_metadata=\"https://app.perfloop.ai/.well-known/oauth-protected-resource\"",

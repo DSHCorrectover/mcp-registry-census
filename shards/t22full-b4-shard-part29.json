@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://altcoinchasershq.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.alterphone.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.altorbit.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://sync.altplan.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://sync.altplan.app/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.ambernotes.app",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.amendment.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://{ATLAS_MCP_URL}",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://{ATLAS_HOST}/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://anamneseai.app/api/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mcp.andock.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://mcp.anjal.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.anjal.app/.well-known/oauth-protected-resource\"",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://api.annoty.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.anyscribe.app",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.anyscribe.app/.well-known/oauth-protected-resource\"",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://apick.app/mcp/ai",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://apick.app/mcp/all",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://apick.app/mcp/business",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://apick.app/mcp/convert",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -218,7 +218,7 @@
   },
   {
    "url": "https://apick.app/mcp/finance",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -231,7 +231,7 @@
   },
   {
    "url": "https://apick.app/mcp/identity",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -244,7 +244,7 @@
   },
   {
    "url": "https://apick.app/mcp/ocr",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://apick.app/mcp/skills",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://apick.app/mcp/subagent",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://apick.app/mcp/vision",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -294,7 +294,7 @@
   },
   {
    "url": "https://apick.app/mcp/web",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -307,7 +307,7 @@
   },
   {
    "url": "https://mcp.apiguru.app/mcp",
-   "ts": "2026-12-08T03:58:34Z",
+   "ts": "2026-12-14T01:58:21Z",
    "status": 200,
    "sid": false,
    "auth": "",

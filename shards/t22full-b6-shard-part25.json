@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.obm.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://obraaberta.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://observatoriobr.com.br/api/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,19 +43,19 @@
   },
   {
    "url": "https://oiair.com.br/api/mcp",
-   "ts": "2026-12-08T04:12:14Z",
-   "status": 403,
+   "ts": "2026-12-14T02:10:12Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://omofi.com.br/api/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,19 +67,20 @@
   },
   {
    "url": "https://mcp.metis.opah.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
-   "status": 401,
+   "ts": "2026-12-14T02:10:12Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.oportunidados.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.oportunidados.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://mcp.orkestraai.com.br/mcp/conector",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.orkestraai.com.br/.well-known/oauth-protected-resource/mcp/conector\"",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://ouzap.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://mcp.paymid.com.br/mcp/claude",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.paymid.com.br/.well-known/oauth-protected-resource/mcp/claude\", scope=\"bridges:read bridges:write referrals:read referrals:write\"",
@@ -127,7 +128,7 @@
   },
   {
    "url": "https://pegarex.com.br/api/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -139,7 +140,7 @@
   },
   {
    "url": "https://perpetuus-crm-mcp.services.perpetuus.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://perpetuus-crm-mcp.services.perpetuus.com.br/.well-known/oauth-protected-resource/mcp\", scope=\"crm:read crm:write chat:read chat:write ai:control campaign:read\"",
@@ -151,7 +152,7 @@
   },
   {
    "url": "https://precedentes.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +164,7 @@
   },
   {
    "url": "https://app.prosacrm.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.prosacrm.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -175,7 +176,7 @@
   },
   {
    "url": "https://mcp.racingtickets.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +188,7 @@
   },
   {
    "url": "https://rebasedev.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,7 +200,7 @@
   },
   {
    "url": "https://reciba.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -211,7 +212,7 @@
   },
   {
    "url": "https://redentia-api.saraivada.com/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -223,7 +224,7 @@
   },
   {
    "url": "https://www.rgfisioequiropraxia.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -236,7 +237,7 @@
   },
   {
    "url": "https://rolesemsp.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +249,7 @@
   },
   {
    "url": "https://rushcrm.com.br/api/v1/mcp/{slug}",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"RushCRM MCP\", resource_metadata=\"https://rushcrm.com.br/.well-known/oauth-protected-resource/api/v1/mcp/%7Bslug%7D\"",
@@ -260,7 +261,7 @@
   },
   {
    "url": "https://mcp.salvy.com.br/mcp",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.salvy.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -272,7 +273,7 @@
   },
   {
    "url": "https://scrypta.com.br/mcp/compraracoes",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -284,7 +285,7 @@
   },
   {
    "url": "https://scrypta.com.br/mcp/guapissimas",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +297,7 @@
   },
   {
    "url": "https://scrypta.com.br/mcp/scrypta",
-   "ts": "2026-12-08T04:12:14Z",
+   "ts": "2026-12-14T02:10:12Z",
    "status": 403,
    "sid": false,
    "auth": "",

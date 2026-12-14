@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.forkmate.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.forkmate.ai/",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.formist.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.formist.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://fortare.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"fortnox:read\", resource_metadata=\"https://fortare.ai/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://app.fortunest.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://app.fortunest.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://app.fortunest.ai/mcp/demo",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.forumtrust.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.fotogenic.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"fotogenic-mcp\", resource_metadata=\"https://mcp.fotogenic.ai/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"Fotogenic MCP requires OAuth. Sign in to Fotogenic MCP from your MCP client, then retry the request.\", error_uri=\"https://account.fotogenic.ai/?destination=mcp&entry_context=mcp\", scope=\"product.read assets.read generation.description generation.configuration generation.image generation.variation generation.fixImage generation.enhance generation.model generation.adVisuals generation.campaignSet generation.video.studio brand.read brand.write billing.read history.read\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.foura.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.frameo.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://framethrower.ai/api/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://free.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"free.ai\", resource_metadata=\"https://free.ai/.well-known/oauth-protected-resource\", scope=\"free\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.frekto.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://freudly.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://www.frontierdesk.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://app.frontmost.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.frontmost.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://mcp.fudge.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://fugentic.mcp.fugentic.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,20 +226,20 @@
   },
   {
    "url": "https://fukushi.ai/api/mcp",
-   "ts": "2026-12-08T03:45:54Z",
-   "status": 200,
+   "ts": "2026-12-14T01:43:20Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://fullmakt.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://fullmakt.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://riseiq-bigcommerce-production.up.railway.app/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://riseiq-bigcommerce-production.up.railway.app/.well-known/oauth-protected-resource/mcp\", scope=\"deepread:read\"",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://horizoniq.fundas.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://horizoniq.fundas.ai/.well-known/oauth-protected-resource/mcp\", scope=\"horizoniq\"",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://skyread.fundas.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://skyread.fundas.ai/.well-known/oauth-protected-resource/mcp\", scope=\"horizoniq\"",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://api.funkel.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://mcp.funlet.ai/mcp",
-   "ts": "2026-12-08T03:45:54Z",
+   "ts": "2026-12-14T01:43:20Z",
    "status": 403,
    "sid": false,
    "auth": "",

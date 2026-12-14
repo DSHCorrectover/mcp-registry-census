@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://oathready.ca/api/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://ohey.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://ohey.ca/.well-known/oauth-protected-resource/mcp\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://ohey.ca/mcp/research",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.omniaauto.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://sairen.omniapps.ca/sse",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://parksopen.ca/api/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://princegeorgepulse.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://mcp.pulga.ca",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://regmap.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://www.roofmanager.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://api.setttle.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.setttle.ca/.well-known/oauth-protected-resource\"",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://shoregrade.ca/api/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://transit.sitesy.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.sitesy.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://sophialabs.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://agr.speedydrone.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://mcp.sreddy.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://structureclerk.ca/api/mcp-http",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,20 +227,20 @@
   },
   {
    "url": "https://swiftsign.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
-   "status": 200,
+   "ts": "2026-12-14T02:11:02Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
-   "v1": "no-mcp",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.taparcelle.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.taparcelle.ca/.well-known/oauth-protected-resource/mcp\"",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://tolca.tonbot.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://tradebasis.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,20 +278,20 @@
   },
   {
    "url": "https://tripfinder.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
-   "status": 200,
+   "ts": "2026-12-14T02:11:02Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://veilpoint.ca/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://wedkit.ca/api/mcp",
-   "ts": "2026-12-08T04:13:00Z",
+   "ts": "2026-12-14T02:11:02Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"wedding:read guests:write rsvp:write site:write\", resource_metadata=\"https://wedkit.ca/.well-known/oauth-protected-resource/api/mcp\"",

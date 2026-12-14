@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.arrowmem.ca/x402-us-fda-recalls",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.artsdata.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://mcp.assetlab.ca",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.assetlab.ca/.well-known/oauth-protected-resource\"",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.augureai.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"augure-mcp\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.bakhour.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.bluecraneworks.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://api.builddata.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.builddata.ca/.well-known/oauth-protected-resource\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://canada-payroll.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://ccpcrate.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://www.commercialgaragedoorman.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,20 +127,19 @@
   },
   {
    "url": "https://mcp.creditgps.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
-   "status": 200,
+   "ts": "2026-12-14T02:10:58Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
-   "v1": "no-mcp",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.criticalpathpartners.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -153,7 +152,7 @@
   },
   {
    "url": "https://dentalcostfinder.ca/api/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +164,7 @@
   },
   {
    "url": "https://dinilu.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +177,7 @@
   },
   {
    "url": "https://dispola.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -190,7 +189,7 @@
   },
   {
    "url": "https://www.doctr.ca/mcp/platform",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://www.doctr.ca/.well-known/oauth-protected-resource/mcp/platform\"",
@@ -202,7 +201,7 @@
   },
   {
    "url": "https://effset.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -215,7 +214,7 @@
   },
   {
    "url": "https://entogo.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +226,7 @@
   },
   {
    "url": "https://innov.fillio.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://www.findinghorizons.ca/api/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"finding-horizons-mcp\", error=\"invalid_token\", error_description=\"Unauthorized - sign in with OAuth, or use your personal link (?key=fh_mcp_..., from www.findinghorizons.ca/connect or the app: Profile > Connect your AI), sent as an Authorization: Bearer credential.\", resource_metadata=\"https://www.findinghorizons.ca/api/mcp/oauth/protected-resource\", scope=\"reference:read places:read places:write trips:read trips:write itinerary:read itinerary:write bookings:read budget:read budget:write live:read gameplay:read gameplay:write ai:replan ai:import trips:manage collections:read collections:write guides:read roadtrips:read tasks:read tasks:write events:read events:write chapters:read chapters:write journal:read journal:write preferences:read reminders:write\"",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://findmyfarmer.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://api.fonciq.ca/v1/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +275,7 @@
   },
   {
    "url": "https://mcp.fonciq.ca/v1/",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +287,7 @@
   },
   {
    "url": "https://freelancertax.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +299,7 @@
   },
   {
    "url": "https://www.garagedoorman.ca/mcp",
-   "ts": "2026-12-08T04:12:51Z",
+   "ts": "2026-12-14T02:10:58Z",
    "status": 403,
    "sid": false,
    "auth": "",

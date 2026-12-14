@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://apis.fotohub.app/mcp/",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://founderhood.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.foxli.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.foxli.app/.well-known/oauth-protected-resource\", scope=\"read write\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.fplai.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.fplai.app/.well-known/oauth-protected-resource/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://studio.frame24.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://framebench.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://framezone.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.frankki.app",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.frankki.app/.well-known/oauth-protected-resource/api/mcp/v1\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://freshleads.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://frontierstack.app/plugin/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://frtracker.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.fryd.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://fundingtracker.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://api.furnigen.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://futbolatlas.app/mcp?via=manifest",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://g-guest.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://app.galaxyunit.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.galaxyunit.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"read write\"",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://gamecollecting.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://gamedayweather.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://gamegene.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://gamegene.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://ganty.app/api/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://gardeners-almanac.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://gardeners-almanac.app/.well-known/oauth-protected-resource/mcp\"",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://mcp.gearcheck.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\"",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://mcp.geneh.app/mcp",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.geneh.app/.well-known/oauth-protected-resource/mcp\", error_description=\"Sign in with your Geneh account, or send your API key as a Bearer token.\"",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mcp.genlook.app",
-   "ts": "2026-12-08T04:01:49Z",
+   "ts": "2026-12-14T02:00:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Valid OAuth access token required\", resource_metadata=\"https://mcp.genlook.app/.well-known/oauth-protected-resource\"",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://aderlo.cloud/api/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://aderlo.cloud/.well-known/oauth-protected-resource/api/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.aevia.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://agent-tools.cloud/mcp-discovery/",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.agenteconomy.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://accounting.amore.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://accounting.amore.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"fortnox:read fortnox:write\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://byra.amore.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://byra.amore.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"fortnox:read fortnox:write\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://bolag.amore.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://bolag.amore.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"fortnox:read fortnox:write\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.anythink.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.anythink.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -103,20 +103,20 @@
   },
   {
    "url": "https://api.araras.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
-   "status": 200,
+   "ts": "2026-12-14T02:13:16Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.artibot.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"zhijiangyun-public-mcp\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://atatravel.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://{workspace}.attache.cloud/api/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://basebalance.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://bisque.cloud/presentations/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://mcp.blitz.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"blitz.cloud\", resource_metadata=\"https://mcp.blitz.cloud/.well-known/oauth-protected-resource\", scope=\"mcp:tools\"",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://api.briq.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.briq.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"briq\"",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://{domain}/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://my.cahut.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://my.cahut.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://shardlink-control-plane-6phhkg3f2q-ts.a.run.app/v1/mcp/streamable",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://app.clawspan.cloud/v1/mcp/streamable",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.cloudhpc.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.cloudhpc.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"cloudhpc\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://vigia.coredls.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://dchub.cloud/mcp",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://dchub.cloud/mcp/registry",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://dchub.cloud/mcp/claude",
-   "ts": "2026-12-08T04:14:51Z",
+   "ts": "2026-12-14T02:13:16Z",
    "status": 200,
    "sid": false,
    "auth": "",

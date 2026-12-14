@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://dchub.cloud/mcp/grok",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://dchub.cloud/mcp/oauth",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://dchub.cloud/.well-known/oauth-protected-resource/mcp/oauth\", scope=\"openid profile email offline_access\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://dchub.cloud/mcp/core",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://hypnoticpatterns.doner.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://www.easybits.cloud/api/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.easybits.cloud/.well-known/oauth-protected-resource/api/mcp\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://app.eresourcescheduler.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://app.eresourcescheduler.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://app.estiba.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://extracto.cloud/api/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://api.fetcher.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.fikst.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.fikst.cloud/.well-known/oauth-protected-resource\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.findagent.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.findagent.cloud/.well-known/oauth-protected-resource/mcp\", error=\"missing_token\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://freebase.cloud/api/mcp/{token}",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.frely.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://mcp.frely.cloud/mcp/public",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://freshleads.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://freshleads.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"api\"",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://mcp.gagarin.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gagarin.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"deploy\"",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://hoboworks.cloud/agent-market/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://aval.srv1024618.hstgr.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.hutir.dev/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"hutir\", error=\"invalid_token\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://www.imado.cloud/api/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.imado.cloud/.well-known/oauth-protected-resource/api/mcp\", scope=\"mail:read mail:write setup:manage\"",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://iox-dispatch.matt-merutech.workers.dev/mcp?worker={project_slug}",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://api.keirolabs.cloud/mcp/api",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://kodshop.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://mcp.fra.korpus.cloud/mcp",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mcp.fra.korpus.cloud/",
-   "ts": "2026-12-08T04:15:03Z",
+   "ts": "2026-12-14T02:13:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.fra.korpus.cloud/.well-known/oauth-protected-resource\"",

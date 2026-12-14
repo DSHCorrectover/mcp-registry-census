@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.cirra.ai/sfdc/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://citepath.ai/api/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.citybook.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.clarid.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.clarid.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Clarid MCP\", resource_metadata=\"https://api.clarid.ai/.well-known/oauth-protected-resource\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://www.claritytrack.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://clawfc.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.clawfetch.ai/mcp",
-   "ts": "2026-12-08T03:40:31Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://clawfight.ai/mcp",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://clawfight.ai/mcp/oauth",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.clawterminal.ai",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://cleanvector.ai/api/mcp",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://api.cleanvoice.ai/mcp",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.cleanvoice.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.clearkeep.ai/mcp",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.clearkeep.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://app.cleartape.ai/mcp",
-   "ts": "2026-12-08T03:40:32Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://www.clearthesis.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://clearvoyance.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://app.cleve.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.cleve.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://app.clevera.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://app.clevera.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://app.clevra.ai/api/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Connect Clevra to continue\", resource_metadata=\"https://app.clevra.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://mcp.clipflux.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.clipflux.ai/.well-known/oauth-protected-resource\"",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://clipstudio.ai/api/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://clonekit.ai/mcp",
-   "ts": "2026-12-08T03:40:33Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://clonekit.ai/.well-known/oauth-protected-resource\", scope=\"profile email\"",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://mcp.cloudbrowser.ai",
-   "ts": "2026-12-08T03:40:34Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://cloudcrane.ai/api/build/mcp",
-   "ts": "2026-12-08T03:40:34Z",
+   "ts": "2026-12-14T01:40:37Z",
    "status": 403,
    "sid": false,
    "auth": "",

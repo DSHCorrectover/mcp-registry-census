@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.klynx.ai/api/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.klynx.ai/.well-known/oauth-protected-resource\", scope=\"openid email\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.klype.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.klype.ai/.well-known/oauth-protected-resource/api/v1/mcp\", scope=\"context:read drafts:write approvals:read\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://knotr.ai/mcp/v1",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Missing+Authorization+header\", resource_metadata=\"https://knotr.ai/.well-known/oauth-protected-resource/mcp/v1\", scope=\"mcp_read mcp_write openid profile email\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://knowdrive.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://knowdrive.ai/.well-known/oauth-protected-resource/api/v1/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://knowledgegrid.ai/api/external/v1/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://knowledgeporridge.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://www.kognai.ai/v1/golden-kog/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://www.kognai.ai/v1/labor/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://kojen.ai/api/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://kojen.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://app.kolect.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://kolens.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://mcp.kolonie.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 525,
    "sid": false,
    "auth": "",
@@ -152,19 +152,20 @@
   },
   {
    "url": "https://raabta.komyosys.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
-   "status": 401,
+   "ts": "2026-12-14T01:47:17Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"raabta\", resource_metadata=\"https://raabta.komyosys.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://konshus.ai/api/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://api.kontato.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kontato\", resource_metadata=\"https://api.kontato.ai/.well-known/oauth-protected-resource\"",
@@ -188,7 +189,7 @@
   },
   {
    "url": "https://mcp.kooma.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -200,7 +201,7 @@
   },
   {
    "url": "https://app.koppar.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://api.korala.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://api.korely.ai/agent/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://mcp.korey.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Korey\", resource_metadata=\"https://mcp.korey.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -249,7 +250,7 @@
   },
   {
    "url": "https://mcp.kosmodrom.ai",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.kosmodrom.ai/.well-known/oauth-protected-resource\", scope=\"read write offline_access\"",
@@ -261,7 +262,7 @@
   },
   {
    "url": "https://mcp-pat.kosmodrom.ai",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kosmodrom\"",
@@ -273,7 +274,7 @@
   },
   {
    "url": "https://account.kottos.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +286,7 @@
   },
   {
    "url": "https://data.kottos.ai/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +298,7 @@
   },
   {
    "url": "https://api.krater.ai/v1/mcp",
-   "ts": "2026-12-08T03:48:21Z",
+   "ts": "2026-12-14T01:47:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.krater.ai/.well-known/oauth-protected-resource/v1/mcp\"",

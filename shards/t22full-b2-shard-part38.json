@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.libelus.ai",
-   "ts": "2026-12-08T03:48:40Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.libelus.ai/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.libers.ai/mcp/libers-suite",
-   "ts": "2026-12-08T03:48:40Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.libers.ai/.well-known/oauth-protected-resource/mcp/libers-suite\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.licensy.ai/mcp",
-   "ts": "2026-12-08T03:48:40Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.licensy.ai/.well-known/oauth-protected-resource\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://sciground-api-mcp-845495614928.us-west2.run.app/mcp",
-   "ts": "2026-12-08T03:48:40Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sciground-api-mcp-845495614928.us-west2.run.app/.well-known/oauth-protected-resource/mcp\", scope=\"sciground:access\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.lifeisagame.ai/mcp/conquer-fear",
-   "ts": "2026-12-08T03:48:40Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://signal.lifeisagame.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://signal.lifeisagame.ai/.well-known/oauth-protected-resource\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://lifescenario.ai/api/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://lightdrift.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://app.lightray.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://api.limitguard.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://tools.limpide.ai/mcp?via=registry",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://api.limurse.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"limurse\", resource_metadata=\"https://api.limurse.ai/.well-known/oauth-protected-resource\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.limy.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:read\", resource_metadata=\"https://mcp.limy.ai/.well-known/oauth-protected-resource\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.line9.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://app.linedesk.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.linedesk.ai/.well-known/oauth-protected-resource/mcp\", scope=\"workspace\"",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://app.linkdeal.ai/api/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://api.linkgents.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.linkgents.ai/.well-known/oauth-protected-resource/mcp\", scope=\"agent\"",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://app.linkitapp.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.linkitapp.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.linkly.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://linof.ai/api/apps/6a562086cd3bd1e44e0d4c3d/functions/docsMcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://api.liquidagent.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://router.inference.ai.exchange/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 451,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://listplus.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://mcp.litescribe.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://livecontext.ai/mcp",
-   "ts": "2026-12-08T03:48:41Z",
+   "ts": "2026-12-14T01:47:52Z",
    "status": 403,
    "sid": false,
    "auth": "",

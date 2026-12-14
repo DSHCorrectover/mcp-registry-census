@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://everynumber.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://evlek.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.factograph.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://api.factograph.app/api/k/{store_id}/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://smganoolzufsdtudhdkr.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://smganoolzufsdtudhdkr.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://fairstash.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://fakto.app/fakturownia/stream",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://fakto.app\", error=\"invalid_token\", error_description=\"Missing or invalid Fakturownia credentials\"",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://fakto.app/wfirma/stream",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://fakto.app\", error=\"invalid_token\", error_description=\"Missing or invalid credentials\"",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://famlore.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://fantastic.app/c/mcp-registry/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://fantastic.app/.well-known/oauth-protected-resource/c/mcp-registry/mcp\"",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://fanzero.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://farefacts.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,19 +154,19 @@
   },
   {
    "url": "https://api.fastclip.it/mcp",
-   "ts": "2026-12-08T04:01:23Z",
-   "status": 403,
+   "ts": "2026-12-14T01:59:39Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"FastClip MCP\", resource_metadata=\"https://api.fastclip.it/.well-known/oauth-protected-resource/mcp\", scope=\"clips\"",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://assistant.favorize.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://fawtar.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://app.faylee.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Faylee MCP\", resource_metadata=\"https://app.faylee.app/.well-known/oauth-protected-resource\"",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://fdbck.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://featurevote.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://featurevote.app/.well-known/oauth-protected-resource\"",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://api.featury.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://api.incubator.blynkai.app/v1/health/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.incubator.blynkai.app/.well-known/oauth-protected-resource/v1/health/mcp\", scope=\"health:read\"",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://mcp.fftcompanion.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://filmagic.app/api/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://filmee.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://filmee.app/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email\"",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://filmfx.app/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://ff-api.finfam.app/mcp/mcp",
-   "ts": "2026-12-08T04:01:23Z",
+   "ts": "2026-12-14T01:59:39Z",
    "status": 200,
    "sid": true,
    "auth": "",

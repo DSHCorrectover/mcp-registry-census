@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://satohub.ai/api/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://satoshidata.ai/mcp/v1/",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.sayitagain.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://api.saypage.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.saypage.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://scamverify.ai/api/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://mcp.schemalabs.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.schemalabs.ai/.well-known/oauth-protected-resource/mcp\", scope=\"read run serve manage\"",
@@ -80,20 +80,20 @@
   },
   {
    "url": "https://schoolwise.ai/api/mcp/public",
-   "ts": "2026-12-08T03:52:57Z",
-   "status": 0,
+   "ts": "2026-12-14T01:52:44Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.scite.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://mcp.scopera.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.scopera.ai/.well-known/oauth-protected-resource/mcp\", scope=\"records:read records:write actions:trigger apps:build\"",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://{workspace}.scopera.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://scoreia.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://scoreia.ai/forge/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://scoreia.ai/open-labyrinth/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://mcp.scout7.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authorization required\", resource_metadata=\"https://mcp.scout7.ai/.well-known/oauth-protected-resource\"",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://mcp.scrapewise.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Scrapewise MCP\", resource_metadata=\"https://mcp.scrapewise.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read mcp:full\"",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://app.screenweaver.ai/api/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.screenweaver.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://screwtape.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://mcp.sealgate.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://orbit.seamtro.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://mcp.seaotter.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://searchconsole.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -265,19 +265,19 @@
   },
   {
    "url": "https://searcheros.ai/api/mcp",
-   "ts": "2026-12-08T03:52:57Z",
-   "status": 404,
+   "ts": "2026-12-14T01:52:44Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"Searcher OS\", resource_metadata=\"https://searcheros.ai/.well-known/oauth-protected-resource/api/mcp\"",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://searcheros.ai/api/mcp/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://models.searchit-agent.ai/mcp",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"searchit\", resource_metadata=\"https://models.searchit-agent.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:models\"",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://searchshopai-mcp.fly.dev/mcp/la-luer",
-   "ts": "2026-12-08T03:52:57Z",
+   "ts": "2026-12-14T01:52:44Z",
    "status": 200,
    "sid": false,
    "auth": "",

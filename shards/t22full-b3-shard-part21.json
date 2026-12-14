@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://radmail.ai/api/mcp/sandbox",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.ragjur.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://ai-sdr-mcp.ragworks.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://ai-sdr-mcp.ragworks.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.rainfrog.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.rainfrog.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.raisonn.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.raisonn.ai/.well-known/oauth-protected-resource\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.rallyprop.ai?key={api_key}",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.rallyprop.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://mcp.rallyprop.ai",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.rallyprop.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://worker.rams.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://rankera.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://mcp.rankspot.ai",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing API key\", resource_metadata=\"https://mcp.rankspot.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://mcp.ranla.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://mcp.rapportscore.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.rapportscore.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.ravenmcp.ai/api/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.rawa.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://mcp.rayana.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://reachkit.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://reachkit.ai/.well-known/oauth-protected-resource\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://mcp.readyink.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.readyink.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://rnfonkwthefktfvfwypr.supabase.co/functions/v1/mcp-server",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://realastat.ai/api/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 402,
    "sid": false,
    "auth": "",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://mcp.realestate-analytics.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://verifeye-mcp-server.realeyes.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.realtimeapi.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://realtimer.ai/api/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://realton.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://realton.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://app.realtypad.ai/mcp",
-   "ts": "2026-12-08T03:51:59Z",
+   "ts": "2026-12-14T01:51:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.realtypad.ai/.well-known/oauth-protected-resource/mcp\"",

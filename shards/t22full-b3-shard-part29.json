@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://searchshopai-mcp.fly.dev/mcp/apostleman",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://api.secapi.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.securelend.ai/v1/lender/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.securelend.ai/.well-known/oauth-protected-resource/v1/lender/mcp\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.securenow.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.securenow.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read mcp:write\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://seedara.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://api.seendb.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.seendb.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.sekai.ai/mcp/directory",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.sekai.ai/.well-known/oauth-protected-resource/mcp/directory\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://sekura.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.selda.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.selda.ai/.well-known/oauth-protected-resource\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.seldons.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://index.seleya.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.seleya.ai",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://selfe.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://app.sellantica.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.sellantica.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp:read mcp:write\"",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://www.sellerforge.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.sellerforge.ai/api/mcp/.well-known/oauth-protected-resource\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://api.sellermate.ai/mcp/sse",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.sellermate.ai/.well-known/oauth-protected-resource\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp.seltz.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.seltz.ai/.well-known/oauth-protected-resource/mcp\", scope=\"seltz:read\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://app.semata.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.semata.ai/.well-known/oauth-protected-resource\"",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://semly.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://mcp.senaro.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://mcp.send4.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.send4.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://sendafax.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sendafax\", resource_metadata=\"https://sendafax.ai/.well-known/oauth-protected-resource\"",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://sendfast.ai/api/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://api.sendguard.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://sendinel.ai/mcp",
-   "ts": "2026-12-08T03:53:11Z",
+   "ts": "2026-12-14T01:52:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sendinel.ai/.well-known/oauth-protected-resource\"",

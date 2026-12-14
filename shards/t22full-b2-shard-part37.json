@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://exchange.lamdis.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://lanmao.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.ae.app.lansy.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"invalid or missing token\", resource_metadata=\"https://api.ae.app.lansy.ai/.well-known/oauth-protected-resource\", scope=\"artifact:read\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.last-price.ai/api/mcp/rpc",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://api.last-price.ai/api/mcp/rpc?profile=lean",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://soar-api.nevada-f99.workers.dev/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://geocp.latlong.ai/mcp/",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -94,7 +94,7 @@
   },
   {
    "url": "https://latticenet.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://api.lattiq.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mcp.law.ai",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://mcp.lazyads.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\"",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://mcp.leadfuzion.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -156,7 +156,7 @@
   },
   {
    "url": "https://mcp.leadlock.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.leadlock.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://mcp.leadmcp.ai",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.leadmcp.ai/.well-known/oauth-protected-resource\"",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://leakremover.ai/api/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"LeakRemover\", scope=\"leaks:read leaks:report\", resource_metadata=\"https://leakremover.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://leapsteps.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://leconfidant.ai/api/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://legitreviews.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://lendb.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://app.lenshub.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=https://app.lenshub.ai/.well-known/oauth-protected-resource",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://mcp.letsship.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -267,7 +267,7 @@
   },
   {
    "url": "https://mcp.levelfour.ai/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://mcp.lexiel.ai",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.lexiel.ai/.well-known/oauth-protected-resource\"",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://lhub.ai/mcp/v1",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://api.lianex.ai/api/public/mcp",
-   "ts": "2026-12-08T03:48:37Z",
+   "ts": "2026-12-14T01:47:32Z",
    "status": 200,
    "sid": false,
    "auth": "",

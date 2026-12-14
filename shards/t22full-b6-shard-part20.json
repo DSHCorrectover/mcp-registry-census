@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://notaryon.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.gmp.ai/nunchi/try",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.online-druck.biz",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.sevana.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://api.soeru.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.soeru.biz/.well-known/oauth-protected-resource/mcp\"",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://sri-test.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.valuein.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://yappy.biz/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://yappy.biz/docs/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://agentdiary.blog/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://app.draftly.blog/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.draftly.blog/mcp/oauth-protected-resource\"",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://api.lots.blog/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"LOTS MCP\", resource_metadata=\"https://api.lots.blog/.well-known/oauth-protected-resource\", scope=\"mcp:read mcp:write offline_access\", error=\"invalid_token\"",
@@ -153,33 +153,32 @@
   },
   {
    "url": "https://tenjin.blog/api/mcp",
-   "ts": "2026-12-08T04:11:15Z",
-   "status": 200,
+   "ts": "2026-12-14T02:09:07Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://tenjin.sh/api/mcp",
-   "ts": "2026-12-08T04:11:15Z",
-   "status": 200,
+   "ts": "2026-12-14T02:09:07Z",
+   "status": 404,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://brick.blue/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -191,7 +190,7 @@
   },
   {
    "url": "https://mcp.core.blue/",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -204,7 +203,7 @@
   },
   {
    "url": "https://api.idun.blue/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.idun.blue/.well-known/oauth-protected-resource/mcp\"",
@@ -216,7 +215,7 @@
   },
   {
    "url": "https://api.factura.bo/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +228,7 @@
   },
   {
    "url": "https://www.instantaneas.org.bo/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +240,7 @@
   },
   {
    "url": "https://paralelo.bo/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -254,7 +253,7 @@
   },
   {
    "url": "https://charter.boats/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -266,7 +265,7 @@
   },
   {
    "url": "https://legit.gonna.bond/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -278,7 +277,7 @@
   },
   {
    "url": "https://{workspace}.artifacts.boo/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -291,7 +290,7 @@
   },
   {
    "url": "https://agent-world.minim.boo/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -303,7 +302,7 @@
   },
   {
    "url": "https://api.402.bot/mcp",
-   "ts": "2026-12-08T04:11:15Z",
+   "ts": "2026-12-14T02:09:07Z",
    "status": 0,
    "sid": false,
    "auth": "",

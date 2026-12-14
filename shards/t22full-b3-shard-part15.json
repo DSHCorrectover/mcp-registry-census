@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.perlucem.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.perlucem.ai/api/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.pesky.ai/api/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"pesky\", resource_metadata=\"https://www.pesky.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://petraport.ai/api/agent-commerce/v1/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://phano.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.phantra.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.phantra.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.phas.is/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://mcp.phas.is/.well-known/oauth-protected-resource/mcp\", scope=\"phasis:team:read phasis:team:read-private phasis:work:write\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://liminality.physea.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.physea.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://pickbench.ai/mcp/v3",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://pickrun.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://pickskill.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://api.picsha.ai/v1/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.picsha.ai/.well-known/oauth-protected-resource/v1/mcp\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.pictomancer.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.pictomancer.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://pidgeon.ai/api/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pidgeon.ai/.well-known/oauth-protected-resource/api/mcp\", resource=\"https://pidgeon.ai/api/mcp\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://pidgeon.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pidgeon.ai/.well-known/oauth-protected-resource/mcp\", resource=\"https://pidgeon.ai/mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp.pigeonrelay.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.pigeonrelay.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://pigfox.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://piishield.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,10 +237,10 @@
   },
   {
    "url": "https://mcp.pilot5.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.pilot5.ai/.well-known/oauth-protected-resource\"",
+   "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.pilot5.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://api.pimea.ai/mcp/",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://www.pingaura.ai/api/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://mcp.pipe2.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://pipefire.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://mcp.pipeledger.ai/mcp",
-   "ts": "2026-12-08T03:51:03Z",
+   "ts": "2026-12-14T01:50:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://mcp.pipeledger.ai/.well-known/oauth-protected-resource\"",

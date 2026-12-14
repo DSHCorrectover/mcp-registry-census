@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://p.teddyagent.app/f/NXl25QEO",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://teddyagent.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://teddyagent.app/.well-known/oauth-protected-resource\", scope=\"teddy\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.teleboost.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.teleboost.app/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.telemoon.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,19 +54,20 @@
   },
   {
    "url": "https://api.telofy.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
-   "status": 401,
+   "ts": "2026-12-14T02:05:26Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.term.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://{host}.ternary.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -92,7 +93,7 @@
   },
   {
    "url": "https://api.terravue.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 307,
    "sid": false,
    "auth": "",
@@ -104,7 +105,7 @@
   },
   {
    "url": "https://teslacoil.app/api/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://teslacoil.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -116,7 +117,7 @@
   },
   {
    "url": "https://tgpipe.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"tgpipe:use\", resource_metadata=\"https://tgpipe.app/.well-known/oauth-protected-resource/mcp\"",
@@ -128,7 +129,7 @@
   },
   {
    "url": "https://tgstudio.app/api/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +141,7 @@
   },
   {
    "url": "https://mcp.thatsaid.app",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +153,7 @@
   },
   {
    "url": "https://theagentcy.app/api/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"theagentcy\", resource_metadata=\"https://theagentcy.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -164,7 +165,7 @@
   },
   {
    "url": "https://mcp.thedogs.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://www.thedreamtrip.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.thedreamtrip.app/.well-known/oauth-protected-resource\"",
@@ -188,7 +189,7 @@
   },
   {
    "url": "https://thegetfit.app/mcp-server",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -200,7 +201,7 @@
   },
   {
    "url": "https://mcp.themochi.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.themochi.app/.well-known/oauth-protected-resource\"",
@@ -212,7 +213,7 @@
   },
   {
    "url": "https://www.thenextrace.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"MCP\", resource_metadata=\"https://www.thenextrace.app/.well-known/oauth-protected-resource\"",
@@ -224,7 +225,7 @@
   },
   {
    "url": "https://linkedin-mcp.theona.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -236,7 +237,7 @@
   },
   {
    "url": "https://api.theona.ai/mcp/person-enrichment",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +249,7 @@
   },
   {
    "url": "https://there-there.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://there-there.app/.well-known/oauth-protected-resource/mcp\"",
@@ -260,7 +261,7 @@
   },
   {
    "url": "https://mcp.thesaga.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://mcp.thesaga.app/.well-known/oauth-protected-resource\", error_description=\"Missing or invalid Authorization header. Connect via OAuth or use Bearer saga_<api-key>.\"",
@@ -272,7 +273,7 @@
   },
   {
    "url": "https://thesignup.app/mcp/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -284,7 +285,7 @@
   },
   {
    "url": "https://api.thetasks.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"a bearer token is required\", resource_metadata=\"https://api.thetasks.app/.well-known/oauth-protected-resource\"",
@@ -296,7 +297,7 @@
   },
   {
    "url": "https://agent.thoughtspot.app/mcp",
-   "ts": "2026-12-08T04:07:07Z",
+   "ts": "2026-12-14T02:05:26Z",
    "status": 403,
    "sid": false,
    "auth": "",

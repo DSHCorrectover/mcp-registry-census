@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.egonex.ai/api/v1/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.ekaya.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ekaya.ai/.well-known/oauth-protected-resource/mcp\", scope=\"project:access\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.ekwo.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ekwo.ai/.well-known/oauth-protected-resource/mcp\", scope=\"books\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.el7.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.elaichi.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://fala.elav8.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://fala.elav8.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.elicitly.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://ellul.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://api.elvex.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.elvex.ai/.well-known/oauth-protected-resource/mcp\", scope=\"threads\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://emberverse.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://www.emelyn.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.emelyn.ai/.well-known/oauth-protected-resource/mcp\", scope=\"emelyn offline_access\"",
@@ -138,20 +138,20 @@
   },
   {
    "url": "https://emergenttechnologies.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 200,
-   "sid": false,
+   "sid": true,
    "auth": "",
    "serverInfo": false,
    "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
    "v1": "no-mcp",
-   "v2": "n/a",
+   "v2": "session-bound",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://connect.emisso.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://connect.emisso.ai/.well-known/oauth-protected-resource\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://mcp.eml.ai/{public_id}",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://api.empiriolabs.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://mcp.empiriolabs.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.empiriolabs.ai/.well-known/oauth-protected-resource/mcp\", scope=\"models text search media jobs agents account batch gpu hosted_agents\"",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://mcp.enclave.ai/",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.enclave.ai/.well-known/oauth-protected-resource\"",
@@ -211,19 +211,20 @@
   },
   {
    "url": "https://openapi.enginy.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
-   "status": 401,
+   "ts": "2026-12-14T01:42:33Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://openapi.enginy.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.engramic.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -235,7 +236,7 @@
   },
   {
    "url": "https://mcp.enokilabs.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.enokilabs.ai/.well-known/oauth-protected-resource/mcp\", scope=\"read write test:run\"",
@@ -247,7 +248,7 @@
   },
   {
    "url": "https://circuit-sim.enscon.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -259,7 +260,7 @@
   },
   {
    "url": "https://laidian-erp.enscon.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -271,7 +272,7 @@
   },
   {
    "url": "https://entervista.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -284,7 +285,7 @@
   },
   {
    "url": "https://entityenricher.ai/api/mcp/",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +297,7 @@
   },
   {
    "url": "https://entityindex.ai/mcp",
-   "ts": "2026-12-08T03:43:36Z",
+   "ts": "2026-12-14T01:42:33Z",
    "status": 403,
    "sid": false,
    "auth": "",

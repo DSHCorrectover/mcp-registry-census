@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://paid-mcp-opportunity-lab--taylorboucher1.replit.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -17,11 +17,12 @@
   },
   {
    "url": "https://repopilot.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
-   "status": 404,
+   "ts": "2026-12-14T02:04:09Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
+   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -29,7 +30,7 @@
   },
   {
    "url": "https://mcp.resumequick.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +42,7 @@
   },
   {
    "url": "https://reviewder.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +54,7 @@
   },
   {
    "url": "https://api.rezee.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://{tenant_domain}/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://ridedesk.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://api.ridgehq.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.ridgehq.app/.well-known/oauth-protected-resource\"",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://api.rilmo.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.rilmo.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"study:read\"",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://app.rimbra.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.rimbra.app/.well-known/oauth-protected-resource\"",
@@ -127,7 +128,7 @@
   },
   {
    "url": "https://ripey.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +141,7 @@
   },
   {
    "url": "https://www.risemore.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +153,7 @@
   },
   {
    "url": "https://api.rivioo.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://rizza.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +178,7 @@
   },
   {
    "url": "https://www.roamward.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +191,7 @@
   },
   {
    "url": "https://roaz.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +203,7 @@
   },
   {
    "url": "https://robisie.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +215,7 @@
   },
   {
    "url": "https://robohub.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,7 +228,7 @@
   },
   {
    "url": "https://rombik.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -239,7 +240,7 @@
   },
   {
    "url": "https://mcp.roomlab.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -251,7 +252,7 @@
   },
   {
    "url": "https://mcp.roomline.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"roomline-mcp\", resource_metadata=\"https://mcp.roomline.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -263,19 +264,20 @@
   },
   {
    "url": "https://rosegold.app/mcp/v1",
-   "ts": "2026-12-08T04:06:03Z",
-   "status": 401,
+   "ts": "2026-12-14T02:04:09Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://rosegold.app/.well-known/oauth-protected-resource/mcp/v1\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://rosmaryn.app/wp-json/rosmaryn/v1/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +290,7 @@
   },
   {
    "url": "https://roughsketch.app/api/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +302,7 @@
   },
   {
    "url": "https://roughsketch.app/mcp",
-   "ts": "2026-12-08T04:06:03Z",
+   "ts": "2026-12-14T02:04:09Z",
    "status": 403,
    "sid": false,
    "auth": "",

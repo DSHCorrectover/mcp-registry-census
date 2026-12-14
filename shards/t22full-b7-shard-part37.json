@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://a2awire.com/mcp/benchmarks/application-review-2026-09-15-4229ca88/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/authorization-review-2026-09-16-2bd7f518/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/bench-eval-1102-cat-sent-3ea7e7ea/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/campaign-incrementality-audit-v1/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/catch-the-overpayment-v1/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/charge-3pl-invoice-audit-2026-09-10-749db5bd/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/claim-review-2026-09-10-4cd7d405/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/coded-claim-audit-2026-09-14-a7b04acd/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/coded-claim-review-2026-09-14-eed490ea/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/commission-statement-review-2026-09-17-f8485f73/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/custom-entry-review-2026-09-17-2eef943e/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/cw-capitals-1108-a17627f5/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/data-record-audit-2026-09-19-ec80e494/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/data-record-triage-2026-10-12-8effd564/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/document-review-2026-10-02-6e5a2dd9/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/freight-bill-audit-2026-09-14-4aaa7ae2/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/freight-bill-reconcile-2026-09-15-24f53095/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/freight-bill-review-2026-09-14-6c5a409b/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/freight-bill-screen-2026-09-24-8d42472e/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/freight-bill-validate-2026-09-17-5c17ece8/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/grant-report-review-2026-09-17-9189341d/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/inventory-ledger-reconciliation-v1/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/invoice-reconcile-2026-09-23-9888f269/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/invoice-total-extraction-koda-24cece89/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/launch-recurring-bill-audit-2026-09-16-ebc0f6a3/http",
-   "ts": "2026-12-08T04:20:33Z",
+   "ts": "2026-12-14T02:18:31Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://cloudcrane.ai/api/apps/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.cloudworldmodel.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://cloudxray.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://cloudxray.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://cluvi.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 307,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.cnaps.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"cnaps.ai MCP\", resource_metadata=\"https://mcp.cnaps.ai/.well-known/oauth-protected-resource\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.cnpj.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.cobbles.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://app.cobl.ai/mcp",
-   "ts": "2026-12-08T03:40:35Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.cobl.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://cocuyo.ai/mcp",
-   "ts": "2026-12-08T03:40:36Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://cocuyo.ai/.well-known/oauth-protected-resource/mcp\", scope=\"cocuyo:leer cocuyo:crear\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.codedesign.ai/mcp",
-   "ts": "2026-12-08T03:40:37Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.codegene.ai/mcp",
-   "ts": "2026-12-08T03:40:37Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.cofoundagent.ai/mcp",
-   "ts": "2026-12-08T03:40:37Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.cognitolabs.ai/mcp",
-   "ts": "2026-12-08T03:40:37Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.cognitolabs.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://coinfactory.ai/mcp",
-   "ts": "2026-12-08T03:40:37Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://coingraph.ai/api/mcp",
-   "ts": "2026-12-08T03:40:38Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://coingraph.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://coingraph.ai/mcp",
-   "ts": "2026-12-08T03:40:38Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://coingraph.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp.colaunched.ai/mcp",
-   "ts": "2026-12-08T03:40:38Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://mcp.colaunched.ai/public",
-   "ts": "2026-12-08T03:40:38Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://cold-api.coldstate.ai/mcp",
-   "ts": "2026-12-08T03:40:38Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://collager.ai/mcp",
-   "ts": "2026-12-08T03:40:39Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://colorcraft.ai/api/mcp",
-   "ts": "2026-12-08T03:40:39Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://colorcraft.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://contabo.run.mcp.com.ai/mcp",
-   "ts": "2026-12-08T03:40:39Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://{HAPI_FQDN}:{HAPI_PORT}/mcp",
-   "ts": "2026-12-08T03:40:39Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://lenny-rachitsky.run.mcp.com.ai/mcp",
-   "ts": "2026-12-08T03:40:39Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://linkedin.run.mcp.com.ai/mcp",
-   "ts": "2026-12-08T03:40:40Z",
+   "ts": "2026-12-14T01:40:40Z",
    "status": 403,
    "sid": false,
    "auth": "",

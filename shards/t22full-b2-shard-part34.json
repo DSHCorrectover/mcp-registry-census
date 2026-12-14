@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agentsec.kernora.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://khive.ai/v1/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://khive.ai/.well-known/oauth-protected-resource/v1/mcp\", scope=\"khive:mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.khwan.ai/mcp/{core}/{user}",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://kifly.ai/api/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://api.kijito.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.kikaret.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://get.kineticad.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://app.kinlab.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.kinlab.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp offline_access\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.kinsy.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.kinsy.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://app.kirinboard.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://kisscode.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.kive.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.kive.ai/.well-known/oauth-protected-resource/mcp\", scope=\"kive:mcp\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://leis.kivohub.ai/mcp?src=registro",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://kiwilink.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://klaaro.ai/api/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://klaaro.ai/.well-known/oauth-protected-resource\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.klarix.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://mcp.klarix.ai/sse",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://strata.klavis.ai/mcp/",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.klipa.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.klipa.ai/.well-known/oauth-protected-resource/mcp\", scope=\"klipa.read klipa.run\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://api.klipy.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://kliqo.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.klodkot.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Invalid or missing access token\", resource_metadata=\"https://mcp.klodkot.ai/.well-known/oauth-protected-resource\"",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://kloudy.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://klox.ai/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://klyf.ai/api/mcp",
-   "ts": "2026-12-08T03:48:08Z",
+   "ts": "2026-12-14T01:47:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://klyf.ai/.well-known/oauth-protected-resource\"",

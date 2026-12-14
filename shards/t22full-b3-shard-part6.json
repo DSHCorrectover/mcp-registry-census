@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.mukala.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.multi-turn.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 530,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.multinex.ai/mcp/v1",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.multiservicios.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://db.multivoice.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://db.multivoice.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:connect account:read orders:read orders:history uploads:read services:read billing:read billing:topup orders:prepare orders:execute billing:spend orders:create uploads:write artifacts:download\"",
@@ -65,10 +65,10 @@
   },
   {
    "url": "https://www.mybooking.ai/mcp/directory",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://www.mybooking.ai/.well-known/oauth-protected-resource/mcp/directory\", scope=\"read property:read property:write booking:read jobs:read jobs:write realestate:read realestate:write mail:read mail:write knowledge:read\"",
+   "auth": "Bearer resource_metadata=\"https://www.mybooking.ai/.well-known/oauth-protected-resource/mcp/directory\", scope=\"read property:read property:write booking:read jobs:read jobs:write realestate:read realestate:write mail:read mail:write team:read team:write knowledge:read\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://api.mymarky.ai/api/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.mymarky.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://app.mypenny.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://myplot.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://www.myporta.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://app.myriade.ai/mcp/",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://mcp.mysiren.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.mythex.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://demo.atlas.n3tz.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://nabit.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://mcp.naelos.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://nameai-mcp.h.namekart.com/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://mcp.name.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://namewhisper.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://nanosite.ai/api/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://nashboard.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://www.natalchart.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://mcp.nativeads.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.nativeads.ai/.well-known/oauth-protected-resource\"",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://api.nativeport.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.nativeport.ai/.well-known/oauth-protected-resource\"",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://api.naturali.ai/mcp",
-   "ts": "2026-12-08T03:49:44Z",
+   "ts": "2026-12-14T01:49:28Z",
    "status": 404,
    "sid": false,
    "auth": "",

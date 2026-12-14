@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://connect.routemetrics.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://connect.routemetrics.app/.well-known/oauth-protected-resource/mcp\"",
@@ -17,20 +17,19 @@
   },
   {
    "url": "https://api.rovyn.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
-   "status": 0,
+   "ts": "2026-12-14T02:04:22Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://api.rovyn.app/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://ai-visibility.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +41,7 @@
   },
   {
    "url": "https://auth-posture.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +53,7 @@
   },
   {
    "url": "https://catchlog.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +65,7 @@
   },
   {
    "url": "https://caz-cost.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +77,7 @@
   },
   {
    "url": "https://dubai-log.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +89,7 @@
   },
   {
    "url": "https://gbu-compliance.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +101,7 @@
   },
   {
    "url": "https://hive-ledger.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +113,7 @@
   },
   {
    "url": "https://hk-transit.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +125,7 @@
   },
   {
    "url": "https://hourproof.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +137,7 @@
   },
   {
    "url": "https://ladder.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +149,7 @@
   },
   {
    "url": "https://mcp-health.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -162,7 +161,7 @@
   },
   {
    "url": "https://mcp-scan.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -174,7 +173,7 @@
   },
   {
    "url": "https://oganvil.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -186,7 +185,7 @@
   },
   {
    "url": "https://pool-log.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +197,7 @@
   },
   {
    "url": "https://prices.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -210,7 +209,7 @@
   },
   {
    "url": "https://registry-lag.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -222,7 +221,7 @@
   },
   {
    "url": "https://septic-log.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -234,7 +233,7 @@
   },
   {
    "url": "https://sg-parking-live.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -246,7 +245,7 @@
   },
   {
    "url": "https://stampcard.rowb.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -258,7 +257,7 @@
   },
   {
    "url": "https://rumors.app/api/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -270,7 +269,7 @@
   },
   {
    "url": "https://x402-seller-202595743428.europe-west1.run.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -282,7 +281,7 @@
   },
   {
    "url": "https://agent-market-826727841930.us-central1.run.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -295,7 +294,7 @@
   },
   {
    "url": "https://runitby.app/mcp",
-   "ts": "2026-12-08T04:06:16Z",
+   "ts": "2026-12-14T02:04:22Z",
    "status": 403,
    "sid": false,
    "auth": "",

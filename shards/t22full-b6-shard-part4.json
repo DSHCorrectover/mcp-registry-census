@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://whatsync.app/api/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://whatsync.app/.well-known/oauth-protected-resource\", scope=\"whatsapp.messages:read whatsapp.messages:send whatsapp.messages:manage whatsapp.settings:manage whatsapp.groups:manage whatsapp.templates:manage whatsapp.campaigns:manage\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://whatsync.app/api/mcp/business",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://whatsync.app/.well-known/oauth-protected-resource/api/mcp/business\", scope=\"whatsapp.business.messages:read whatsapp.business.messages:send whatsapp.templates:manage whatsapp.campaigns:manage\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://wherethemlogs.app/api/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://whichpost.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://whichpost.app/mcp/public",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://wieldr.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.willitstick.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.winnr.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.winnr.app/.well-known/oauth-protected-resource/mcp\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://www.wisepenny.app/api/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.wisepenny.app/.well-known/oauth-protected-resource\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://api.wishes.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.wishes.app/.well-known/oauth-protected-resource/mcp\", scope=\"read read_write\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://wishlistme.app/api/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://mcp-dz.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://inv-ar.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://mcp-ar.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://logi-au.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://mcp-au.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://mcp-at.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://mcp-bh.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://mcp-bd.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://inv-be.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://mcp-be.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -268,7 +268,7 @@
   },
   {
    "url": "https://inv-br.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://mcp-br.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -294,7 +294,7 @@
   },
   {
    "url": "https://mcp-bg.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -307,7 +307,7 @@
   },
   {
    "url": "https://mcp-ca.wishpool.app/mcp",
-   "ts": "2026-12-08T04:08:49Z",
+   "ts": "2026-12-14T02:07:09Z",
    "status": 0,
    "sid": false,
    "auth": "",

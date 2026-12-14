@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://churchofai.cat/aigora/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://api.idescat.cat/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.wiseowl.cat/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.wiseowl.cat/.well-known/oauth-protected-resource/mcp\", scope=\"tasks:read tasks:write\"",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://12axes.cc/api/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://21btc.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://accrue.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://app.adm.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://agentscraper.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://dev-toolbox-mcp.aiones.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://x-news-digest-mcp.aiones.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://x-news-monitor-mcp.aiones.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://forms.badabingapp.cc",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.basile.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.basile.cc/.well-known/oauth-protected-resource\"",
@@ -166,20 +166,20 @@
   },
   {
    "url": "https://bestaffiliateprograms.cc/v1/mcp",
-   "ts": "2026-12-08T04:13:06Z",
-   "status": 200,
+   "ts": "2026-12-14T02:11:28Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://billsai.cc/api/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://billsai.cc/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp:read\"",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://brickbank.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://api.callbox.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.callbox.cc/.well-known/oauth-protected-resource/mcp\", scope=\"callbox.read callbox.write\"",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://captcha.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://spotify-proxy.checkleaked.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://mcp.contexta.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 502,
    "sid": false,
    "auth": "",
@@ -251,20 +251,20 @@
   },
   {
    "url": "https://cyberjobs.cc/api/mcp",
-   "ts": "2026-12-08T04:13:06Z",
-   "status": 200,
+   "ts": "2026-12-14T02:11:28Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://deplion.cc/mcp/deplion",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://easydata.cc/api/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://hardoz.eu.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mootai.eu.cc/mcp",
-   "ts": "2026-12-08T04:13:06Z",
+   "ts": "2026-12-14T02:11:28Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"moot\", resource_metadata=\"https://mootai.eu.cc/.well-known/oauth-protected-resource/mcp\", scope=\"moot:read moot:write\"",

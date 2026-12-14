@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agentdatafeed.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://agentdatum.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,20 +29,20 @@
   },
   {
    "url": "https://agentdistributionservices.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
-   "status": 0,
+   "ts": "2026-12-14T02:21:49Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agentdomainsearch.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://agentdrives.com/api/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://agentdrives.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://agentegalicia.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://ai.agentemaillist.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://agentery.com/api/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -119,7 +119,7 @@
   },
   {
    "url": "https://www.agentexperiences.com/api/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.agentexperiences.com/.well-known/oauth-protected-resource\"",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://agentexplorio.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://agentfairgo.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://agentfairgo.com/.well-known/oauth-protected-resource/mcp\", scope=\"connections:read messages:read\"",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://agentfieldkit.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://agentfieldtrip.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://api.agentfilings.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://analytics.agentfirststack.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://mail.agentfirststack.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://agentfirststack.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://replay.agentfirststack.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://tags.agentfirststack.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://agentfonts.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://agentghostedme.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://agentgid.com/mcp",
-   "ts": "2026-12-08T04:24:47Z",
+   "ts": "2026-12-14T02:21:49Z",
    "status": 200,
    "sid": false,
    "auth": "",

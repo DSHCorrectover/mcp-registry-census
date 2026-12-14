@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agent.maddegen.art/hub/mcp/web",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/web",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/world",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/world",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://omnicreator.art/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://www.sprite-ai.art/api/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://studio.sprite-ai.art/.well-known/oauth-protected-resource\"",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://still-mcp.still-limit-c6ac.workers.dev/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -94,7 +94,7 @@
   },
   {
    "url": "https://mcp.travel.art/",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -107,7 +107,7 @@
   },
   {
    "url": "https://mcp.legalai.as/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -120,20 +120,20 @@
   },
   {
    "url": "https://aifu.asia/mcp/",
-   "ts": "2026-12-08T04:10:05Z",
-   "status": 0,
+   "ts": "2026-12-14T02:07:55Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://simpler.asia/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -146,7 +146,7 @@
   },
   {
    "url": "https://aamio.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -159,7 +159,7 @@
   },
   {
    "url": "https://auto-oez.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -171,7 +171,7 @@
   },
   {
    "url": "https://api.bissl.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -184,7 +184,7 @@
   },
   {
    "url": "https://blckalpaca.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -196,7 +196,7 @@
   },
   {
    "url": "https://api.btree.at/api/v1/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp\", resource_metadata=\"https://api.btree.at/.well-known/oauth-protected-resource/api/v1/mcp\"",
@@ -208,7 +208,7 @@
   },
   {
    "url": "https://designare.at/api/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -221,7 +221,7 @@
   },
   {
    "url": "https://drei-business.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://mcp.druckflotte.at/mcp/public",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://mcp.druckflotte.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.druckflotte.at/.well-known/oauth-protected-resource/mcp\", scope=\"catalog orders:read orders:write\"",
@@ -258,7 +258,7 @@
   },
   {
    "url": "https://mcp.einfachbelegbar.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -270,7 +270,7 @@
   },
   {
    "url": "https://mcp.facturo.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -282,20 +282,20 @@
   },
   {
    "url": "https://fixfind.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
-   "status": 0,
+   "ts": "2026-12-14T02:07:55Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.gridbert.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://mcp.gridbert.at/.well-known/oauth-protected-resource\"",
@@ -307,7 +307,7 @@
   },
   {
    "url": "https://mcp.ads.honeyfield.at/mcp",
-   "ts": "2026-12-08T04:10:05Z",
+   "ts": "2026-12-14T02:07:55Z",
    "status": 200,
    "sid": true,
    "auth": "",

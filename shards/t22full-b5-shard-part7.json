@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://itemnumbers.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://itmly.app/api/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.ivive.app/mcp/",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://izeat.app/api/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://izeat.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"read write\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.jadehosting.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://api.jadenote.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.jadenote.app/.well-known/oauth-protected-resource/mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://jetopolis.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,12 +91,12 @@
   },
   {
    "url": "https://beta.jobcontext.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
+   "note": "ERR:TimeoutError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://jobhunt.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://jobwyre.app/api/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://jobwyre.app/.well-known/oauth-protected-resource\"",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://api.jobzero.app/api/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"JobZero MCP\"",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://john11.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.joinlayer.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"joinlayer-mcp\", resource_metadata=\"https://mcp.joinlayer.app/.well-known/oauth-protected-resource/mcp\", scope=\"workspace:read usage:read connections:read pipelines:read connections:test pipelines:write pipelines:validate runs:execute runs:control runs:read diagnostics:read\", error=\"invalid_token\"",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://mcp.joinways.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.joinways.app/.well-known/oauth-protected-resource\", scope=\"mcp.read mcp.write\"",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://jumponthetrend.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://mcp.justemails.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://{host}/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://kaliham.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mail\", resource_metadata=\"https://kaliham.app/.well-known/oauth-protected-resource/mcp\"",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://kanbai.app/api/mcp/public",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://mcp.kanera.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.kanera.app/.well-known/oauth-protected-resource\", scope=\"kanera:read kanera:write\"",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://kangram.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://app.kartic.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://platform.kasar.app/api/mcp/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://platform.kasar.app/.well-known/oauth-protected-resource\"",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://kasti.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://kasti.app/.well-known/oauth-protected-resource/mcp\"",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://api.katla.app/mcp",
-   "ts": "2026-12-08T04:02:59Z",
+   "ts": "2026-12-14T02:00:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Missing access token\", resource_metadata=\"https://api.katla.app/.well-known/oauth-protected-resource/mcp\"",

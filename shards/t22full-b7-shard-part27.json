@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.skillsandagents.co/catalog/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://sofya.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Sofya\", resource_metadata=\"https://sofya.co/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.sofya.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Sofya\", resource_metadata=\"https://mcp.sofya.co/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.solarsens.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://solidinvoice.app/_mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://solidmade-mcp.solidmade.workers.dev/mcp?src=mcpreg-co",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://spark-apps.co/api/mcp/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://spicefactory.co/api/mcp/",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.split.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://api.squish.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.squish.co/.well-known/oauth-protected-resource/mcp\", scope=\"read\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://startupperks.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://app.stepmetrics.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"StepMetrics\", resource_metadata=\"https://app.stepmetrics.co/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.storepoint.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://dropflow.stylecloud.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://api.submagic.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.submagic.co/.well-known/oauth-protected-resource/mcp\"",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://submit.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://subtraq.co/api/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://superforms.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://api.supp.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://tasklinkr-mcp-stub.vercel.app/mcp/corpus",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://tasklinkr-mcp-stub.vercel.app/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://tasklinkr-mcp-stub.vercel.app/mcp/skills",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.tempguru.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -290,19 +290,20 @@
   },
   {
    "url": "https://mcp.tenderly.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
-   "status": 401,
+   "ts": "2026-12-14T02:16:43Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Authorization needed\", resource_metadata=\"https://mcp.tenderly.co/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://teraads.co/mcp",
-   "ts": "2026-12-08T04:18:53Z",
+   "ts": "2026-12-14T02:16:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://teraads.co/.well-known/oauth-protected-resource/mcp\"",

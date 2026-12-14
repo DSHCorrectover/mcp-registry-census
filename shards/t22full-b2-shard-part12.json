@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.enyal.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://enzos.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.eonik.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"eonik\", resource_metadata=\"https://api.eonik.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://eosl.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://api.epinu.ai/api/agent/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://app.epox.ai/api/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Epox MCP\", scope=\"mcp:read mcp:generate\", resource_metadata=\"https://app.epox.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://erc8126scan.ai/api/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://erkle.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://erkle.ai/.well-known/oauth-protected-resource/mcp\", scope=\"memory:read memory:write\"",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://eroq.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://eroq.ai/.well-known/oauth-protected-resource\", scope=\"eroq\"",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://api.escro.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://mcp.tenda.eshmere.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://etincel.ai/api/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://etincel.ai/.well-known/oauth-protected-resource\"",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://eukollab.ai/a/@eukreate-find-home/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://eukollab.ai/a/@eukreate-home-value/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -181,7 +181,7 @@
   },
   {
    "url": "https://eukollab.ai/a/@eukreate-market-research/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -194,7 +194,7 @@
   },
   {
    "url": "https://eventgen-mcp-84011733154.europe-west1.run.app/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://eventgen-mcp-84011733154.europe-west1.run.app/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read mcp:write\"",
@@ -206,7 +206,7 @@
   },
   {
    "url": "https://mcp.evermail.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Evermail MCP\", resource_metadata=\"https://mcp.evermail.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\", error_description=\"Authentication required. Send an OAuth bearer token or an X-API-Key header.\"",
@@ -218,7 +218,7 @@
   },
   {
    "url": "https://api.evermont.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.evermont.ai/.well-known/oauth-protected-resource\", scope=\"filings:read filings:write serff:read\"",
@@ -230,7 +230,7 @@
   },
   {
    "url": "https://everpod.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"everpod\"",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://everway.ai/api/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://context.everydaysecurity.ai/api/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://everymcp.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://mcp.everyn.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authorization needed\", resource_metadata=\"https://mcp.everyn.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://api.evinor.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mcp.evolink.ai/mcp",
-   "ts": "2026-12-08T03:43:38Z",
+   "ts": "2026-12-14T01:42:46Z",
    "status": 403,
    "sid": false,
    "auth": "",

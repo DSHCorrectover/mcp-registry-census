@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://aiwashere.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://allover.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://www.atelierlumin.art/api/ucp/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://braindrops.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://coloringmagic.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"mcp\", resource_metadata=\"https://coloringmagic.art/.well-known/oauth-protected-resource\"",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://fluxaipro.art/api/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.funai.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://mcp.funai.art",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.huebloom.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://joonoo.art/api/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://karaokemaker3000.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://jobs.kokomoji.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://agent.maddegen.art/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/chain",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -206,7 +206,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/chain",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -219,7 +219,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/forensics",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -232,7 +232,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/forensics",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/pump",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -258,7 +258,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/pump",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/risk",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -284,7 +284,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/risk",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://agent.maddegen.art/hub/mcp/util",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -310,7 +310,7 @@
   },
   {
    "url": "https://augur-trade.com/hub/mcp/util",
-   "ts": "2026-12-08T04:09:52Z",
+   "ts": "2026-12-14T02:07:42Z",
    "status": 200,
    "sid": false,
    "auth": "",

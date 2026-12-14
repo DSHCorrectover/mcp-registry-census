@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://pyrimid.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.qaema.ai",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.qaf.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,10 +42,10 @@
   },
   {
    "url": "https://mcp.qcdatabase.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.qcdatabase.ai/.well-known/oauth-protected-resource/mcp\", scope=\"tenants:read projects:read projects:write jobs:read jobs:write packages:read packages:write drawings:read drawings:write mapping:read mapping:write documents:read documents:write forms:read forms:write notes:read notes:write references:read references:write photos:read photos:write linespecs:read linespecs:write locks:read locks:write lists:read lists:write shippers:read shippers:write trainings:read trainings:write forum:read forum:write gridviews:read gridviews:write griddata:read qr:read qr:write manual:read\"",
+   "auth": "Bearer resource_metadata=\"https://mcp.qcdatabase.ai/.well-known/oauth-protected-resource/mcp\", scope=\"tenants:read projects:read projects:write jobs:read jobs:write packages:read packages:write drawings:read drawings:write mapping:read mapping:write documents:read documents:write forms:read forms:write notes:read notes:write references:read references:write photos:read photos:write linespecs:read linespecs:write locks:read locks:write lists:read lists:write shippers:read shippers:write trainings:read trainings:write forum:read forum:write gridviews:read gridviews:write griddata:read qr:read qr:write notifications:read notifications:write manual:read\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://ea-mcp-demo.qiyuanlabs.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp-eu.qlane.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://mcp-us.qlane.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.qlane.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.qonvert.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://api.qovia.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://qr-manager.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"QR Manager\", resource_metadata=\"https://qr-manager.ai/.well-known/oauth-authorization-server\"",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://api.qualityclouds.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.quantifyme.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -166,20 +166,19 @@
   },
   {
    "url": "https://app.quarri.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
-   "status": 0,
+   "ts": "2026-12-14T01:51:18Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://app.quarri.ai/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://quelta.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -191,7 +190,7 @@
   },
   {
    "url": "https://api.quickcasa.ai/v1/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.quickcasa.ai/.well-known/oauth-protected-resource/v1/mcp\", scope=\"quickcasa.read quickcasa.write\"",
@@ -203,7 +202,7 @@
   },
   {
    "url": "https://mcp.quillhub.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"quillhub-mcp\", resource_metadata=\"https://mcp.quillhub.ai/.well-known/oauth-protected-resource\"",
@@ -215,7 +214,7 @@
   },
   {
    "url": "https://quillm.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +226,7 @@
   },
   {
    "url": "https://quotefirst.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://app.qureview.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.qureview.ai/.well-known/oauth-protected-resource\"",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://mcp.quso.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.quso.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://raccha.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +275,7 @@
   },
   {
    "url": "https://radiomatic.ai/mcp/",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -289,7 +288,7 @@
   },
   {
    "url": "https://www.radiusos.ai/api/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -301,7 +300,7 @@
   },
   {
    "url": "https://mcp.radixia.ai/mcp",
-   "ts": "2026-12-08T03:51:46Z",
+   "ts": "2026-12-14T01:51:18Z",
    "status": 403,
    "sid": false,
    "auth": "",

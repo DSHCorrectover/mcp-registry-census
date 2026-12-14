@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.livecore.ai/api/v1/misc/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"levea\", resource_metadata=\"https://api.livecore.ai/.well-known/oauth-protected-resource/api/v1/misc/mcp\", scope=\"levea\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.livecrm.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.livegraph.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://ai-in-research.livingmeta.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://ai-in-research.livingmeta.ai/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.llamanotes.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.llamanotes.ai/.well-known/oauth-protected-resource\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.llmbenchmark.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://llmhosting.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://llmintel.ai/v1/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://llmse.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://agentrecord.llpro.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://agentrecord.llpro.ai/mcp?via=mcp-registry",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://countersign.llpro.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://countersign.llpro.ai/mcp?via=mcp-registry",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://gt.llpro.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://gt.llpro.ai/mcp?via=mcp-registry",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://llpro.ai/mcp?via=mcp-registry",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://mcp.loadoptimizer.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.loadoptimizer.ai/.well-known/oauth-protected-resource/mcp\", scope=\"email\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://loafy.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://localhero.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://localhero.ai/.well-known/oauth-protected-resource\"",
@@ -241,33 +241,31 @@
   },
   {
    "url": "https://localmark.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
-   "status": 200,
+   "ts": "2026-12-14T01:48:05Z",
+   "status": 403,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "blocked-403",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agents.localmark.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
-   "status": 200,
+   "ts": "2026-12-14T01:48:05Z",
+   "status": 403,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "blocked-403",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://localprospects.ai/api/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://localprospects.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"email profile offline_access\"",
@@ -279,7 +277,7 @@
   },
   {
    "url": "https://mcp.loci-labs.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -291,7 +289,7 @@
   },
   {
    "url": "https://team-api.locul.ai/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -303,7 +301,7 @@
   },
   {
    "url": "https://mcp.logistify.ai/quickbooks-desktop/mcp",
-   "ts": "2026-12-08T03:48:53Z",
+   "ts": "2026-12-14T01:48:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.logistify.ai/.well-known/oauth-protected-resource/quickbooks-desktop/mcp\"",

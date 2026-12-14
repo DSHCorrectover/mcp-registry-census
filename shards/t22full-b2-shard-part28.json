@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://homouniversalis.ai/mcp?pillar=sacred-keys",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://homouniversalis.ai/mcp?pillar=planetary-archetypes",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://homouniversalis.ai/mcp/diamond?pillar=humanoid-symbiosis",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://homouniversalis.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://app.honestcrm.ai/api/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://honeyvid.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://mcp.hono.ai/era/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.hono.ai/.well-known/oauth-protected-resource/era/mcp\"",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://app.hookbird.ai/mcp-oauth-dynamic",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.hookbird.ai/.well-known/oauth-protected-resource/mcp-oauth-dynamic\"",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://app.hookbird.ai/api/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -117,19 +117,20 @@
   },
   {
    "url": "https://mcp.host0.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
-   "status": 401,
+   "ts": "2026-12-14T01:45:54Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.host0.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.hostingbrain.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +142,7 @@
   },
   {
    "url": "https://hostingfor.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -153,7 +154,7 @@
   },
   {
    "url": "https://hostlet.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://hostlo.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +179,7 @@
   },
   {
    "url": "https://hostprofit-mcp-production.up.railway.app/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -191,7 +192,7 @@
   },
   {
    "url": "https://hotapi.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,7 +204,7 @@
   },
   {
    "url": "https://hotker.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +216,7 @@
   },
   {
    "url": "https://hotrepo.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://hotrepo.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -227,7 +228,7 @@
   },
   {
    "url": "https://app.howseen.ai/api/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +241,7 @@
   },
   {
    "url": "https://api.howtocancel.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +253,7 @@
   },
   {
    "url": "https://api.hrum.ai/api/v1/partners/v1/baro/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"hrum-baro\"",
@@ -264,7 +265,7 @@
   },
   {
    "url": "https://api.hrum.ai/api/v1/partners/v1/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"hrum\"",
@@ -276,7 +277,7 @@
   },
   {
    "url": "https://mcp.huddo.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +289,7 @@
   },
   {
    "url": "https://api.huffl.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -300,7 +301,7 @@
   },
   {
    "url": "https://human4ai.ai/mcp",
-   "ts": "2026-12-08T03:47:24Z",
+   "ts": "2026-12-14T01:45:54Z",
    "status": 403,
    "sid": false,
    "auth": "",

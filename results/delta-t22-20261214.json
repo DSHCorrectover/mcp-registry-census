@@ -1,0 +1,142 @@
+{
+ "title": "MCP 官方注册表安全暴露面普查 T0→T+7 差分判定",
+ "generated_utc": "2026-12-14T03:34:05+00:00",
+ "label": "t22-20261214",
+ "method": "独立重算（census-t7-delta.py），v1 五分类与 merge-t0.py 同源，b1 聚合例外",
+ "endpoints_t0": 6423,
+ "endpoints_t1": 6423,
+ "added": 0,
+ "removed": 0,
+ "changed": 1445,
+ "transitions": [
+  {
+   "from": "unreachable",
+   "to": "blocked-403",
+   "n": 987
+  },
+  {
+   "from": "unreachable",
+   "to": "exposure",
+   "n": 96
+  },
+  {
+   "from": "unreachable",
+   "to": "proper-auth-challenge",
+   "n": 96
+  },
+  {
+   "from": "exposure",
+   "to": "unreachable",
+   "n": 56
+  },
+  {
+   "from": "proper-auth-challenge",
+   "to": "unreachable",
+   "n": 50
+  },
+  {
+   "from": "no-mcp",
+   "to": "exposure",
+   "n": 37
+  },
+  {
+   "from": "unreachable",
+   "to": "no-mcp",
+   "n": 35
+  },
+  {
+   "from": "proper-auth-challenge",
+   "to": "exposure",
+   "n": 18
+  },
+  {
+   "from": "proper-auth-challenge",
+   "to": "blocked-403",
+   "n": 12
+  },
+  {
+   "from": "no-mcp",
+   "to": "unreachable",
+   "n": 12
+  },
+  {
+   "from": "blocked-403",
+   "to": "unreachable",
+   "n": 10
+  },
+  {
+   "from": "exposure",
+   "to": "blocked-403",
+   "n": 8
+  },
+  {
+   "from": "blocked-403",
+   "to": "exposure",
+   "n": 6
+  },
+  {
+   "from": "blocked-403",
+   "to": "proper-auth-challenge",
+   "n": 6
+  },
+  {
+   "from": "no-mcp",
+   "to": "blocked-403",
+   "n": 4
+  },
+  {
+   "from": "no-mcp",
+   "to": "proper-auth-challenge",
+   "n": 4
+  },
+  {
+   "from": "proper-auth-challenge",
+   "to": "no-mcp",
+   "n": 4
+  },
+  {
+   "from": "blocked-403",
+   "to": "no-mcp",
+   "n": 2
+  },
+  {
+   "from": "exposure",
+   "to": "no-mcp",
+   "n": 1
+  },
+  {
+   "from": "exposure",
+   "to": "proper-auth-challenge",
+   "n": 1
+  }
+ ],
+ "t0_counts": {
+  "unreachable": 1936,
+  "exposure": 1173,
+  "no-mcp": 421,
+  "proper-auth-challenge": 1603,
+  "blocked-403": 1289,
+  "ambiguous": 1
+ },
+ "t1_counts": {
+  "blocked-403": 2276,
+  "exposure": 1264,
+  "no-mcp": 406,
+  "proper-auth-challenge": 1626,
+  "unreachable": 850,
+  "ambiguous": 1
+ },
+ "t0_anon_rate": 0.3669,
+ "t1_anon_rate": 0.3835,
+ "t1_anon_wilson": [
+  0.367,
+  0.4002
+ ],
+ "t0_drift_rate": 0.1317,
+ "t1_drift_rate": 0.1232,
+ "t1_drift_wilson": [
+  0.1124,
+  0.1348
+ ],
+ "scope_note": "端点级 diff 覆盖 b2-b8 共 6423 端点；b1（500 样本历史口径，仅聚合）不在 diff 分母"
+}

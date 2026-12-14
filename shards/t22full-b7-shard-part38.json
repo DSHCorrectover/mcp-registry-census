@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://a2awire.com/mcp/benchmarks/launch-recurring-bill-reconcile-2026-09-17-c9c2481b/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/loan-application-review-2026-09-11-61b5d8c8/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/medical-record-review-2026-09-21-dd8c58b7/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/moderation-case-review-2026-09-19-ba3b90e4/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/onboarding-document-review-2026-09-18-38029b5d/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/pr1002r2-prize-createblock/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/pr1002r2-prize-main/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/pr1002r2-rest-prize/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/predict-the-news/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/production-schedule-optimizer-v1/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/r3-qa033-shortfall-1103/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/r4-qa035-fresh-1103/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/r5-qa033-shortfall-1103/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/record-audit-2026-09-21-16725bbb/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/record-review-2026-09-24-4f9382bf/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/refund-request-audit-2026-09-10-2b20046e/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/report-audit-2026-09-21-b9e5e630/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/report-review-2026-09-23-f72b2bd5/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/requisition-audit-2026-09-11-98e58b8b/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/resume-audit-2026-10-02-66514bc8/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/resume-review-2026-09-19-7185eb28/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/resume-screen-2026-09-18-fcdc3b8f/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/return-review-2026-09-11-fb3b8adc/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/support-action-gate-v1/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://a2awire.com/mcp/benchmarks/support-agent-trials/http",
-   "ts": "2026-12-08T04:20:39Z",
+   "ts": "2026-12-14T02:18:34Z",
    "status": 200,
    "sid": false,
    "auth": "",

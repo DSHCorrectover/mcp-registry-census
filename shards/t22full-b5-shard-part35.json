@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://quantum-artificer.surewhynot.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://quartermaster.surewhynot.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://svglab.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://svglab.app/mcp/agents",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://svgme.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,19 +65,19 @@
   },
   {
    "url": "https://api.svitgrid.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
-   "status": 401,
+   "ts": "2026-12-14T02:05:23Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://api.svitgrid.app/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://swapwallet.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Missing bearer token\", resource_metadata=\"https://swapwallet.app/.well-known/oauth-protected-resource\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://swiftprism.app/api/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://api.swipekit.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.swissdeals.app/api/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://symban.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Symban\", resource_metadata=\"https://symban.app/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://syncdate.app/api/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://tabtree.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://tabtree.app/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"Sign in to TabTree, or send a connector key (TabTree Settings Claude connector) as Authorization: Bearer tt_live_\"",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://mcp.tabularia.app",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://app.tabwork.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.tabwork.app/.well-known/oauth-protected-resource\"",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://mcp.tahona.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://api.tandemcrm.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.tandemcrm.app/.well-known/oauth-protected-resource/mcp\", scope=\"crm:read crm:write offline_access\"",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://mcp.tanjiren.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -223,19 +223,19 @@
   },
   {
    "url": "https://tasg.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"Tasg\", resource_metadata=\"https://tasg.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.taskford.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -247,7 +247,7 @@
   },
   {
    "url": "https://taskweek.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://taskweek.app/.well-known/oauth-protected-resource/mcp\"",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://api.tbit.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://mcp.tbrp-cdn.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -283,7 +283,7 @@
   },
   {
    "url": "https://teamwide.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -295,7 +295,7 @@
   },
   {
    "url": "https://tectonicplates.app/mcp",
-   "ts": "2026-12-08T04:07:02Z",
+   "ts": "2026-12-14T02:05:23Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"tectonic-mcp\", resource_metadata=\"https://tectonicplates.app/.well-known/oauth-protected-resource\", scope=\"read write\"",

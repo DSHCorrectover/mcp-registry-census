@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://acjlabs-receipt-extraction.acjlabs.workers.dev/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://receipt-extraction.acjlabs.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://x402-listing-monitor.acjlabs.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://acornharness.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.acornreply.com",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"AcornReply MCP\", resource_metadata=\"https://mcp.acornreply.com/.well-known/oauth-protected-resource\", scope=\"kb:read kb:write workspace:setup conversations offline_access\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://mcp.acousticsoundpanels.com",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://www.acprompt.com/api/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"acprompt\", resource_metadata=\"https://www.acprompt.com/.well-known/oauth-protected-resource\"",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://api.acquislaw.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.acquislaw.com/.well-known/oauth-protected-resource\"",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://acriumautomated.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://acriumautomated.com/.well-known/oauth-protected-resource\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://actablesite.com/mcp/",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://actablesite.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://actikidz.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.actionbattery.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://api.activationking.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.activationking.com/.well-known/oauth-protected-resource\"",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://activerecalling.com/api/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://mcp.activitysmith.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://www.actualgroup.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://mcp.actuallyasked.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.actuallyasked.com/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://mcp.actuallycare.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://mcp.actuallycare.com/sse",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://actuator-mcp.actuator-mcp.workers.dev/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://acuiq.com/api/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://api.acuris-geo.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://app.acutisgo.com/api/v1/gate/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://ad-o-matic.com/mcp",
-   "ts": "2026-12-08T04:23:36Z",
+   "ts": "2026-12-14T02:20:43Z",
    "status": 200,
    "sid": false,
    "auth": "",

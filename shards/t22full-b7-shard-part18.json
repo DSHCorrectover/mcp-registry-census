@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://fingersai.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.firecms.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.firecms.co/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.fiz.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.flow2.co/",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.flowleap.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"flowleap\", resource_metadata=\"https://api.flowleap.co/.well-known/oauth-protected-resource/mcp\", scope=\"patent-data\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://app.fluenzr.co/api/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.fluenzr.co/api/.well-known/oauth-protected-resource\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://api.flyweel.co/functions/v1/mcp-server/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.flyweel.co/functions/v1/mcp-server/mcp/.well-known/oauth-protected-resource\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://www.foodose.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://footballgpt.co/api/mcp/stream",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"FootballGPT MCP\", resource_metadata=\"https://footballgpt.co/.well-known/oauth-protected-resource\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.foreverinourhearts.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,20 +127,20 @@
   },
   {
    "url": "https://frontierresearch.co/api/mcp",
-   "ts": "2026-12-08T04:17:07Z",
-   "status": 0,
+   "ts": "2026-12-14T02:15:07Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.g3m.co/mcp/",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.gaisho.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gaisho.co/.well-known/oauth-protected-resource/mcp\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://api.gemina.co/api/v1/mcp/",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://geotok.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://mcp.getbasin.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing access token\", scope=\"context:read\", resource_metadata=\"https://mcp.getbasin.co/.well-known/oauth-protected-resource/mcp\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://schedule.getchime.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://schedule.getchime.co/.well-known/oauth-protected-resource/mcp\"",
@@ -213,20 +213,20 @@
   },
   {
    "url": "https://getclippy.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
-   "status": 0,
+   "ts": "2026-12-14T02:15:07Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcclipface.com/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://mcp.getcoral.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://lasso.link/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://mcp.getrefine.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://kojwpbbznaxyoxyqfacc.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://kojwpbbznaxyoxyqfacc.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://mcp.getvalyou.co",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.getvalyou.co/.well-known/oauth-protected-resource\"",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mcp.geztio.co/mcp",
-   "ts": "2026-12-08T04:17:07Z",
+   "ts": "2026-12-14T02:15:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.geztio.co/.well-known/oauth-protected-resource/mcp\"",

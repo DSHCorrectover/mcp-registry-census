@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.doc.cheap/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.ai.church/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ai.church/.well-known/oauth-protected-resource\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mymlh-mcp.git.ci/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mymlh-mcp.git.ci/sse",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://atalaya.city/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://cestchaud.city/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.close.city/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://haze.city/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://inspiration.city/connect",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://mcp.acredix.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.acredix.cl/.well-known/oauth-protected-resource/mcp\", scope=\"acredix:read acredix:write\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://alfabot.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://www.bettizlegal.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://chilerutempresa.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://coupondroid.cl/mcp/public",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://gilroymotor.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,20 +191,20 @@
   },
   {
    "url": "https://www.miscausas.cl/api/mcp",
-   "ts": "2026-12-08T04:14:30Z",
-   "status": 0,
+   "ts": "2026-12-14T02:13:03Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mrbnb.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,20 +216,19 @@
   },
   {
    "url": "https://ombo.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
-   "status": 0,
+   "ts": "2026-12-14T02:13:03Z",
+   "status": 401,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "401-no-metadata",
    "v6": "https-ok"
   },
   {
    "url": "https://www.preparalapaes.cl/api/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,12 +240,11 @@
   },
   {
    "url": "https://www.repuestia.cl/mcp",
-   "ts": "2026-12-08T04:14:30Z",
-   "status": 0,
+   "ts": "2026-12-14T02:13:03Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -254,7 +252,7 @@
   },
   {
    "url": "https://api.tordo.cl/mcp/",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -267,7 +265,7 @@
   },
   {
    "url": "https://tuki.cl/mcp/",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -279,7 +277,7 @@
   },
   {
    "url": "https://www.urbai.cl/api/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.urbai.cl/.well-known/oauth-protected-resource\", scope=\"normativa:read\"",
@@ -291,7 +289,7 @@
   },
   {
    "url": "https://appdesigns.click/api/mcp",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +302,7 @@
   },
   {
    "url": "https://mcp.tools.ciromaciel.click/",
-   "ts": "2026-12-08T04:14:30Z",
+   "ts": "2026-12-14T02:13:03Z",
    "status": 403,
    "sid": false,
    "auth": "",

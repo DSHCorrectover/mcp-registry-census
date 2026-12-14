@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://runlater.app/api/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://api.runsentinel.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.runsentinel.app/.well-known/oauth-protected-resource/mcp\", scope=\"plans:read monitoring:read alerts:write\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.saber.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://sabli.app/api/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sabli\", resource_metadata=\"https://sabli.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.safeship.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://salarynet.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://contract.sallim.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://contract.sallim.app/mcp?via=official",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://realty.sallim.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://realty.sallim.app/mcp?via=official",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://stay.sallim.app/mcp?via=official",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://fhzeeuupttfulumuvfvr.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://fhzeeuupttfulumuvfvr.supabase.co/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://samedoc.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://mcp.apify.com?actors=samestay/samestay-direct-site-finder",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
@@ -176,20 +176,19 @@
   },
   {
    "url": "https://samiswoi.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
-   "status": 200,
+   "ts": "2026-12-14T02:04:24Z",
+   "status": 410,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.samplecut.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -202,7 +201,7 @@
   },
   {
    "url": "https://sandooq.app/api/mcp/product",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +213,7 @@
   },
   {
    "url": "https://sanovia.app/api/v1/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,7 +226,7 @@
   },
   {
    "url": "https://santaphoto.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://savedthat.app/api/mcp/me",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://savedthat.app/.well-known/oauth-protected-resource\"",
@@ -252,20 +251,20 @@
   },
   {
    "url": "https://savedthat.app/api/mcp",
-   "ts": "2026-12-08T04:06:18Z",
-   "status": 200,
+   "ts": "2026-12-14T02:04:24Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://savehq.app/api/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"SaveHQ\", resource_metadata=\"https://savehq.app/.well-known/oauth-protected-resource\"",
@@ -277,7 +276,7 @@
   },
   {
    "url": "https://mcp.sayw.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.sayw.app/.well-known/oauth-protected-resource/mcp\", scope=\"sayw\"",
@@ -289,7 +288,7 @@
   },
   {
    "url": "https://scalesystema.app/api/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -302,7 +301,7 @@
   },
   {
    "url": "https://mcp.scansing.app/mcp",
-   "ts": "2026-12-08T04:06:18Z",
+   "ts": "2026-12-14T02:04:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.scansing.app/.well-known/oauth-protected-resource/mcp\"",
