@@ -67,3 +67,17 @@ Full-universe delta completed today (closes the honest gap noted above):
 - `results/delta-t22-20261208.json` + `results/verdicts-t0-t22-20261208.jsonl`: 1,398 verdict changes vs T0 (21.8% over 14 days); added=0, removed=0 (same-universe panel).
 - Shards: `shards/t22full-b{2..8}-shard-part*.json` (257 parts, 25 endpoints each), reproducible via `tools/b4runner-x32.py` (32-thread b4runner variant) and `tools/t22full-chain.sh`.
 - All artifacts SHA-256 pinned in MANIFEST.sha256; verify.py ALL PASS.
+
+## T1 protocol-migration slice — 2026-12-16 (2026-07-28 baseline)
+
+First migration slice against the **2026-07-28 final spec** (SEP-2575/2567/2243): 600 endpoints sampled from the 6,417-endpoint pool (fixed seed 20261216, sample file published), three benign read-only probes per endpoint, no injection.
+
+- Five new dimensions: legacy-handshake availability, stateless compatibility, SEP-2243 header/body-mismatch rejection, `server/discover` support, extension adoption (Tasks/MCP Apps).
+- Headline slices: legacy-handshake ok 119/600 (19.8%); 2026-07-28 stateless compatible 53/600 (8.8%); both 52; neither 480 (80%).
+- **SEP-2243 finding**: among the 53 new-capable endpoints, 67 rows replayed with mismatched header/body accepted the request vs 4 correctly rejecting — a directly observable spec-compliance gap.
+- Artifacts: `t1-summary.json` (SHA-256 cd363c57…, see `t1-SHA256.txt`), `shards-t1/` per-shard raws, `tools/census_probe_t1.py`. DOI-pinned snapshot: **10.5281/zenodo.25270487** (CC-BY-4.0, companion to T0 DOI 10.5281/zenodo.24496532).
+- All artifacts SHA-256 pinned in `MANIFEST.sha256`.
+
+**Compliance-measurement note (not vulnerability disclosure)**: the SEP-2243 mismatch-acceptance observation is a spec-conformance measurement of publicly reachable endpoints, reported in aggregate; no attack path, no exploit, no CVE. Endpoint-level rows are published under the same T0 exposure-surface precedent (zero-auth funding-tool census). Operators who wish a re-check or removal of their endpoint from future batches may contact wangguigui@correctover.com — good-faith corrections are welcomed and documented.
+
+Honest boundary: 600/6,417 = 9.4% slice (published sample, fixed seed) — a migration snapshot, not a full-universe re-judgment.
