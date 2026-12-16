@@ -81,3 +81,7 @@ First migration slice against the **2026-07-28 final spec** (SEP-2575/2567/2243)
 **Compliance-measurement note (not vulnerability disclosure)**: the SEP-2243 mismatch-acceptance observation is a spec-conformance measurement of publicly reachable endpoints, reported in aggregate; no attack path, no exploit, no CVE. Endpoint-level rows are published under the same T0 exposure-surface precedent (zero-auth funding-tool census). Operators who wish a re-check or removal of their endpoint from future batches may contact wangguigui@correctover.com — good-faith corrections are welcomed and documented.
 
 Honest boundary: 600/6,417 = 9.4% slice (published sample, fixed seed) — a migration snapshot, not a full-universe re-judgment.
+
+## T2 independent replication slice — seed 20261217
+
+Second independent 600-endpoint slice (43/600 overlap with T1), identical method. **Replicates the T1 finding**: SEP-2243 mismatch accepted by 73 of 77 new-capable endpoints (T1: 67/71); migration slices stable (legacy 21.0%, stateless 9.0%). DOI: **10.5281/zenodo.25273314**. Summary SHA-256 00697c3f…, all artifacts in `MANIFEST.sha256`.
