@@ -15,12 +15,7 @@ jobs:
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
         run: |
-          python3 -c "
-import os
-n=len(os.environ.get('ZENODO_TOKEN',''))
-print('token_len:', n)
-assert n > 20, 'ZENODO_TOKEN secret empty/missing in repo context'
-"
+          python3 -c "import os; n=len(os.environ.get('ZENODO_TOKEN','')); print('token_len:', n); assert n > 20, 'secret empty'"
       - name: Run deposit script
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
