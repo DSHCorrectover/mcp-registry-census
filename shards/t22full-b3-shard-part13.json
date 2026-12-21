@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.outlit.ai/w/{workspaceSlug}/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Outlit MCP requires an Authorization: Bearer token. Use the workspace MCP URL and complete OAuth in your MCP client. Legacy or headless clients that do not support OAuth must send their configured bearer credential.\", resource_metadata=\"https://mcp.outlit.ai/w/%7BworkspaceSlug%7D/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.outreachgenie.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://api.outreachgenie.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.outset.ai/mcp/",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Outset\", resource_metadata=\"https://api.outset.ai/.well-known/oauth-protected-resource\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://armor.outtake.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://armor.outtake.ai/.well-known/oauth-protected-resource/mcp\", scope=\"offline_access scan:url\"",
@@ -53,20 +53,20 @@
   },
   {
    "url": "https://overwing.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:07Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agent-trust.ownyourmind.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://mcp.ozri.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ozri.ai/.well-known/oauth-protected-resource\", scope=\"calls\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://app.packmind.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://pageduo.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.pagesmith.ai",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://painspotter.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://api.paintcoatings.ai/paint-mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.paintcoatings.ai/.well-known/oauth-protected-resource/paint-mcp\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://api.paintcoatings.ai/marindec/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.paintcoatings.ai/.well-known/oauth-protected-resource/marindec/mcp\"",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://pakki.ai/api/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://palmyr.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,20 +188,19 @@
   },
   {
    "url": "https://mcp.paperlantern.ai/chat/mcp",
-   "ts": "2026-12-14T01:50:13Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:07Z",
+   "status": 403,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "blocked-403",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://paperlist.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +213,7 @@
   },
   {
    "url": "https://search-mcp.parallel.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,7 +225,7 @@
   },
   {
    "url": "https://task-mcp.parallel.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,8 +237,8 @@
   },
   {
    "url": "https://parceled.ai/api/mcp",
-   "ts": "2026-12-14T01:50:13Z",
-   "status": 307,
+   "ts": "2026-12-21T02:16:07Z",
+   "status": 308,
    "sid": false,
    "auth": "",
    "serverInfo": false,
@@ -250,7 +249,7 @@
   },
   {
    "url": "https://www.partforge.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 307,
    "sid": false,
    "auth": "",
@@ -262,7 +261,7 @@
   },
   {
    "url": "https://mcp.partnertax.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +273,7 @@
   },
   {
    "url": "https://www.partnerwith.ai/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -287,7 +286,7 @@
   },
   {
    "url": "https://partsgraph.ai/api/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -299,7 +298,7 @@
   },
   {
    "url": "https://patchdesign.ai/api/mcp",
-   "ts": "2026-12-14T01:50:13Z",
+   "ts": "2026-12-21T02:16:07Z",
    "status": 200,
    "sid": true,
    "auth": "",

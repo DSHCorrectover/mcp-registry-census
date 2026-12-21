@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.antevo.ch/mcp/mandates/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/mandates/sse",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/research/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/strategy/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://trademark.antevo.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/tremor/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/wealth/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/wealth/sse",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://mcp.arvi.ch/",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://api.assurs.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://mcp.bir.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.bir.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -147,7 +147,7 @@
   },
   {
    "url": "https://bitspire.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -160,7 +160,7 @@
   },
   {
    "url": "https://mcp.blust.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://busik.ch/api/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://checkai.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://clear-ice.ch/bestellen/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://clino.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://mcp.cowork24.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.cowork24.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -235,7 +235,7 @@
   },
   {
    "url": "https://mcp.cyon.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.cyon.ch/.well-known/oauth-protected-resource\"",
@@ -247,7 +247,7 @@
   },
   {
    "url": "https://www.dadaville.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://dinilu.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://drivelab.ch/wp-json/drivelab-mcp/v1/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://easylpd.ch/api/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://elevai.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -311,7 +311,7 @@
   },
   {
    "url": "https://mcp.entscheidsuche.ch/mcp",
-   "ts": "2026-12-14T02:12:00Z",
+   "ts": "2026-12-21T02:21:45Z",
    "status": 200,
    "sid": false,
    "auth": "",

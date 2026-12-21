@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agentgrade.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://agentgroundcrew.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://agenthelpnetwork.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://agentic-endpoints.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,19 +56,20 @@
   },
   {
    "url": "https://api.agenticcontrolplane.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
-   "status": 401,
+   "ts": "2026-12-21T02:15:38Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://api.agenticcontrolplane.com/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://gateway.agenticdealernetwork.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +82,7 @@
   },
   {
    "url": "https://agenticfinancegraph.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -94,7 +95,7 @@
   },
   {
    "url": "https://agentickeychain.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -106,7 +107,7 @@
   },
   {
    "url": "https://mcp.agentickingdoms.com",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -119,7 +120,7 @@
   },
   {
    "url": "https://composer.agenticpaywall.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -131,7 +132,7 @@
   },
   {
    "url": "https://agenticsuperhero.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -143,7 +144,7 @@
   },
   {
    "url": "https://agentictotem.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -156,7 +157,7 @@
   },
   {
    "url": "https://agenticwebscore.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -168,7 +169,7 @@
   },
   {
    "url": "https://mcp.agentio.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agentio.com/.well-known/oauth-protected-resource/mcp\"",
@@ -180,7 +181,7 @@
   },
   {
    "url": "https://mcp.agentiscript.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -192,7 +193,7 @@
   },
   {
    "url": "https://shop.agentixshop.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -205,7 +206,7 @@
   },
   {
    "url": "https://mcp.agentlefs.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agentlefs.com/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email user:org:read offline_access\"",
@@ -217,7 +218,7 @@
   },
   {
    "url": "https://agentletterdesk.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -229,7 +230,7 @@
   },
   {
    "url": "https://app.agentlinkops.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +242,7 @@
   },
   {
    "url": "https://mcp.agentloadout.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agentloadout.com/.well-known/oauth-protected-resource/mcp\"",
@@ -253,7 +254,7 @@
   },
   {
    "url": "https://www.agentloopr.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +267,7 @@
   },
   {
    "url": "https://agentmaru.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -279,7 +280,7 @@
   },
   {
    "url": "https://api.agentmasterdata.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -292,7 +293,7 @@
   },
   {
    "url": "https://optpxvzjvtwjaeboelhs.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -305,7 +306,7 @@
   },
   {
    "url": "https://agentmingo.com/mcp",
-   "ts": "2026-12-14T02:18:44Z",
+   "ts": "2026-12-21T02:15:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://agentmingo.com/.well-known/oauth-protected-resource/mcp\", scope=\"mcp offline_access\"",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.furva.ai/functions/v1/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"furva-mcp\", resource_metadata=\"https://mcp.furva.ai/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.futuras.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://futureinfra.ai/v1/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://futureinfra.ai/.well-known/oauth-protected-resource/v1/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://g62.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"G62 developer MCP\", error=\"invalid_token\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.galatic.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.galatic.ai/.well-known/oauth-protected-resource\", scope=\"galatic/read galatic/write\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.galon.ai/v1/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://gamestats.ai/api/v1/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://api.garmlink.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.garmlink.ai/.well-known/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://{tenant}.gatana.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://www.gatewayarchitect.ai/api/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://www.gatewayarchitect.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.gavelin.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication failed. The provided bearer token is invalid, expired, or no longer recognized by the server. To resolve: clear authentication tokens in your MCP client and reconnect. Your client should automatically re-register and obtain new tokens.\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://api.geckoboost.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"geckoboost\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.gemboss.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gemboss.ai/.well-known/oauth-protected-resource\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://gemus.ai/api/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://gemus.ai/.well-known/oauth-protected-resource\"",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://lite.gency.ai/api/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://api.generaldispatch.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"general-dispatch\", resource_metadata=\"https://api.generaldispatch.ai/.well-known/oauth-protected-resource\"",
@@ -199,10 +199,10 @@
   },
   {
    "url": "https://mcp.genfeed.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.genfeed.ai/.well-known/oauth-protected-resource\", scope=\"videos:read videos:create images:read images:create prompts:read prompts:create articles:read articles:create brands:read credits:read posts:draft posts:schedule posts:approve analytics:read brand-kit:write organization-settings:write brand-settings:write\"",
+   "auth": "Bearer resource_metadata=\"https://mcp.genfeed.ai/.well-known/oauth-protected-resource\", scope=\"videos:read videos:create images:read images:create prompts:read prompts:create articles:read articles:create brands:read credits:read posts:draft posts:schedule posts:approve analytics:read brand-kit:write organization-settings:write brand-settings:write ads:read ads:write workflows:read workflows:write social-inbox:read social-inbox:write knowledge:read knowledge:write clips:read clips:write skills:write visual-code:use agent-chat:write\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://app.genframe.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://mcp.genomicintelligence.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -237,19 +237,19 @@
   },
   {
    "url": "https://api.gensprite.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
-   "status": 503,
+   "ts": "2026-12-21T02:09:21Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"gensprite:read gensprite:generate\", resource_metadata=\"https://api.gensprite.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://www.gentoon.ai/api/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.gentoon.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read generate publish\"",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://app.geodesiclabs.ai/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://api.gessa.ai/mcp/rpc",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://get-alfred.ai/api/mcp",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://mcp.getboomerang.ai/",
-   "ts": "2026-12-14T01:43:34Z",
+   "ts": "2026-12-21T02:09:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.getboomerang.ai/.well-known/oauth-protected-resource\"",

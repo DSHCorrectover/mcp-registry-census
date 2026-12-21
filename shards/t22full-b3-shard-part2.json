@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.marketintell.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.marketintell.ai/mcp/sse",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.markettrace.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://masaro.ai/api/mcp/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://masnavi.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://matchfetch.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.matih.ai/api/v1/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://maxcv.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.maxfusion.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.maxfusion.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://synap-mcp.maximem.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://api.maxwellinternational.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://api.mazdek.ai/api/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mazdek AI MCP\", error=\"invalid_token\", error_description=\"Authorize this connector, or send a mazdek API key: Authorization: Bearer mazdek_sk_...\", resource_metadata=\"https://api.mazdek.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://api.mcpanalytics.ai/auth0",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://api.mcpanalytics.ai\", resource_metadata=\"https://api.mcpanalytics.ai/auth0/.well-known/oauth-protected-resource\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://api.mcpanalytics.ai/mcp/api-key",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://api.mcpanalytics.ai/mcp/discover",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://mcpjunction.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,12 +203,11 @@
   },
   {
    "url": "https://mcpmyadmin.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
-   "status": 0,
+   "ts": "2026-12-21T02:14:30Z",
+   "status": 308,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -216,7 +215,7 @@
   },
   {
    "url": "https://remap.mdil.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://remap.mdil.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -228,7 +227,7 @@
   },
   {
    "url": "https://api.meacheal.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://api.mediapact.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mediapact\", resource_metadata=\"https://api.mediapact.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://mcp.mediora.ai/mcp/catalog",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://app.meetdarwin.ai/api/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.meetdarwin.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -276,7 +275,7 @@
   },
   {
    "url": "https://mcp.meeting.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.meeting.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -288,7 +287,7 @@
   },
   {
    "url": "https://meetlark.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -301,7 +300,7 @@
   },
   {
    "url": "https://mcp.meetsquad.ai/mcp",
-   "ts": "2026-12-14T01:48:35Z",
+   "ts": "2026-12-21T02:14:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.meetsquad.ai/.well-known/oauth-protected-resource/mcp\"",

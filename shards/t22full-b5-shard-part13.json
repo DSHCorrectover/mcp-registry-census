@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.maylee.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"maylee:read maylee:write maylee:send offline_access\", resource_metadata=\"https://mcp.maylee.app/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcpharbor.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.me3.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://meepo-mcp-server.meepo.app/sse",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://meistron.app/api/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://app.meles.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://melodygenie.app/api/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,20 +90,19 @@
   },
   {
    "url": "https://memol.app/api/mcp",
-   "ts": "2026-12-14T02:02:12Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:35Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://memol.app/.well-known/oauth-protected-resource\", error=\"invalid_token\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://console.mermail.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://console.mermail.app/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Authentication required\"",
@@ -115,7 +114,7 @@
   },
   {
    "url": "https://merron.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +127,7 @@
   },
   {
    "url": "https://zyxvnnfddbsermoppyqb.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://zyxvnnfddbsermoppyqb.supabase.co/functions/v1/mcp/oauth-protected-resource\"",
@@ -140,7 +139,7 @@
   },
   {
    "url": "https://api.metricsnest.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +152,7 @@
   },
   {
    "url": "https://knihajizd.mhai.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +164,7 @@
   },
   {
    "url": "https://mibasket.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +176,7 @@
   },
   {
    "url": "https://mcp.milanaura.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +188,7 @@
   },
   {
    "url": "https://mcp.miniaccountant.app/v1beta",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.miniaccountant.app/.well-known/oauth-protected-resource\"",
@@ -201,7 +200,7 @@
   },
   {
    "url": "https://miromiro.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://miromiro.app/.well-known/oauth-protected-resource/mcp\"",
@@ -213,7 +212,7 @@
   },
   {
    "url": "https://mcp.misento.app",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.misento.app/.well-known/oauth-protected-resource\"",
@@ -225,7 +224,7 @@
   },
   {
    "url": "https://mcp.mizam.app",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +236,7 @@
   },
   {
    "url": "https://mobela.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +248,7 @@
   },
   {
    "url": "https://mcp.mochify.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata_url=\"https://mcp.mochify.app/.well-known/oauth-protected-resource\"",
@@ -261,7 +260,7 @@
   },
   {
    "url": "https://moemail.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +272,7 @@
   },
   {
    "url": "https://moflow.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://moflow.app/.well-known/oauth-protected-resource\", scope=\"ledger:read ledger:write\"",
@@ -285,7 +284,7 @@
   },
   {
    "url": "https://mcp.mojeeb.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mojeeb\", resource_metadata=\"https://mcp.mojeeb.app/.well-known/oauth-protected-resource/mcp\", scope=\"full\"",
@@ -297,7 +296,7 @@
   },
   {
    "url": "https://mondaymiracle.app/mcp",
-   "ts": "2026-12-14T02:02:12Z",
+   "ts": "2026-12-21T02:17:35Z",
    "status": 403,
    "sid": false,
    "auth": "",

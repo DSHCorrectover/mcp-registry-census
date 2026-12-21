@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://dumaguete-extension.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://fixmypc.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://mynewsreader.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://myphotomagazine.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://velianediscoveryplus.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -82,7 +82,7 @@
   },
   {
    "url": "https://poolgame.aplusz.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -95,7 +95,7 @@
   },
   {
    "url": "https://my.appcider.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"AppCider\", resource_metadata=\"https://my.appcider.app/.well-known/oauth-protected-resource/mcp\"",
@@ -107,7 +107,7 @@
   },
   {
    "url": "https://appclimb.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -119,7 +119,7 @@
   },
   {
    "url": "https://api.applybolt.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://arbitron.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://arbitron.app/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read account:read strategies:write\"",
@@ -143,19 +143,20 @@
   },
   {
    "url": "https://api.aretus.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
-   "status": 403,
+   "ts": "2026-12-21T02:20:10Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://save.arkame.app/api/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +168,7 @@
   },
   {
    "url": "https://api.artec.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.artec.app/.well-known/oauth-protected-resource\", scope=\"creator:read creator:create creator:edit creator:organize creator:profile\"",
@@ -179,7 +180,7 @@
   },
   {
    "url": "https://api.askloop.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -192,7 +193,7 @@
   },
   {
    "url": "https://api.askposeidon.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +205,7 @@
   },
   {
    "url": "https://structforge.askqa.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +217,7 @@
   },
   {
    "url": "https://api.asks.app/v1/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.asks.app/.well-known/oauth-protected-resource/v1/mcp\", scope=\"agent:read agent:write agent:chat knowledge_base:read knowledge_base:write knowledge_base:delete conversations:read conversations:write messages:write tickets:read tickets:write customers:read customers:write products:read orders:read orders:write channels:read analytics:read\"",
@@ -228,7 +229,7 @@
   },
   {
    "url": "https://mcp.aspirelearning.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -241,7 +242,7 @@
   },
   {
    "url": "https://mcp.astroprocessor.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -253,7 +254,7 @@
   },
   {
    "url": "https://store.atelierphotos.app/api/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +267,7 @@
   },
   {
    "url": "https://api.atendedireito.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -278,7 +279,7 @@
   },
   {
    "url": "https://athletediary.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://athletediary.app/.well-known/oauth-protected-resource/mcp\"",
@@ -290,7 +291,7 @@
   },
   {
    "url": "https://mcp.atlasly.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -302,7 +303,7 @@
   },
   {
    "url": "https://attify.app/mcp",
-   "ts": "2026-12-14T01:58:34Z",
+   "ts": "2026-12-21T02:20:10Z",
    "status": 200,
    "sid": false,
    "auth": "",

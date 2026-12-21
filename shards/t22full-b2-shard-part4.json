@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://contexel.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://contexel.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email offline_access\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.context-link.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.contextgate.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.contextgate.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.contextstudios.ai/api/public/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.contio.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://contractorsnearme.ai/api/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://app.conveo.ai/api/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.conyr.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://s-api.cookiy.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Bearer token\", resource_metadata=\"https://s-api.cookiy.ai/.well-known/oauth-protected-resource\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://api.cooperbuild.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"cooper\", error=\"invalid_token\", resource=\"https://api.cooperbuild.ai/mcp\", signup_url=\"https://app.cooperbuild.ai/auth/signup?resource=https%3A%2F%2Fapi.cooperbuild.ai%2Fmcp\", authorize_url=\"https://app.cooperbuild.ai/oauth/authorize?resource=https%3A%2F%2Fapi.cooperbuild.ai%2Fmcp\", agent_bootstrap=\"https://api.cooperbuild.ai/api/agent/bootstrap\", agent_bootstrap_verify=\"https://api.cooperbuild.ai/api/agent/bootstrap/verify\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://app.cordex.ai/api/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.cordex.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"cordex\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://corduroy-labs.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -152,20 +152,20 @@
   },
   {
    "url": "https://coreplex.ai/api/apps/6a9567482e969b1ab43e0c49/functions/coreplexMcp",
-   "ts": "2026-12-14T01:40:49Z",
-   "status": 0,
-   "sid": false,
+   "ts": "2026-12-21T02:06:14Z",
+   "status": 200,
+   "sid": true,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "session-bound",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://coreyjames.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,19 +177,20 @@
   },
   {
    "url": "https://mcp.coris.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
-   "status": 401,
+   "ts": "2026-12-21T02:06:14Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_request\", error_description=\"missing Authorization header\", resource_metadata=\"https://mcp.coris.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.eu.coris.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"missing Authorization header\", resource_metadata=\"https://mcp.eu.coris.ai/.well-known/oauth-protected-resource\"",
@@ -201,7 +202,7 @@
   },
   {
    "url": "https://api.corvio.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.corvio.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://nebula.cosmonote.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://cotal.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://councilof.ai/mcp/",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +250,7 @@
   },
   {
    "url": "https://councilof.ai/mcp/free",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +262,7 @@
   },
   {
    "url": "https://counterparts.ai/phone/mcp/",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -274,7 +275,7 @@
   },
   {
    "url": "https://mcp.coverpin.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://cpapmachine.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
+   "ts": "2026-12-21T02:06:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -299,14 +300,14 @@
   },
   {
    "url": "https://mcp.cralo.ai/mcp",
-   "ts": "2026-12-14T01:40:49Z",
-   "status": 401,
+   "ts": "2026-12-21T02:06:14Z",
+   "status": 404,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.cralo.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   }
  ]

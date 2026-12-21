@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.campingaustralia.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://connect.truo.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://vaeo.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://app.verticalai.com.au/api/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.verticalai.com.au/.well-known/oauth-protected-resource\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://agent.vividads.com.au/api/ucp/public/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://api.vyndigital.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://www.wattscope.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://www.wattscope.com.au/.well-known/oauth-protected-resource/mcp\"",
@@ -92,20 +92,19 @@
   },
   {
    "url": "https://mcp.wirelesschoices.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
-   "status": 0,
+   "ts": "2026-12-21T02:18:19Z",
+   "status": 403,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "blocked-403",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://zimqi.com.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://zimqi.com.au/.well-known/oauth-protected-resource\", scope=\"zimqi.read zimqi.manage\"",
@@ -117,20 +116,20 @@
   },
   {
    "url": "https://humanendpoint.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
-   "status": 0,
+   "ts": "2026-12-21T02:18:19Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://kerf.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kerf\", resource_metadata=\"https://kerf.au/.well-known/oauth-protected-resource\", error=\"invalid_token\"",
@@ -142,7 +141,7 @@
   },
   {
    "url": "https://publicdata.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,7 +153,7 @@
   },
   {
    "url": "https://app.sagashi.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -167,7 +166,7 @@
   },
   {
    "url": "https://storageprices.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -179,7 +178,7 @@
   },
   {
    "url": "https://taxtracker.au/api/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"account\", resource_metadata=\"https://taxtracker.au/.well-known/oauth-protected-resource/api/mcp\"",
@@ -191,7 +190,7 @@
   },
   {
    "url": "https://vetjobs.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -204,7 +203,7 @@
   },
   {
    "url": "https://mcp.vibecfo.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.vibecfo.au/.well-known/oauth-protected-resource/mcp\"",
@@ -216,7 +215,7 @@
   },
   {
    "url": "https://yepthere.au/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +227,7 @@
   },
   {
    "url": "https://mcp.ditto.audio",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://api.everlit.audio/v1/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Everlit\", scope=\"everlit\", resource_metadata=\"https://api.everlit.audio/.well-known/oauth-protected-resource/v1/mcp\"",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://api.trend.az/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://www.namesake.baby/api/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -277,7 +276,7 @@
   },
   {
    "url": "https://namesake.baby/api/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -289,7 +288,7 @@
   },
   {
    "url": "https://mcp.alerts.bar/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +300,7 @@
   },
   {
    "url": "https://api.artis.bar/mcp",
-   "ts": "2026-12-14T02:08:38Z",
+   "ts": "2026-12-21T02:18:19Z",
    "status": 530,
    "sid": false,
    "auth": "",

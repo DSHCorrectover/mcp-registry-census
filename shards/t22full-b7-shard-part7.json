@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://servicepal.cloud/mcp/",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.somewhere.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://mcp.spider.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.spider.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://swigs.cloud/api/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Swigs Cloud\", resource_metadata=\"https://swigs.cloud/.well-known/oauth-protected-resource\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.tatnet.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.tatnet.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://tenkai.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://api.theprotocol.cloud/mcp/sse",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://api.theprotocol.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://thort.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://app.tiniest.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://tocbien.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.projects.tri2b.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"projects\", resource_metadata=\"https://mcp.projects.tri2b.cloud/.well-known/oauth-protected-resource/mcp\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://urlhub.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://verifi.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://api.wavehouse.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://mcp.wavehouse.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://mcp.wavehouse.cloud",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.wavehouse.cloud/.well-known/oauth-protected-resource\"",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://app.wrenchboard.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://xiximm.cloud/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://app.yachtmaster.cloud/api/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://mcp.aiprocurement.club/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://atlasyield.club/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://api.blinkinbox.club/api/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://api.blinkinbox.club/.well-known/oauth-protected-resource/api/mcp\"",
@@ -289,20 +289,20 @@
   },
   {
    "url": "https://scribble.boringstuff.club/mcp",
-   "ts": "2026-12-14T02:13:54Z",
-   "status": 200,
+   "ts": "2026-12-21T02:17:00Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://elron.club/api/agent/public/mcp",
-   "ts": "2026-12-14T02:13:54Z",
+   "ts": "2026-12-21T02:17:00Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://tenrung.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://chart.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://transcript.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://travel.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://trending.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://videograb.openkrill.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://openpaddock.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://openuptime.app/api/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -108,7 +108,7 @@
   },
   {
    "url": "https://api.opinionalpha.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -120,7 +120,7 @@
   },
   {
    "url": "https://api.oposto.app/functions/v1/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.oposto.app/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -132,7 +132,7 @@
   },
   {
    "url": "https://orananalizbot.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -144,7 +144,7 @@
   },
   {
    "url": "https://orckai.app/api/v1/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -156,7 +156,7 @@
   },
   {
    "url": "https://ortakliste.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -169,7 +169,7 @@
   },
   {
    "url": "https://api.ottodata.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -181,7 +181,7 @@
   },
   {
    "url": "https://mcp.outcomet.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"outcomet-mcp\", resource_metadata=\"https://mcp.outcomet.app/.well-known/oauth-protected-resource\", scope=\"product_context:read stories:read stories:write stories:delete signals:create signals:write work_items:write contacts:write competitors:write initiatives:write capabilities:create capabilities:write pains:write\"",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://owlx.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://owndy.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://{server_address}/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -230,7 +230,7 @@
   },
   {
    "url": "https://ownyourai.app/api/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -243,7 +243,7 @@
   },
   {
    "url": "https://oyeh.app/lite",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"agent-channel\", resource_metadata=\"https://oyeh.app/.well-known/oauth-protected-resource/lite\"",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://pagecritic.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -268,7 +268,7 @@
   },
   {
    "url": "https://pagehaus.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pagehaus.app/.well-known/oauth-protected-resource/mcp\", scope=\"sites\"",
@@ -280,7 +280,7 @@
   },
   {
    "url": "https://pageradar.app/api/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://pageradar.app/.well-known/oauth-protected-resource\"",
@@ -292,7 +292,7 @@
   },
   {
    "url": "https://paichart.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://pakbus.app/mcp",
-   "ts": "2026-12-14T02:03:12Z",
+   "ts": "2026-12-21T02:18:16Z",
    "status": 403,
    "sid": false,
    "auth": "",

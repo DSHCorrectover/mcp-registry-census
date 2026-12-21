@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://verant.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://verant.ai/.well-known/oauth-protected-resource/mcp\", scope=\"proofread\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://vergio.ai/api/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,19 +29,19 @@
   },
   {
    "url": "https://veriacta.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
-   "status": 401,
+   "ts": "2026-12-21T02:18:13Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://veriacta.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://verificate-portal-verificate-granite-4-small.apps.gpu4.fusion.isys.hpc.dc.uq.edu.au/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.verificate.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp.verifox.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://veripoint.sens663.chatgpt.site/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://mcp.vertana.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://verticalmarketplace.ai/api/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://veselo.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://veselo.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://mcp.vesperagent.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://vetaid.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://vetaid-mcp.onrender.com/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://api.cloud.vexa.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://veyora.ai/api/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"veyora\", resource_metadata=\"https://veyora.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read analyze ask\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.vibe-bi.ai",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.vibe-bi.ai/.well-known/oauth-protected-resource\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://vibebook.vibebooking.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://api.vibepatent.ai/functions/v1/api-v1-mcp-server",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.vibepatent.ai/functions/v1/api-v1-mcp-server/.well-known/oauth-protected-resource\"",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.vibiz.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication is required for this request.\", resource_metadata=\"https://mcp.vibiz.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://api.vicem.ai/v1/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.vicem.ai/.well-known/oauth-protected-resource\"",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://videobackgroundremover.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://engine.videozero.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://mcp.vidocu.ai/",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://vidofy.ai/mcp-app",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://mcp.vidova.ai/mcp",
-   "ts": "2026-12-14T01:56:03Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",

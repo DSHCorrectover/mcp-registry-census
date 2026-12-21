@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://hyperperps.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.hyperwave.app/mcp/docs",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://www.hyperwave.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://api.ideakiller.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,20 +55,20 @@
   },
   {
    "url": "https://api.ideare.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:31Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://idiolect.app/api/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://idiolect.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://boards.ilkal.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"canvas\", resource_metadata=\"https://boards.ilkal.app/.well-known/oauth-protected-resource\"",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://img2cad.app/api/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://immoapi.app/api/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://immoapi.app/.well-known/oauth-protected-resource\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://mcp.indexlinks.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://mcp.indicia.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://inescapable.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://api.inkfree.app/core/inkfree/mcp/",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.inkfree.app/core/.well-known/oauth-protected-resource/inkfree/mcp\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://www.innmail.app/api/v1/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://mcp.inoh.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://api.insightsocial.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://api.instaclock.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://mcp.interart.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://interbang.app/api/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://interbang.app/.well-known/oauth-protected-resource\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://mcp.invohub.app/connect/quickbooks",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://invoicetable.app/api/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://iomarkets.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://ip.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://api.ippuku.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://www.ironledger.app/mcp",
-   "ts": "2026-12-14T02:00:41Z",
+   "ts": "2026-12-21T02:16:31Z",
    "status": 200,
    "sid": false,
    "auth": "",

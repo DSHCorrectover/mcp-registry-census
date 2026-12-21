@@ -5,19 +5,19 @@
  "results": [
   {
    "url": "https://stashhh.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
-   "status": 401,
+   "ts": "2026-12-21T02:20:20Z",
+   "status": 308,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://stashhh.app/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://staticradio.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://stationsignals.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.statuz.cloud/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://steadyfeed.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://steadywrk.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.steep.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://mcp.steep.app\", resource_metadata=\"https://mcp.steep.app/.well-known/oauth-protected-resource\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://my.stipp.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.stoneproject.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://storyshort.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://www.strikemission.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://struq.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.studio99.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.studio99.app/.well-known/oauth-protected-resource\"",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://platform.studiohaus.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://platform.studiohaus.app/.well-known/oauth-protected-resource\"",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://api.subdomain.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://subtly.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://subvencioname.app/api/v1/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://agent.summaru.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://summitscribe.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"summitscribe\", resource_metadata=\"https://summitscribe.app/.well-known/oauth-protected-resource\"",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://sunsetstrip.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://suparelay.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.superclock.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://api.superdocs.app/mcp/",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://api.superdocs.app/mcp/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://superpills.app/api/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://superpills.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://mcp.supersurf.app/mcp",
-   "ts": "2026-12-14T02:05:10Z",
+   "ts": "2026-12-21T02:20:20Z",
    "status": 403,
    "sid": false,
    "auth": "",

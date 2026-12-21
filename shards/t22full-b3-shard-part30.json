@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.sendraven.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://app.sendshort.ai/api/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sendshort\", resource_metadata=\"https://app.sendshort.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"email\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.sengi.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://sentedge.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://api.sentfrom.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sentfromai\", error=\"invalid_request\", error_description=\"Missing bearer token: use a SentFromAI API key (sf_live_...) or sign in with OAuth.\", resource_metadata=\"https://api.sentfrom.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://app.sentisense.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.seocrawl.ai",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://app.seomatic.ai/api/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.seomatic.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read:gsc chat:ask agents:act\"",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://api.serff.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://api.serppro.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://servana.ai/api/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://servicefront.ai/api/mcp/read",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -156,7 +156,7 @@
   },
   {
    "url": "https://api.sessionkeeper.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://mcp.settleon.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://sfomo.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://app.shager.ai/api/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.shager.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read write\"",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://mcp-public.sharebench.ai",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://sharewatch.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sharewatch.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://sharksapi.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sharksapi.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://www.sharpe.ai/api/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.sharpe.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp compliance\"",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://sharpest.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://mcp.shawndurrani.ai/sse",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://mcp-registry.shawndurrani.ai/sse",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -292,7 +292,7 @@
   },
   {
    "url": "https://shiftpress.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://mcp.shinygen.ai/mcp",
-   "ts": "2026-12-14T01:53:10Z",
+   "ts": "2026-12-21T02:18:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.shinygen.ai/.well-known/oauth-protected-resource/mcp\"",

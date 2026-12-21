@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.gasquebec.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.govradar.ca/api/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://gpucloud.ca/api/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.grantcompass.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://grocerypulse.ca/api/shopper/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://homecalc.ca/api/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,10 +79,10 @@
   },
   {
    "url": "https://mcp.honkio.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer realm=\"honkio\", resource_metadata=\"https://mcp.honkio.ca/.well-known/oauth-protected-resource/mcp\", scope=\"messages:read messages:send numbers:read numbers:manage compliance:read compliance:write verify webhooks:read webhooks:manage account:read email:read email:send email:manage push:read push:send recipients:read recipients:manage notifications:read notifications:send\"",
+   "auth": "Bearer realm=\"honkio\", resource_metadata=\"https://mcp.honkio.ca/.well-known/oauth-protected-resource/mcp\", scope=\"messages:read messages:send numbers:read numbers:manage compliance:read compliance:write verify webhooks:read webhooks:manage account:read email:read email:send email:manage push:read push:send recipients:read recipients:manage notifications:read notifications:send secure_messages:read secure_messages:send\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://data.jiangzhang.ca/signals4/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://kay1electric.ca/mcp/",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://lordmechanical.ca/mcp/",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://lovethenorth.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://sign.mapleesign.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"read\", resource_metadata=\"https://sign.mapleesign.ca/.well-known/oauth-protected-resource/mcp\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://qfksopxmphtdmajlbcik.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://maplev.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://offers.mattherbert.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://www.mescolis.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://www.shipsmarter.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://movahedi.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://myoutfitters.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://api.navigi.ca/v1/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://account-agents.net3000.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.netgrant.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://mcp.nikolajewdesign.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://nimbusland.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://nimbusland.ca/.well-known/oauth-protected-resource/mcp\", scope=\"apps:read apps:deploy apps:operate databases:read databases:query storage:write\"",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://nlledger.ca/mcp",
-   "ts": "2026-12-14T02:11:00Z",
+   "ts": "2026-12-21T02:20:50Z",
    "status": 0,
    "sid": false,
    "auth": "",

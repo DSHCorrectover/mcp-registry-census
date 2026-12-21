@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.gridar.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"gridar-mcp\", resource_metadata=\"https://mcp.gridar.app/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.gridleak.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://growthdept.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,33 +42,32 @@
   },
   {
    "url": "https://growthradar.app/api/mcp",
-   "ts": "2026-12-14T02:00:25Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:06Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"growth-radar\", resource_metadata=\"https://growthradar.app/.well-known/oauth-protected-resource\", scope=\"mcp\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://growthradar.app/api/mcp/free",
-   "ts": "2026-12-14T02:00:25Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:06Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://guestdrop.app/api/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://guestdrop.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -80,7 +79,7 @@
   },
   {
    "url": "https://www.gumdex.app/v1/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.gumdex.app/.well-known/oauth-protected-resource/v1/mcp\"",
@@ -92,7 +91,7 @@
   },
   {
    "url": "https://back.hadl.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -104,7 +103,7 @@
   },
   {
    "url": "https://hamir.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -117,7 +116,7 @@
   },
   {
    "url": "https://www.haterpicks.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -130,7 +129,7 @@
   },
   {
    "url": "https://mcp.havnre.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -142,19 +141,20 @@
   },
   {
    "url": "https://os.health-os.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
-   "status": 401,
+   "ts": "2026-12-21T02:16:06Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://os.health-os.app/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://healthapi.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://healthapi.app/.well-known/oauth-protected-resource/mcp\", scope=\"health.read\"",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://heatwayve.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://heatwayve.app/.well-known/oauth-protected-resource/mcp\"",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://hedgr.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://hellocast.app/api/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://hellocast.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"hellocast:read hellocast:write\"",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://app.herofab.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://api.heymoa.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.heymoa.app/.well-known/oauth-protected-resource/mcp\"",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://mcp.heysidekick.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://my.heza.app/api/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://my.heza.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://hidemail.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://agentwares.higgsfield.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://mizan-bazar.higgsfield.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://mcp.highlyt.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://mcp.himalayas.app/mcp",
-   "ts": "2026-12-14T02:00:25Z",
+   "ts": "2026-12-21T02:16:06Z",
    "status": 200,
    "sid": false,
    "auth": "",

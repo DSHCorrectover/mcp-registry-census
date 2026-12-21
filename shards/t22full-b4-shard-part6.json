@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://surfingdog.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.sunlyght.com/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.surveygent.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://susurration.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://puzzles.susurration.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://roll.susurration.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://svtr.ai/api/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://swapwire.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://swarmnest.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://mcp.swingfactor.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://mcp.switchapp.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://app.switchbooks.ai/api/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Switchbooks MCP\", resource_metadata=\"https://app.switchbooks.ai/.well-known/oauth-protected-resource\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://artemis.sydera.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://artemis.sydera.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://synero.ai/api/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://synero.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -177,20 +177,19 @@
   },
   {
    "url": "https://api.synlake.ai/api/mcp",
-   "ts": "2026-12-14T01:54:19Z",
-   "status": 200,
+   "ts": "2026-12-21T02:16:21Z",
+   "status": 402,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://app.syntheticbrew.ai/api/v1/mcp/rpc",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +201,7 @@
   },
   {
    "url": "https://synthfolk.ai/api/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -215,7 +214,7 @@
   },
   {
    "url": "https://mcp.syntitan.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,7 +226,7 @@
   },
   {
    "url": "https://syntology.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://syntology.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -239,7 +238,7 @@
   },
   {
    "url": "https://agent.syntropi.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://mcp.taasky.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://mcp.taasky.ai/mcp/account",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,7 +275,7 @@
   },
   {
    "url": "https://app.tablethis.ai/mcp",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +287,7 @@
   },
   {
    "url": "https://mcp.tachyo.ai/mcp/",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +299,7 @@
   },
   {
    "url": "https://auth.xbarry.ai/api/mcp/token-safety",
-   "ts": "2026-12-14T01:54:19Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",

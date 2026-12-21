@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.justdomain.ai/",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.justonce.ai",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.justonce.ai/.well-known/oauth-protected-resource\", scope=\"memories:read memories:write context:read categories:read\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.justpublish.ai/",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://justsayit.ai/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.jylus.ai/api/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://app.kadenza.ai/api/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.kadenza.ai/.well-known/oauth-protected-resource\", scope=\"read content publish outreach connections\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://app.kadmo.ai/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.kadmo.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/manage/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/can-i-use-5446c68b",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/dependency-trust-f1aaf06d",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/dns-check-e159a722",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/docker-facts-adc41b39",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/email-check-b6ab5250",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/is-it-down-a0a9031c",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://api.kaiv.ai/api/bridge/mcp/version-truth-ca7b5b8c",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://api.kaleto.ai/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://app.kalm.ai/auth/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://app.kalm.ai/.well-known/oauth-protected-resource\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://app.kanonik.ai/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://kanvo.ai/functions/v1/mcp/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"kanvo\"",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://karmafor.ai/api/mcp?source=mcp-registry",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://www.kavel.ai/api/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -260,7 +260,7 @@
   },
   {
    "url": "https://kazkar.ai/api/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://kazkar.ai/.well-known/oauth-protected-resource\"",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://api.keenable.ai/mcp",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://api.keenable.ai/mcp?keenable_title=mcp-registry",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://api.keenable.ai/mcp-public?keenable_title=mcp-registry",
-   "ts": "2026-12-14T01:47:01Z",
+   "ts": "2026-12-21T02:12:54Z",
    "status": 200,
    "sid": false,
    "auth": "",

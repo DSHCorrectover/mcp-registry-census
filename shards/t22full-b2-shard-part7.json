@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://dealfilter.ai/api/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://dealfilter.ai\", error=\"invalid_token\", resource_metadata=\"https://dealfilter.ai/.well-known/oauth-protected-resource\"",
@@ -17,19 +17,20 @@
   },
   {
    "url": "https://app.dealsharp.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
-   "status": 401,
+   "ts": "2026-12-21T02:06:53Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://app.dealsharp.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid email profile\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://debugger.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"debugger.ai\", resource_metadata=\"https://debugger.ai/.well-known/oauth-protected-resource\", scope=\"scans\"",
@@ -41,7 +42,7 @@
   },
   {
    "url": "https://app.decalabs.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +55,7 @@
   },
   {
    "url": "https://www.decisionlog.ai/api/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +68,7 @@
   },
   {
    "url": "https://www.app.decyph.ai/api/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.app.decyph.ai/.well-known/oauth-protected-resource\"",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://api.dedox.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://deepdna.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://www.deepinquiry.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +117,7 @@
   },
   {
    "url": "https://mcp.deepledger.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.deepledger.ai/.well-known/oauth-protected-resource\", scope=\"quickbooks xero billcom housecallpro servicetitan stripemcp qbdesktop\"",
@@ -128,7 +129,7 @@
   },
   {
    "url": "https://mcp.deepscout.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.deepscout.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -140,7 +141,7 @@
   },
   {
    "url": "https://deepsieve.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://deepsieve.ai/mcp/.well-known/oauth-protected-resource\"",
@@ -152,7 +153,7 @@
   },
   {
    "url": "https://app.deepvalues.ai/api/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://deinai.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -177,7 +178,7 @@
   },
   {
    "url": "https://skill.deinai.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -189,7 +190,7 @@
   },
   {
    "url": "https://calculator.delega.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +202,7 @@
   },
   {
    "url": "https://api.delivr.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.delivr.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://mcp.deltabridge.ai",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://mcp.demanddiscovery.ai/api/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -238,7 +239,7 @@
   },
   {
    "url": "https://mcp.demosmith.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.demosmith.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -250,7 +251,7 @@
   },
   {
    "url": "https://taskflow.denegra.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://taskflow.denegra.ai/.well-known/oauth-protected-resource\"",
@@ -262,7 +263,7 @@
   },
   {
    "url": "https://taskthread.denegra.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://taskthread.denegra.ai/.well-known/oauth-protected-resource\"",
@@ -274,7 +275,7 @@
   },
   {
    "url": "https://mcp.denser.ai/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.denser.ai/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\"",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://mcp.deployit.ai/demo",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://api.deskclone.ai/v1/mcp",
-   "ts": "2026-12-14T01:41:29Z",
+   "ts": "2026-12-21T02:06:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"DeskClone API\"",

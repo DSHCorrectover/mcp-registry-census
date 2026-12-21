@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://amazon.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://app-store.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://competitor-tracking.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://content-strategy.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://crypto.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://ecommerce.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://google-trends.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://market-research.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://news-sentiment.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -122,7 +122,7 @@
   },
   {
    "url": "https://news-volume.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -135,7 +135,7 @@
   },
   {
    "url": "https://npm.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://reddit.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://seo.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://social-media.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://spotify.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://steam.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://tiktok.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://wikipedia.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,20 +252,20 @@
   },
   {
    "url": "https://x-twitter.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
-   "status": 200,
+   "ts": "2026-12-21T02:17:15Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://youtube.api.trendsapi.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://amazon.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://app-store.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://competitor-tracking.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://content-strategy.api.trendsmcp.ai/mcp",
-   "ts": "2026-12-14T01:55:15Z",
+   "ts": "2026-12-21T02:17:15Z",
    "status": 200,
    "sid": false,
    "auth": "",

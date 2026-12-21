@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://scrypta.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://scrypta.com.br/mcp/zissou",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.signdocs.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.signdocs.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://sinthoma.com.br/api/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"pacientes:ler\", resource_metadata=\"https://sinthoma.com.br/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.sistemasinovadores.com.br/mcp/directory",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://snabber.com.br/api/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"read\", resource_metadata=\"https://snabber.com.br/.well-known/oauth-protected-resource\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://softoteca.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://api.sudrel.com.br/api/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.sudrel.com.br/.well-known/oauth-protected-resource/api/mcp\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://mcp.superdb.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"superdb-mcp\", resource_metadata=\"https://mcp.superdb.com.br/.well-known/oauth-protected-resource\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://tarodando.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://tarodando.com.br/.well-known/oauth-protected-resource/mcp\", scope=\"monitors:read monitors:write channels:read channels:write page:write\"",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://api.trainerconnect.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://transitou.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"conector\", resource_metadata=\"https://transitou.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://www.tribujus.com.br/api/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.tribujus.com.br/.well-known/oauth-protected-resource\"",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp.upcampo.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.upcampo.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://vinhozinho.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://mcp.vpnchebib.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://wikijuridica.com.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 530,
    "sid": false,
    "auth": "",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://nexocausal.eng.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://mcp.cnpj.ia.br",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.cnpj.ia.br/.well-known/oauth-protected-resource\"",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://dilligence.ia.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -247,7 +247,7 @@
   },
   {
    "url": "https://dilligence.ia.br/mcp/app",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://dilligence.ia.br/.well-known/oauth-protected-resource/mcp/app\", scope=\"dilligence\"",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://rota-nacional.ia.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://lupashop.net.br/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://aidata.broker/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://brick.broker/mcp",
-   "ts": "2026-12-14T02:10:18Z",
+   "ts": "2026-12-21T02:19:58Z",
    "status": 403,
    "sid": false,
    "auth": "",

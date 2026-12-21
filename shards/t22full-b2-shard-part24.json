@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://gitdex.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://gitdex.ai/mcp/public",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.glasser.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.glasser.ai/mcp?utm_source=mcp-registry&utm_medium=mcp_directory",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.eu.console.rius-glassflow.com/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.eu.console.rius-glassflow.com/.well-known/oauth-protected-resource/mcp\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp.glasspage.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.gleap.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gleap.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://mcp.us.gleap.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.us.gleap.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://app.globalway.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.glypse.ai/",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.glypse.ai/.well-known/oauth-protected-resource\", scope=\"mcp:read\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://mcp.gmp.ai/content-launcher",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gmp.ai/content-launcher/.well-known/oauth-protected-resource\"",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://mcp.gmp.ai/geocare-user",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gmp.ai/geocare-user/.well-known/oauth-protected-resource\"",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://mcp.gmp.ai/nunchi",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gmp.ai/nunchi/.well-known/oauth-protected-resource\", scope=\"nunchi:read nunchi:write\"",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://www.go-rocket.ai/mcp/",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://api.goldbeater.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://api.goldbeater.ai/.well-known/oauth-protected-resource/mcp\", scope=\"findings:read\"",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://gomain.hottub.workers.dev/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://apps.gomarble.ai/mcp-api/sse",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://apps.gomarble.ai/.well-known/oauth-protected-resource\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://mcp.gondola.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 200,
    "sid": false,
    "auth": "Bearer realm=\"mcp.gondola.ai\", resource_metadata=\"https://mcp.gondola.ai/.well-known/oauth-protected-resource\"",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.good-sport.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,10 +237,10 @@
   },
   {
    "url": "https://app.goosybear.ai/api/mcp/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.goosybear.ai/.well-known/oauth-protected-resource\"",
+   "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.goosybear.ai/.well-known/oauth-protected-resource/api/mcp/mcp\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://mcp.gossiper.io/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Valid API key, OAuth authorization, or session token required\", resource_metadata=\"/.well-known/oauth-protected-resource\"",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://api.gosummer.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://govisit.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://govrelations.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://portal.gracker.ai/mcp",
-   "ts": "2026-12-14T01:44:51Z",
+   "ts": "2026-12-21T02:10:27Z",
    "status": 403,
    "sid": false,
    "auth": "",

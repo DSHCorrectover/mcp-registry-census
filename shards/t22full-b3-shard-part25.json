@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://robutler.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://robutler.ai/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.roc.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://rocketlist.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://rocketsloth.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.rockflow.ai/",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.rockflow.ai/.well-known/oauth-protected-resource\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.rockhood.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp-server\", error=\"invalid_token\", resource_metadata=\"https://mcp.rockhood.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.rockmoon.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.roic.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.roic.ai/.well-known/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://app.roiva.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.roiva.ai/.well-known/oauth-protected-resource/mcp\", scope=\"roiva:read roiva:propose\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://rokha.ai/mcp/jsonrpc",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://rolev.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://rollingedition.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.roopslaw.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://roosteragents.ai/agent-economy/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://roosteragents.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://roosteragents.ai/switchboard/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://rootdata.ai/api/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://mcp.roote.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://www.roryplans.ai/api/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.roryplans.ai/.well-known/oauth-protected-resource\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://{roster_host}/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.router.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://routing24.ai/mcp",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.ruam.ai/agent",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ruam.ai/.well-known/oauth-protected-resource/agent\", scope=\"agent:runs memory:read memory:propose\"",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://mcp.ruam.ai",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ruam.ai/.well-known/oauth-protected-resource\", scope=\"ruam:read\"",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://run1ads.ai/mcp/rpc",
-   "ts": "2026-12-14T01:52:24Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",

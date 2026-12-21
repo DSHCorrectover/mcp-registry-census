@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://zairalabs.ai/guide/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://zalcro.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"zalcro\", resource_metadata=\"https://zalcro.ai/.well-known/oauth-protected-resource\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.zaptu.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.zarklab.ai/",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.zarklab.ai/.well-known/oauth-protected-resource\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.zdte.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.zencap.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.zencap.ai/.well-known/oauth-protected-resource\", error=\"invalid_request\", error_description=\"Bearer token required\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.zenning.ai/api/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://api.zenning.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://zentrik.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://zentrik.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://dashboard.zephira.ai/api/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://zeronoise.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://zeronoise.ai/.well-known/oauth-protected-resource\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://mcp.zerowidth.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.zerowidth.ai/.well-known/oauth-protected-resource/mcp\", scope=\"zerowidth:read zerowidth:report\"",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://api.zestli.ai/commerce/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://operator.zestli.ai/operator/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://kit.zevari.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://mcp.zevari.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.zevari.ai/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"",
@@ -189,24 +189,25 @@
   },
   {
    "url": "https://claims.zicron.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
-   "status": 200,
-   "sid": true,
+   "ts": "2026-12-21T02:19:19Z",
+   "status": 0,
+   "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "session-bound",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://claims.zicron.ai/agent/mcp",
-   "ts": "2026-12-14T01:57:41Z",
-   "status": 500,
+   "ts": "2026-12-21T02:19:19Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
+   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -214,7 +215,7 @@
   },
   {
    "url": "https://llm.zihin.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://llm.zihin.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -226,7 +227,7 @@
   },
   {
    "url": "https://api.zindex.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.zindex.ai/.well-known/oauth-protected-resource/mcp\", scope=\"diagrams\"",
@@ -238,7 +239,7 @@
   },
   {
    "url": "https://www.zine.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Zine MCP\", resource_metadata=\"https://www.zine.ai/.well-known/oauth-protected-resource\"",
@@ -250,7 +251,7 @@
   },
   {
    "url": "https://mcp.zipquote.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +263,7 @@
   },
   {
    "url": "https://go.zrev.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +275,7 @@
   },
   {
    "url": "https://mcp.zsky.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://mcp.zuuz.ai/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.zuuz.ai/.well-known/oauth-protected-resource\", error=\"invalid_request\", error_description=\"Authentication required\"",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://app.ephemer.al/mcp",
-   "ts": "2026-12-14T01:57:41Z",
+   "ts": "2026-12-21T02:19:19Z",
    "status": 200,
    "sid": false,
    "auth": "",

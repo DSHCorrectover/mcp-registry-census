@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://studio.montik.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://moonlauncher.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.moosetracker.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.morphed.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.morphing.app/mcp/build",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.morphing.app/.well-known/oauth-protected-resource/mcp/build\", scope=\"apps.build\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://invest.morya.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://motionfab.app/api/library/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://motionreel.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://motionreel.app/.well-known/oauth-protected-resource\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://api.movemate.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.movemate.app/.well-known/oauth-protected-resource\", scope=\"profile:read stats:read library:read workouts:write\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://mowteng.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://app.moxboard.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Sign in to Moxboard to use this server.\", resource_metadata=\"https://app.moxboard.app/.well-known/oauth-protected-resource/mcp\"",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://mutator.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mutator.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://space.mycorr.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://space.mycorr.app/.well-known/oauth-protected-resource/mcp\"",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp.myfinancebook.app",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.myfinancebook.app/.well-known/oauth-protected-resource/\"",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://myghosts.app/api/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://myghosts.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -185,7 +185,7 @@
   },
   {
    "url": "https://mcp.myleadtech.app/mcp/",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.myleadtech.app/.well-known/oauth-protected-resource/mcp\"",
@@ -197,7 +197,7 @@
   },
   {
    "url": "https://www.mymeo.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Meo Studio\", resource_metadata=\"https://www.meostudio.ai/.well-known/oauth-protected-resource\"",
@@ -209,7 +209,7 @@
   },
   {
    "url": "https://www.myocr.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.myocr.app/.well-known/oauth-protected-resource/mcp\", scope=\"convert\"",
@@ -221,19 +221,19 @@
   },
   {
    "url": "https://myrlo.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
-   "status": 403,
+   "ts": "2026-12-21T02:17:37Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://myrlo.app/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://mysdr.app/api/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mysdr-assistant\", resource_metadata=\"https://mysdr.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://mcp.mysouschef.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://www.nabras.app/api/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -270,7 +270,7 @@
   },
   {
    "url": "https://www.nailme.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -283,7 +283,7 @@
   },
   {
    "url": "https://namehound.app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
+   "ts": "2026-12-21T02:17:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -295,15 +295,14 @@
   },
   {
    "url": "https://nametagstudio.app/api/app/mcp",
-   "ts": "2026-12-14T02:02:25Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:37Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"nametag-studio\", resource_metadata=\"https://nametagstudio.app/.well-known/oauth-protected-resource/api/app/mcp\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   }
  ]

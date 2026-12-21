@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.getcontexta.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.getcontexta.ai/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://app.coragents.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.coragents.ai/.well-known/oauth-protected-resource\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://getdial.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.getfinsight.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"market:read\", resource_metadata=\"https://mcp.getfinsight.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://getgents.ai/api/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp.gravityads.dev/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.gravityads.dev/.well-known/oauth-protected-resource/mcp\", scope=\"gravityads.read\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://gethal.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://getimg.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://app.getkleos.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://getminds.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://getminds.ai/.well-known/oauth-protected-resource/mcp\", scope=\"sparks:read sparks:write sparks:chat flows:read flows:write\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://app.getmontage.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://api.getoneprofile.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://getperspective.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", error=\"invalid_token\", resource_metadata=\"https://getperspective.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -162,19 +162,20 @@
   },
   {
    "url": "https://mcp.getprecision.ai/v1/mcp",
-   "ts": "2026-12-14T01:43:47Z",
-   "status": 401,
+   "ts": "2026-12-21T02:09:25Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.getprecision.ai/.well-known/oauth-protected-resource/v1/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://getricky.ai/api/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://getricky.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -186,7 +187,7 @@
   },
   {
    "url": "https://api.prix.dev/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +199,7 @@
   },
   {
    "url": "https://api.phoenix.so/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -210,7 +211,7 @@
   },
   {
    "url": "https://api.getsimplo.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"simplo\", resource_metadata=\"https://api.getsimplo.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -222,7 +223,7 @@
   },
   {
    "url": "https://getthroughline.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://getthroughline.ai/.well-known/oauth-protected-resource\"",
@@ -234,20 +235,20 @@
   },
   {
    "url": "https://auth-token-mcp-service.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
-   "status": 200,
+   "ts": "2026-12-21T02:09:25Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://auth-token-mcp-traced-service.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -260,7 +261,7 @@
   },
   {
    "url": "https://authenticated-llm-agent.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -273,7 +274,7 @@
   },
   {
    "url": "https://authenticated-llm-agent-bcrypt.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -286,20 +287,20 @@
   },
   {
    "url": "https://authenticated-llm-jwt-agent.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
-   "status": 0,
+   "ts": "2026-12-21T02:09:25Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://authenticated-llm-mcp-agent.getvda.ai/mcp",
-   "ts": "2026-12-14T01:43:47Z",
+   "ts": "2026-12-21T02:09:25Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://galetosdobrasilaldeota.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://garimpopublico.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.hoopai.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://dataviz.horusbi.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"BI MCP\", error=\"invalid_token\", resource_metadata=\"https://dataviz.horusbi.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://houseofpace.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://houseofpace.com.br/.well-known/oauth-protected-resource/mcp\", scope=\"hop\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.hubpolitico.com.br/api/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.iajus.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.iajus.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://pt.mcp.iajus.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://pt.mcp.iajus.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://seminovos.ihelpu.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://api.ilojista.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://jettracker.com.br/api/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://api.juspronto.com.br/api/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.juspronto.com.br/.well-known/oauth-protected-resource/api/mcp\", scope=\"prazos:read processos:read dashboard:read autos:read\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://kliky.com.br/api/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://lensas.com.br/optical-api/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://api.loqal.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://studio.magion.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://meirinho.com.br/mcp/",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://mcp.metroquadrado.workers.dev/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://mcp.minutaia.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.minutaia.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://app.music360.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.newread.com.br",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.newread.com.br/.well-known/oauth-protected-resource\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://nineoneninetwo.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.notaguard.com.br",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"NotaGuard MCP\", resource_metadata=\"https://mcp.notaguard.com.br/.well-known/oauth-protected-resource\"",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://noticiasnacionais.com.br/wp-json/o4ai/v1/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://mcp.nvoip.com.br/mcp",
-   "ts": "2026-12-14T02:09:59Z",
+   "ts": "2026-12-21T02:19:43Z",
    "status": 403,
    "sid": false,
    "auth": "",

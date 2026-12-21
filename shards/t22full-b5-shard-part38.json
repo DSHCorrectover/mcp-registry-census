@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.tradeit.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing access token\", resource_metadata=\"https://mcp.tradeit.app/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.tradeit.app/sse",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing access token\", resource_metadata=\"https://mcp.tradeit.app/.well-known/oauth-protected-resource/sse\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.tradereview.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.tradereview.app/.well-known/oauth-protected-resource/mcp\", scope=\"journal:read\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.traderspy.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.trainrec.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://trainultra.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Train Ultra MCP\", resource_metadata=\"https://trainultra.app/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://travelhealthpass.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://trendara.app/api/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"trendara\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://tresca.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://tribeatlas.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://api.trickl.app/mcp/dev",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,19 +140,20 @@
   },
   {
    "url": "https://trioly.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
-   "status": 401,
+   "ts": "2026-12-21T02:20:49Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://trioly.app/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://tripeak.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +165,7 @@
   },
   {
    "url": "https://my.tripledger.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://api.triplogistics.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -189,7 +190,7 @@
   },
   {
    "url": "https://trippitroppa.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://trippitroppa.app/.well-known/oauth-protected-resource/mcp\"",
@@ -201,7 +202,7 @@
   },
   {
    "url": "https://mcp.troving.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://truelook.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://mcp.trustydata.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -238,7 +239,7 @@
   },
   {
    "url": "https://trvlrr.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,7 +251,7 @@
   },
   {
    "url": "https://tryjunto.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +263,7 @@
   },
   {
    "url": "https://mcp.tryoverload.app",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -275,7 +276,7 @@
   },
   {
    "url": "https://relink-beige.vercel.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -288,7 +289,7 @@
   },
   {
    "url": "https://trysonar.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +301,7 @@
   },
   {
    "url": "https://api.trywhatevr.app/mcp",
-   "ts": "2026-12-14T02:05:40Z",
+   "ts": "2026-12-21T02:20:49Z",
    "status": 0,
    "sid": false,
    "auth": "",

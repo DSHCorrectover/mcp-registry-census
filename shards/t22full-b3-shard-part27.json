@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://lead-scoring-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://lead-scoring-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://learning-optimizer-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://learning-optimizer-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://marketing-analysis-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://marketing-analysis-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mastery-pathing-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mastery-pathing-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.saifs.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://optimization-solver-mcp-microsoft.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://optimization-solver-mcp-microsoft.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://optimization-solver-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://optimization-solver-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://payment-reconciliation-mcp-microsoft.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://payment-reconciliation-mcp-microsoft.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://payment-reconciliation-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://payment-reconciliation-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://process-monitor-mcp-microsoft.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://process-monitor-mcp-microsoft.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://process-monitor-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://process-monitor-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://procurement-and-supply-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://procurement-and-supply-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://quote-pricing-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://quote-pricing-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://revenue-optimizer-mcp-microsoft.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://revenue-optimizer-mcp-microsoft.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://revenue-optimizer-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://revenue-optimizer-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -185,7 +185,7 @@
   },
   {
    "url": "https://route-optimizer-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://route-optimizer-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -197,7 +197,7 @@
   },
   {
    "url": "https://scientific-calculator-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://scientific-calculator-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -209,7 +209,7 @@
   },
   {
    "url": "https://synthetic-mint-mcp.saifs.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://synthetic-mint-mcp.saifs.ai/.well-known/oauth-protected-resource\"",
@@ -221,7 +221,7 @@
   },
   {
    "url": "https://app.salescloser.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://platform.salespeak.ai/company/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://platform.salespeak.ai/.well-known/oauth-protected-resource/company/mcp\"",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://mcp.saltapp.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.saltapp.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://api.saltybytes.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://mcp.sancera.ai/public/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.sancera.ai/.well-known/oauth-protected-resource/public/mcp\"",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://mcp.sapling.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sapling\", resource_metadata=\"https://mcp.sapling.ai/.well-known/oauth-protected-resource\"",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://mcp.satcoach.ai/mcp",
-   "ts": "2026-12-14T01:52:42Z",
+   "ts": "2026-12-21T02:18:13Z",
    "status": 200,
    "sid": false,
    "auth": "",

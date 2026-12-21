@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.aeo.techshu.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"aeo-optima-mcp\", resource_metadata=\"https://mcp.aeo.techshu.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://teenadhd.ai/api/mcp/v1",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://teenanxiety.ai/api/mcp/v1",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://teenpsychiatry.ai/api/mcp/v1",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://teentherapy.ai/api/mcp/v1",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.tegas.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.tegas.ai/.well-known/oauth-protected-resource\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://tekboss.ai/mcp/assessment",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://api.telenow.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.telenow.ai/.well-known/oauth-protected-resource/mcp\", scope=\"calls:read calls:write agents:write agents:tools campaigns:write\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://bip.tellas.ai/api/agent/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,19 +114,19 @@
   },
   {
    "url": "https://mcp.tellers.ai",
-   "ts": "2026-12-14T01:54:48Z",
-   "status": 401,
+   "ts": "2026-12-21T02:16:47Z",
+   "status": 404,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.tellers.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://tendeck.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://tendergraph.ai/api/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://tendergraph.ai/.well-known/oauth-protected-resource\", scope=\"read write offline_access\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://tenderhunt.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"tenderhunt\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.teneks.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://api.teneks.ai/.well-known/oauth-protected-resource/mcp\", scope=\"chat:query teneks:read transcripts:read\"",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://tensorfeed.ai/api/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.tensorfeed.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://teranode.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"A valid access token is required\", scope=\"review:read review:write\", resource_metadata=\"https://teranode.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://mcp.terra-lab.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.terra-lab.ai/.well-known/oauth-protected-resource\", scope=\"data\"",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://tessen.ai/api/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://ex.tetrees.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://app.tevyon.ai/api/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"tachyon\", resource_metadata=\"https://app.tevyon.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.the-meridian.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.the-meridian.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://theaggregate.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://userapi.theautomate.ai/api/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://userapi.theautomate.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read contacts.add sends.request\"",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://mcp.theautomators.ai/mcp",
-   "ts": "2026-12-14T01:54:48Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",

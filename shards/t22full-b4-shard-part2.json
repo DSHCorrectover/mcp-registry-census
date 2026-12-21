@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.smry.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://snapdub.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.snaphost.ai/api/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.snaphost.ai/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://snaplesson.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://snaplesson.ai/.well-known/oauth-protected-resource\" scope=\"snaplesson:lessons offline_access\"",
@@ -54,19 +54,20 @@
   },
   {
    "url": "https://snapstay.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
-   "status": 403,
+   "ts": "2026-12-21T02:15:33Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.snipget.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.snipget.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://mcp.snowdata.ai",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://www.snowsure.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +105,7 @@
   },
   {
    "url": "https://app.socialdesk.ai/api/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.socialdesk.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -116,7 +117,7 @@
   },
   {
    "url": "https://api.socialshot.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +129,7 @@
   },
   {
    "url": "https://mcp.socialsight.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.socialsight.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid email offline_access\"",
@@ -140,7 +141,7 @@
   },
   {
    "url": "https://orndmotmdsrpfjveuapn.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +154,7 @@
   },
   {
    "url": "https://netsuite.solenium.ai/api/v1/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://netsuite.solenium.ai/.well-known/oauth-protected-resource\"",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://gqeshlawtcexsapabaui.supabase.co/functions/v1/remote-mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://gqeshlawtcexsapabaui.supabase.co/functions/v1/remote-mcp/.well-known/oauth-protected-resource\"",
@@ -177,7 +178,7 @@
   },
   {
    "url": "https://sosumi.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +190,7 @@
   },
   {
    "url": "https://soundberry.ai/api/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -202,19 +203,20 @@
   },
   {
    "url": "https://soundgen.ai/api/mcp-server",
-   "ts": "2026-12-14T01:53:47Z",
-   "status": 401,
+   "ts": "2026-12-21T02:15:33Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://soundgen.ai/.well-known/oauth-protected-resource/api/mcp-server\", scope=\"mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://heatpump.sourcemill.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,7 +228,7 @@
   },
   {
    "url": "https://towing.sourcemill.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -238,7 +240,7 @@
   },
   {
    "url": "https://mcp.sozee.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.sozee.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -250,7 +252,7 @@
   },
   {
    "url": "https://intelligence.spaceti.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://intelligence.spaceti.ai/.well-known/oauth-protected-resource\"",
@@ -262,7 +264,7 @@
   },
   {
    "url": "https://mcp.spala.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -274,7 +276,7 @@
   },
   {
    "url": "https://sparkquote.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -287,7 +289,7 @@
   },
   {
    "url": "https://mcp.specproof.ai/",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -300,7 +302,7 @@
   },
   {
    "url": "https://api.specstream.ai/mcp",
-   "ts": "2026-12-14T01:53:47Z",
+   "ts": "2026-12-21T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.specstream.ai/.well-known/oauth-protected-resource/mcp\"",

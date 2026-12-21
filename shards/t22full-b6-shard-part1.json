@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://cleanmarket.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://clearpage-x402.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://cloakcheck-wheat.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -44,7 +44,7 @@
   },
   {
    "url": "https://codigo07.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -57,7 +57,7 @@
   },
   {
    "url": "https://control-your-tesla.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://exploitwatch-kappa.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://filingcheck-bot.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -96,7 +96,7 @@
   },
   {
    "url": "https://flightsweeper-webmcp.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -109,7 +109,7 @@
   },
   {
    "url": "https://fork-for-agents.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -122,20 +122,20 @@
   },
   {
    "url": "https://fork.zone/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
-   "status": 0,
+   "ts": "2026-12-21T02:15:47Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://gouda-studios-agent-tools.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://groundtruth-ruby.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://humancard-registry.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://indo-news-api.vercel.app/mcp/indonesia-news",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://indo-news-api.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://interesting-concepts-ventures.vercel.app/api/threadkeep-mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://jestsprout.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://krankenkasse-copilot.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://mare-liberum.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://olothea-research.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://ywabnlhkmhbyewqhbsjm.supabase.co/functions/v1/sensations-mergulho",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://pass-through-tax-rules.vercel.app/api/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://personalized-gifts-guide.vercel.app/api/mcp/",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://personalos-kappa.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -317,7 +317,7 @@
   },
   {
    "url": "https://planlimits-rpatel021.vercel.app/mcp",
-   "ts": "2026-12-14T02:06:19Z",
+   "ts": "2026-12-21T02:15:47Z",
    "status": 0,
    "sid": false,
    "auth": "",

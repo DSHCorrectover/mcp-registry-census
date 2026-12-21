@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.fedlex-connector.ch/",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://fele-facture.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://fele-facture.ch/.well-known/oauth-protected-resource/mcp\", scope=\"factures\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://firmenwatch.ch/api/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.fjnch.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", resource_metadata=\"https://api.fjnch.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://www.funkyjobs.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.geneversleep.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://app.getsharepa.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://wall-x.greenwave.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://heimster.ch/mcp/public",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://ai.immoswipe.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://us-central1-jassguru.cloudfunctions.net/mcp/sse",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://jasswiki.ch/mcp/http",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://mcp.kord.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://kranli.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://agents.kulalabs.ch/api/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://pazair.kulalabs.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://mcp.latzerus.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://mcp.lumabill.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://www.lundio.ch/api/mcp/account",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://www.lundio.ch/api/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://lupra.ch/mcp/",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://lupra.ch/.well-known/oauth-protected-resource/mcp\", scope=\"vehicles:read\"",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://madpublishing.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://madpublishing.ch/.well-known/oauth-protected-resource\"",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://jooq-mcp.martinelli.ch/sse",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://neubau-radar.ch/mcp",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://neubau-radar.ch/mcp/konto",
-   "ts": "2026-12-14T02:12:13Z",
+   "ts": "2026-12-21T02:21:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://neubau-radar.ch\", resource_metadata=\"https://neubau-radar.ch/.well-known/oauth-protected-resource/mcp/konto\"",

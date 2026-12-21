@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://scanyoursite.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"ScanYourSite\", error=\"invalid_token\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.scaremap.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.schedii.app/sse/sch",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"schedii-mcp\", resource_metadata=\"https://mcp.schedii.app/sse/sch/.well-known/oauth-protected-resource\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.schedulin.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.schedulin.app/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.scrapa.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.screenbird.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://app.screenforai.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://screenies.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://api.scuba.app/mcp/",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.scuba.app/.well-known/oauth-protected-resource/mcp\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://seamark.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://www.seatcanvas.app/api/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://seatsherpa.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://mcp.selis.app/tmis/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.selis.app/.well-known/oauth-protected-resource\"",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://mcp.selis.app/tmis/sse",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.selis.app/.well-known/oauth-protected-resource\"",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://mcp.selis.dev/tmis/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.selis.dev/.well-known/oauth-protected-resource/mcp\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.selis.dev/tmis/sse",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.selis.dev/.well-known/oauth-protected-resource/mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp-demo.selis.app/tmis/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp-demo.selis.app/.well-known/oauth-protected-resource\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://mcp-demo.selis.app/tmis/sse",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp-demo.selis.app/.well-known/oauth-protected-resource\"",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://mcp.sellerassistant.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.sellerassistant.app/.well-known/oauth-protected-resource/mcp\"",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://mcp.semantichub.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +248,7 @@
   },
   {
    "url": "https://sendar.app/api/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sendar.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"email:read\"",
@@ -260,7 +260,7 @@
   },
   {
    "url": "https://www.sendcove.app/api/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://sendhey.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -284,7 +284,7 @@
   },
   {
    "url": "https://api.sensefold.app/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +296,7 @@
   },
   {
    "url": "https://mcp.sentinelx.app/mcp/mcp",
-   "ts": "2026-12-14T02:04:26Z",
+   "ts": "2026-12-21T02:19:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"sentinelx-cloud-hub\", resource_metadata=\"https://mcp.sentinelx.app/.well-known/oauth-protected-resource\"",

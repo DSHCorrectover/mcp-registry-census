@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://flipdomain.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://agents.flora.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.flowcastle.ai/api/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.flowlines.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.flowmingo.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.flowmingo.ai/.well-known/oauth-protected-resource/mcp\", scope=\"read_hiring read_candidates write_pipeline invite_candidates\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://app.flowrunner.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.flowstep.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.flowstep.ai/.well-known/oauth-protected-resource\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://fluttergo.ai/api/mcp/remote",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"FlutterGo\", resource_metadata=\"https://fluttergo.ai/api/mcp/remote/.well-known/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.fluxink.ai/servers/f6b6758dba6c4c92b83407a113fdb80b/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://cloud.fluxmail.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://cloud.fluxmail.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mail.read mail.drafts mail.organize mail.trash mail.send offline_access\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://mcp.fmsg.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.fmsg.ai/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.fn2.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -152,43 +152,7 @@
   },
   {
    "url": "https://mcp.fodda.ai/brand-intelligence",
-   "ts": "2026-12-14T01:43:07Z",
-   "status": 401,
-   "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/brand-intelligence\"",
-   "serverInfo": false,
-   "v1": "proper-auth-challenge",
-   "v2": "n/a",
-   "v4": "rfc9728-posed",
-   "v6": "https-ok"
-  },
-  {
-   "url": "https://mcp.fodda.ai/deep-research",
-   "ts": "2026-12-14T01:43:07Z",
-   "status": 401,
-   "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/deep-research\"",
-   "serverInfo": false,
-   "v1": "proper-auth-challenge",
-   "v2": "n/a",
-   "v4": "rfc9728-posed",
-   "v6": "https-ok"
-  },
-  {
-   "url": "https://mcp.fodda.ai/earnings-intelligence",
-   "ts": "2026-12-14T01:43:07Z",
-   "status": 401,
-   "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/earnings-intelligence\"",
-   "serverInfo": false,
-   "v1": "proper-auth-challenge",
-   "v2": "n/a",
-   "v4": "rfc9728-posed",
-   "v6": "https-ok"
-  },
-  {
-   "url": "https://mcp.fodda.ai/expert-consult",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -200,8 +164,46 @@
    "v6": "https-ok"
   },
   {
+   "url": "https://mcp.fodda.ai/deep-research",
+   "ts": "2026-12-21T02:08:53Z",
+   "status": 0,
+   "sid": false,
+   "auth": "",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
+   "v4": "n/a",
+   "v6": "https-ok"
+  },
+  {
+   "url": "https://mcp.fodda.ai/earnings-intelligence",
+   "ts": "2026-12-21T02:08:53Z",
+   "status": 0,
+   "sid": false,
+   "auth": "",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
+   "v4": "n/a",
+   "v6": "https-ok"
+  },
+  {
+   "url": "https://mcp.fodda.ai/expert-consult",
+   "ts": "2026-12-21T02:08:53Z",
+   "status": 401,
+   "sid": false,
+   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/expert-consult\"",
+   "serverInfo": false,
+   "v1": "proper-auth-challenge",
+   "v2": "n/a",
+   "v4": "rfc9728-posed",
+   "v6": "https-ok"
+  },
+  {
    "url": "https://mcp.fodda.ai/sse",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -213,31 +215,33 @@
   },
   {
    "url": "https://mcp.fodda.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
-   "status": 401,
+   "ts": "2026-12-21T02:08:53Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.fodda.ai/topic-research",
-   "ts": "2026-12-14T01:43:07Z",
-   "status": 401,
+   "ts": "2026-12-21T02:08:53Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.fodda.ai/.well-known/oauth-protected-resource/topic-research\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.foliora.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.foliora.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid email\"",
@@ -249,7 +253,7 @@
   },
   {
    "url": "https://recruiting.fonzi.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://recruiting.fonzi.ai/.well-known/oauth-protected-resource\"",
@@ -261,7 +265,7 @@
   },
   {
    "url": "https://talent.fonzi.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://talent.fonzi.ai/.well-known/oauth-protected-resource\"",
@@ -273,7 +277,7 @@
   },
   {
    "url": "https://foodphoto.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +289,7 @@
   },
   {
    "url": "https://mcp.foodtales.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +302,7 @@
   },
   {
    "url": "https://fordeal.ai/mcp",
-   "ts": "2026-12-14T01:43:07Z",
+   "ts": "2026-12-21T02:08:53Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://memebo.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.schitterhof.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://space-core.at/api/api_mcp.php",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://booking.sporthotelideal.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://crm.the-y.at/api/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"the-y-crm\", resource_metadata=\"https://crm.the-y.at/.well-known/oauth-protected-resource/api/mcp\"",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://uurl.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://vorausgedacht.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://wien-entruempelung.at/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://www.bricktrack.au/api/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.bricktrack.au/.well-known/oauth-protected-resource/api/mcp\"",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://aiframework.com.au/api/mcp.php",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://api.airsign.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.airsign.com.au/.well-known/oauth-protected-resource\"",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://factstamp.agentrails.workers.dev/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://agents.factstamp.dev/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://compliance.appgenie.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://www.arthr.com.au/api/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://assetize.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://api.ato-mcp.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", resource_metadata=\"https://api.ato-mcp.com.au/.well-known/oauth-protected-resource/mcp\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://bestceremonies.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -229,20 +229,20 @@
   },
   {
    "url": "https://registry.bidit.com.au/api/mcp",
-   "ts": "2026-12-14T02:08:08Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:40Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://eo-agent-booking.fly.dev/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://agents.elementoutdoors.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -268,7 +268,7 @@
   },
   {
    "url": "https://linepref.byronwebstudio.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -280,7 +280,7 @@
   },
   {
    "url": "https://camfeed.cameronwilson.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://www.campwatch.com.au/mcp",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -305,7 +305,7 @@
   },
   {
    "url": "https://api.casaintelligence.com.au/mcp/public/v1/messages",
-   "ts": "2026-12-14T02:08:08Z",
+   "ts": "2026-12-21T02:17:40Z",
    "status": 200,
    "sid": false,
    "auth": "",

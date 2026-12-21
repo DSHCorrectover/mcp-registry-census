@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://toots.brussels/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.air.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.airboard.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.airboard.build/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://appside.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.arca.build",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication failed. The provided bearer token is invalid, expired, or no longer recognized by the server. To resolve: clear authentication tokens in your MCP client and reconnect. Your client should automatically re-register and obtain new tokens.\", resource_metadata=\"https://mcp.arca.build/.well-known/oauth-protected-resource\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.aurora.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication failed. The provided bearer token is invalid, expired, or no longer recognized by the server. To resolve: clear authentication tokens in your MCP client and reconnect. Your client should automatically re-register and obtain new tokens.\", resource_metadata=\"https://mcp.aurora.build/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.automo.build/mcp{profile}",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.automo.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Sign in to Automo Build to use this server\", resource_metadata=\"https://mcp.automo.build/.well-known/oauth-protected-resource/mcp\"",
@@ -102,19 +102,19 @@
   },
   {
    "url": "https://co.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
-   "status": 308,
+   "ts": "2026-12-21T02:20:11Z",
+   "status": 403,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "blocked-403",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.ecomos.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://api.exascale.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://fabricate.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://gearlist.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://api.haya.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://mcp.ingenious.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.ingenious.build/.well-known/oauth-protected-resource/mcp\"",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://app.kojo.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://leash.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://contract.naru.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://backend.pdfs.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://backend.pdfs.build/.well-known/oauth-protected-resource\"",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://swapi.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://api.synq.build/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://api.bridgetown.builders/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.bridgetown.builders/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email offline_access models:read models:write runs:execute history:read data:read data:write sheets:read sheets:write sharing:manage\"",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://mcp.act60.business/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://hesoyam.business/agent-tools/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://api.lots.business/mcp",
-   "ts": "2026-12-14T02:10:31Z",
+   "ts": "2026-12-21T02:20:11Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"LOTS MCP\", resource_metadata=\"https://api.lots.business/.well-known/oauth-protected-resource\", scope=\"mcp:read mcp:write offline_access\", error=\"invalid_token\"",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agentarena.nanocorp.app/api/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://bidswarm.nanocorp.app/api/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://invoke.nanocorp.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://webcheck.nanocorp.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://narva.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://gate.naulon.app/_naulon/mcp/public",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.nausika.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.nausika.app",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://ncha.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -114,20 +114,19 @@
   },
   {
    "url": "https://www.nd-x.app/api/mcp",
-   "ts": "2026-12-14T02:02:38Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:39Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"ndex-pricing\", resource_metadata=\"https://www.nd-x.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"ndex:read\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://needle.app/mcp/v1",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"This is the Needle MCP server. Connect it from an MCP app, which signs you in or sends your API key. Setup: https://needle.app/docs/mcp/introduction\", scope=\"all\", resource_metadata=\"https://needle.app/.well-known/oauth-protected-resource/mcp/v1\"",
@@ -139,7 +138,7 @@
   },
   {
    "url": "https://needtofind.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", error=\"invalid_token\"",
@@ -151,7 +150,7 @@
   },
   {
    "url": "https://nenpi.app/api/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://nenpi.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -163,7 +162,7 @@
   },
   {
    "url": "https://www.neotic.app/api/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +174,7 @@
   },
   {
    "url": "https://acenes-of-sparta-the-dragon-slayer.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +186,7 @@
   },
   {
    "url": "https://agent-kb-y83q.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -199,7 +198,7 @@
   },
   {
    "url": "https://agent-rescue-desk.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -211,7 +210,7 @@
   },
   {
    "url": "https://automatom-x402.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -223,7 +222,7 @@
   },
   {
    "url": "https://chaincheck-api.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -236,7 +235,7 @@
   },
   {
    "url": "https://bold-cloud-h4u6s.run.mcp-use.com/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -249,7 +248,7 @@
   },
   {
    "url": "https://gleaming-cassata-d41682.netlify.app/api/mcp?registry=domain_v1_1",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -262,7 +261,7 @@
   },
   {
    "url": "https://gleaming-cassata-d41682.netlify.app/api/mcp?src=mcpregistry_domain_v1_1",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -275,7 +274,7 @@
   },
   {
    "url": "https://japan-data-mcp.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +287,7 @@
   },
   {
    "url": "https://meinlem.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -301,7 +300,7 @@
   },
   {
    "url": "https://meinlem2.netlify.app/mcp",
-   "ts": "2026-12-14T02:02:38Z",
+   "ts": "2026-12-21T02:17:39Z",
    "status": 200,
    "sid": false,
    "auth": "",

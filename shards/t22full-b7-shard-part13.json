@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://feedback.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://importer.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://onboard.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://rfq.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://botdoor.co/api/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://bowlingdata.co/api/agent",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://bricktable.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://brightkey.co/api/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://bulktranscripts.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://bulktranscripts.co/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.buzzfy.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.buzzfy.co/.well-known/oauth-protected-resource/mcp\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://byondr.co/image-tools/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://byondr.co/receipt-maker/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://byondr.co/receipts/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://mcp.cafedev.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://app.callendar.de/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.canopyapi.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.canopyapi.co/.well-known/oauth-protected-resource/mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://catalystwire.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://catalystwire.co/.well-known/oauth-protected-resource/mcp\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://mcp.catchloop.co",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"catchloop\"",
@@ -224,10 +224,10 @@
   },
   {
    "url": "https://mcp.chatbase.co/api/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.chatbase.co/.well-known/oauth-protected-resource/api/mcp\", scope=\"agents:read agents:write agents:delete sources:read sources:write sources:delete chatlogs:read chatlogs:write chatlogs:delete chatlogs:export helpdesk_tickets:read helpdesk_tickets:write helpdesk_tickets:delete analytics:read actions:read actions:write actions:delete leads:read events:write audit_logs:read integrations:read\"",
+   "auth": "Bearer resource_metadata=\"https://mcp.chatbase.co/.well-known/oauth-protected-resource/api/mcp\", scope=\"agents:read agents:write agents:delete sources:read sources:write sources:delete chatlogs:read chatlogs:write chatlogs:delete chatlogs:export helpdesk_tickets:read helpdesk_tickets:write helpdesk_tickets:delete helpdesk_tags:manage helpdesk_macros:manage contacts:write analytics:read actions:read actions:write actions:delete leads:read events:write audit_logs:read integrations:read\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
@@ -236,7 +236,7 @@
   },
   {
    "url": "https://chiefagenticofficer.co/api/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://mcp.chinaready.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://mcp.churnkey.co/mcp",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.churnkey.co/.well-known/oauth-protected-resource\", scope=\"cancel_flows.blueprints.read cancel_flows.blueprints.write cancel_flows.metrics.read cancel_flows.sessions.read cancel_flows.adaptive_offers.read cancel_flows.adaptive_offers.write stripe_settings.read stripe_settings.write dns.read dns.write ab_test.read ab_test.write payment_recovery.metrics.read payment_recovery.blueprints.read payment_recovery.blueprints.write payment_recovery.campaigns.read payment_recovery.campaigns.write account.api_usage.read account.audit_log.read dsr.read\"",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/blogger-agent",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/browsergpt-agent",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/calendar-agent",
-   "ts": "2026-12-14T02:14:34Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",

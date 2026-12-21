@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-brevo",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-browsergpt-browser-control",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-deep-research",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-firecrawl",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-google_photos",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-hacker_news",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-juicyway",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-lagos_life",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-linear",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-llm-scraper",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-saas_studio",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/mcp-slack_android",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/music-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/nova-inbox-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/openclaw-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -185,7 +185,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/pdf-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -197,7 +197,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/product-admin",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -209,7 +209,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/research-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -221,7 +221,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/slidegen-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/support-agent-admin",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/telegram-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/terminal-command-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/twitter-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://nova.civai.co/mcp/agents/whatsapp-web-agent",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://mcp.clerkchat.co/mcp",
-   "ts": "2026-12-14T02:14:39Z",
+   "ts": "2026-12-21T02:17:56Z",
    "status": 403,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://messages.worker.myinfrastructure.click/mcp/{project_id}",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://monitors.manager.myinfrastructure.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://payments.worker.myinfrastructure.click/mcp/{project_id}",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://payments.worker.myinfrastructure.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://storage.manager.myinfrastructure.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://blogs.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://decks.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://designs.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://feeds.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://forms.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://links.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://newsletter.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://pages.worker.mymarketing.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -162,7 +162,7 @@
   },
   {
    "url": "https://analytics.worker.myoperations.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://profile.worker.myoperations.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://tasks.worker.myoperations.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://videos.worker.myoperations.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://mcp.picale.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.picale.click/.well-known/oauth-protected-resource/mcp\"",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://www.tabula.click/api/mcp/stream",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://toolcall.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://mcp.vivento365.click/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.vivento365.click/.well-known/oauth-protected-resource/mcp\"",
@@ -258,7 +258,7 @@
   },
   {
    "url": "https://enmente.clinic/api/mcp/",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://api.actionbox.cloud/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -283,7 +283,7 @@
   },
   {
    "url": "https://mcp.adal.cloud/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -295,7 +295,7 @@
   },
   {
    "url": "https://mcp.adcopilot.cloud/mcp",
-   "ts": "2026-12-14T02:13:14Z",
+   "ts": "2026-12-21T02:16:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.adcopilot.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"profile ads_accounts:read ads_queries:run ads_mutations:apply gsc_queries:run gsc_mutations:apply ga4_queries:run ga4_mutations:apply gtm_queries:run gtm_mutations:apply\"",

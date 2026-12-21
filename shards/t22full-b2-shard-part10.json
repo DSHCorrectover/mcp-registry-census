@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.duvera.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://dv4.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://dynamicfeed.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://dynamicfeed.ai/sse",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.dynt.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://e-acc.ai/api/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.eachlabs.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.eachlabs.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://yiutayjfukgjpqdtnixn.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://yiutayjfukgjpqdtnixn.supabase.co/functions/v1/mcp/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://easy-peasy.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.easydeploy.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"EasyDeploy MCP\", resource_metadata=\"https://mcp.easydeploy.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://mcp.easyterritory.ai/",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://api.echoloc.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://www.echoo.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://echoteka.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://ecocheck.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://edengen.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://edengen.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp.edgaze.ai",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Edgaze\", resource_metadata=\"https://mcp.edgaze.ai/.well-known/oauth-protected-resource\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://pay.edge-agents.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -225,33 +225,31 @@
   },
   {
    "url": "https://www.edgechat.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
-   "status": 200,
+   "ts": "2026-12-21T02:07:46Z",
+   "status": 403,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "blocked-403",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.edgepedia.org/mcp",
-   "ts": "2026-12-14T01:42:19Z",
-   "status": 200,
+   "ts": "2026-12-21T02:07:46Z",
+   "status": 403,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "blocked-403",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://edusignal.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -263,7 +261,7 @@
   },
   {
    "url": "https://mcp.eevy.ai/api/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,20 +273,19 @@
   },
   {
    "url": "https://efekto.ai/api/mcp",
-   "ts": "2026-12-14T01:42:19Z",
-   "status": 0,
+   "ts": "2026-12-21T02:07:46Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer realm=\"efekto\", resource_metadata=\"https://efekto.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"efekto offline_access\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://os.hz.egbe.dev/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://os.hz.egbe.dev/.well-known/oauth-protected-resource/mcp\"",
@@ -300,7 +297,7 @@
   },
   {
    "url": "https://api.eggapi.ai/mcp",
-   "ts": "2026-12-14T01:42:19Z",
+   "ts": "2026-12-21T02:07:46Z",
    "status": 403,
    "sid": false,
    "auth": "",

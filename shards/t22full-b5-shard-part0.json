@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://finpln.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://os.firmary.app/api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://os.firmary.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"firmary.mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.flaim.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.flamap.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.flashift.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://fledly.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://fledly.app/.well-known/oauth-protected-resource/mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://flett.app/api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://flett.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://floorgen.app/mcp?src=registry",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://via-router.floot.app/_api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,33 +116,32 @@
   },
   {
    "url": "https://flowershow.app/api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
-   "status": 0,
-   "sid": false,
+   "ts": "2026-12-21T02:15:32Z",
+   "status": 200,
+   "sid": true,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "session-bound",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://flowmaps.app/api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
-   "status": 0,
+   "ts": "2026-12-21T02:15:32Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://flowmaps.app/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://flowral.app",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -154,19 +153,20 @@
   },
   {
    "url": "https://mcp.flowral.app",
-   "ts": "2026-12-14T01:59:52Z",
-   "status": 401,
+   "ts": "2026-12-21T02:15:32Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"Flowral\", error=\"invalid_token\", error_description=\"Authorization required\", resource_metadata=\"https://mcp.flowral.app/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.fluentive.app",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://www.fluxgraph.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://api.fluxhost.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://fluxito.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://fluxito.app/.well-known/oauth-protected-resource/mcp\"",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://mcp.fluxnative.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://www.fluxsocial.app/api/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.fluxsocial.app/.well-known/oauth-protected-resource\"",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://fluxygram.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://mcp.fojin.ai/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://mmvdabzadclebfxyzudg.supabase.co/functions/v1/forge-mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.formedge.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://server.fotify.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://fotofoto.app/mcp",
-   "ts": "2026-12-14T01:59:52Z",
+   "ts": "2026-12-21T02:15:32Z",
    "status": 403,
    "sid": false,
    "auth": "",

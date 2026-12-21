@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://cleartable.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://lotus.clicon.app/mcp/",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.clipbeat.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.clipbeat.app/.well-known/oauth-protected-resource/mcp\", scope=\"create:video read:video read:balance\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://clipzi.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://clipzi.app/.well-known/oauth-protected-resource/mcp\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.cloudbutler.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.cloudbutler.app/.well-known/oauth-protected-resource/mcp\", scope=\"icloud\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp.clubpal.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://cnvs.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://cobd.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.codaphone.app",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://colabro.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://colabro.app/.well-known/oauth-protected-resource\", scope=\"colab\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://api.colding.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://mcp.coline.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.coline.app/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email workspace.read mail.read mail.write messages.read messages.write taskboards.read taskboards.write calendar.read calendar.write files.read files.write\"",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://colorpickr.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://commandmail.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://compoundsim.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://conceptviz.app/api/mcp/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,19 +199,20 @@
   },
   {
    "url": "https://connect.conduitmail.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
-   "status": 401,
+   "ts": "2026-12-21T02:21:17Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://connect.conduitmail.app/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"missing bearer token\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.confcall.app",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -223,7 +224,7 @@
   },
   {
    "url": "https://app.contactz.app/api/v1/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -235,7 +236,7 @@
   },
   {
    "url": "https://contendeo.app/mcp/",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"contendeo\", resource_metadata=\"https://contendeo.app/.well-known/oauth-protected-resource/mcp\"",
@@ -247,19 +248,20 @@
   },
   {
    "url": "https://mcp.cooknest.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
-   "status": 401,
+   "ts": "2026-12-21T02:21:17Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:tools\", resource_metadata=\"https://mcp.cooknest.app/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.cooperpetcare.app/api/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -272,7 +274,7 @@
   },
   {
    "url": "https://coopgames.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -284,7 +286,7 @@
   },
   {
    "url": "https://mcp.cormak.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +298,7 @@
   },
   {
    "url": "https://mcp.cosend.app/mcp",
-   "ts": "2026-12-14T01:59:19Z",
+   "ts": "2026-12-21T02:21:17Z",
    "status": 200,
    "sid": false,
    "auth": "",

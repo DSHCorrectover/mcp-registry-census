@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://auditae.app/api/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"auditae-mcp\", resource_metadata=\"https://auditae.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://auditae.app/api/mcp/pay",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://auditfellow.app/mcp/oauth",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://aria-private-beta.onrender.com/mcp/claude",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://aufilm.app/.well-known/oauth-protected-resource/mcp/claude\", scope=\"projects:read projects:write exports:write\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.automep.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.automep.app/.well-known/oauth-protected-resource/mcp\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://automessage-mcp-tfsfyvwypq-uc.a.run.app",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://avatalks.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.aveco.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://www.aveiro.app/api/mcp/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.aveiro.app/.well-known/oauth-protected-resource\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://awardia.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://awayfolk.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://daftra-connector-saas.onrender.com/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://daftra.awsel.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://daftra.awsel.app/.well-known/oauth-protected-resource\", scope=\"daftra\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://erpnext.awsel.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://erpnext.awsel.app/.well-known/oauth-protected-resource\", scope=\"erpnext\"",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://odoo.awsel.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://odoo.awsel.app/.well-known/oauth-protected-resource\", scope=\"odoo\"",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://qoyod-connector-saas.onrender.com/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://qoyod.awsel.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://qoyod.awsel.app/.well-known/oauth-protected-resource\", scope=\"qoyod\"",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://wafeq-connector-saas.onrender.com/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://wafeq.awsel.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://wafeq.awsel.app/.well-known/oauth-protected-resource\", scope=\"wafeq\"",
@@ -235,7 +235,7 @@
   },
   {
    "url": "https://awwab.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -247,7 +247,7 @@
   },
   {
    "url": "https://mcp.azri.app/v1/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.azri.app/.well-known/oauth-protected-resource\"",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://ballistic.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://api.bannerproof.app/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -283,7 +283,7 @@
   },
   {
    "url": "https://api.bannerproof.app/mcp/free",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -295,7 +295,7 @@
   },
   {
    "url": "https://baozugong.app/api/mcp",
-   "ts": "2026-12-14T01:58:50Z",
+   "ts": "2026-12-21T02:20:25Z",
    "status": 200,
    "sid": false,
    "auth": "",

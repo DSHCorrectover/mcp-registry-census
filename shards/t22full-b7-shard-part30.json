@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.youraitools.co/injectscan/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.youraitools.co/leakguard/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.youraitools.co/payguard/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.youraitools.co/perpcheck/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.youraitools.co/perpradar/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.youraitools.co/pkgguard/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://api.youraitools.co/signcheck/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://api.youraitools.co/smartperps/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://api.youraitools.co/solverdict/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://api.youraitools.co/stackdetect/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://api.youraitools.co/tasignal/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://api.youraitools.co/tokenverdict/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://api.youraitools.co/toolfit/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://api.youraitools.co/toolpick/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://api.youraitools.co/toolroute/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -185,7 +185,7 @@
   },
   {
    "url": "https://api.youraitools.co/transcribe/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -197,7 +197,7 @@
   },
   {
    "url": "https://api.youraitools.co/webread/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -209,7 +209,7 @@
   },
   {
    "url": "https://api.youraitools.co/x402fix/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -221,7 +221,7 @@
   },
   {
    "url": "https://yungle.co/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://yungle.co/.well-known/oauth-protected-resource/mcp\"",
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://match-api.zeroslide.co/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.plsintro.com/.well-known/oauth-protected-resource\"",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://mcp.zindies.co/",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://7running.coach/mcp/plan",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://7running.coach/.well-known/oauth-protected-resource/mcp/plan\"",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://coldcall.coach/mcp/call-insights",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://api.dara.coach/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.dara.coach/.well-known/oauth-protected-resource/mcp\", scope=\"dara:read decks:write matches:write tactics:write drills:write sessions:write\"",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://freddy.coach/mcp",
-   "ts": "2026-12-14T02:17:22Z",
+   "ts": "2026-12-21T02:20:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"freddy\", resource_metadata=\"https://freddy.coach/.well-known/oauth-protected-resource\"",

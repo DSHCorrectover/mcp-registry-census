@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://inite.ai/api/mcp/portal",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://inite.ai/api/mcp/portal-me",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://inite.ai/api/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://inite.ai/api/mcp/analyzer",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://inite.ai/api/mcp/analyzer-me",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://{slug}.inite.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.initialed.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://studio.inprocess.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://studio.inprocess.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.insideralpha.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://api.inspectmind.ai/api/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.inspectmind.ai/.well-known/oauth-protected-resource\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://instabids.ai/api/agent/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://app.instantclips.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://instapath.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.instaport.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.instaport.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -177,20 +177,19 @@
   },
   {
    "url": "https://mcp.intangible.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
-   "status": 0,
+   "ts": "2026-12-21T02:12:05Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://mcp.intangible.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "note": "ERR:TimeoutError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://intodns.ai/api/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +202,7 @@
   },
   {
    "url": "https://the-stall.intuitek.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -216,7 +215,7 @@
   },
   {
    "url": "https://the-stall.intuitek.ai/sse",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -228,7 +227,7 @@
   },
   {
    "url": "https://mcp.prod.inventoryhero.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=https://mcp.prod.inventoryhero.ai/.well-known/oauth-protected-resource",
@@ -240,7 +239,7 @@
   },
   {
    "url": "https://invexia.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://www.iolee.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -265,7 +264,7 @@
   },
   {
    "url": "https://mcp.ironscout.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +276,7 @@
   },
   {
    "url": "https://agents-mcp.ironshard.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -290,7 +289,7 @@
   },
   {
    "url": "https://mcp.iterant.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -302,7 +301,7 @@
   },
   {
    "url": "https://iturri.ai/mcp",
-   "ts": "2026-12-14T01:46:35Z",
+   "ts": "2026-12-21T02:12:05Z",
    "status": 403,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://remixviral.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://remixviral.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.rempa.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"rempa\", resource_metadata=\"https://api.rempa.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://rend.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.render.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.rendreal.ai/mcp/",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.rentadriver.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://app.replient.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.replikit.ai",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.replikit.ai/.well-known/oauth-protected-resource\", scope=\"reviews:read reviews:run\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://api.replylayer.ai/v1/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://www.reshare.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"reshare\", resource_metadata=\"https://www.reshare.ai/.well-known/oauth-protected-resource/api/mcp\", error=\"invalid_token\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://www.reshare.ai/api/mcp/public",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://app0.resolve.ai/mcp/v2",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://agent.resolve.ai/mcp/v2",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://app.responsehub.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://mcp.responsibleailabs.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -189,33 +189,31 @@
   },
   {
    "url": "https://restivity.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:41Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer error=\"invalid_token\", error_description=\"An Authorization header with a Bearer access token is required.\", resource_metadata=\"https://restivity.ai/api/mcp/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://resumax.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:41Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://resumax.ai/.well-known/oauth-protected-resource/api/mcp\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.retrodiffusion.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.retrodiffusion.ai/.well-known/oauth-protected-resource\", scope=\"mcp:tools\"",
@@ -227,7 +225,7 @@
   },
   {
    "url": "https://api.revelara.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"revelara-mcp\", resource_metadata=\"https://api.revelara.ai/.well-known/oauth-protected-resource\"",
@@ -239,7 +237,7 @@
   },
   {
    "url": "https://mcp.revenuebase.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.revenuebase.ai/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"missing bearer token\"",
@@ -251,7 +249,7 @@
   },
   {
    "url": "https://mcp.reversa.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -263,7 +261,7 @@
   },
   {
    "url": "https://www.revid.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +273,7 @@
   },
   {
    "url": "https://reviewpaper.ai/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +286,7 @@
   },
   {
    "url": "https://reviewpaper.ai/mcp/account",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://reviewpaper.ai/.well-known/oauth-protected-resource/mcp/account\"",
@@ -300,7 +298,7 @@
   },
   {
    "url": "https://www.revuo.ai/api/mcp",
-   "ts": "2026-12-14T01:52:07Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",

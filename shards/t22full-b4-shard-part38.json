@@ -5,20 +5,20 @@
  "results": [
   {
    "url": "https://dreamhall.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
-   "status": 0,
+   "ts": "2026-12-21T02:21:43Z",
+   "status": 200,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://dulysigned.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,20 +30,20 @@
   },
   {
    "url": "https://dungchua.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
-   "status": 200,
+   "ts": "2026-12-21T02:21:43Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:TimeoutError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.earmarkiq.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.earmarkiq.app/.well-known/oauth-protected-resource/mcp\"",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://easycircuit.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://easykanb.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://easykanb.app/.well-known/oauth-protected-resource/mcp\"",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.edgelock.app",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://eggtimer.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://eggtimer.app/api/mcp/server",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"eggtimer\"",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://my.eigma.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://my.eigma.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://api.eini.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.elasticflow.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication failed. The provided bearer token is invalid, expired, or no longer recognized by the server. To resolve: clear authentication tokens in your MCP client and reconnect. Your client should automatically re-register and obtain new tokens.\", resource_metadata=\"https://mcp.elasticflow.app/.well-known/oauth-protected-resource\"",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.electronic-invoice.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://elton.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://mcp.engramo.app/",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.engramo.app/.well-known/oauth-protected-resource\"",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://epubtranslator.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://context.era.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://context.era.app/.well-known/oauth-protected-resource\"",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://esimdata.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://api.euinvoice.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.euinvoice.app/.well-known/oauth-protected-resource\"",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://eurocomply.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://eurolytics.app/api/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"eurolytics\", error=\"invalid_token\", resource_metadata=\"https://eurolytics.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://{workspace}.everjust.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://everloot.app/mcp/public",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://everpop.app/api/mcp/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://everpop.app/.well-known/oauth-protected-resource\"",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mcp.evertrain.app/mcp",
-   "ts": "2026-12-14T01:59:27Z",
+   "ts": "2026-12-21T02:21:43Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"evertrain\", resource_metadata=\"https://mcp.evertrain.app/.well-known/oauth-protected-resource\"",

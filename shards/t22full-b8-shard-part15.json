@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agencystandings.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://agenshive.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.agent-manifest.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://agent-observatory.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.agent-preflight.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://agent-tune.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://agentalog.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://agentanthill.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://agentanthill.com/mcp/free",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://api.agentauditoffice.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://agentavow.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://agentbookable.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://mcp.agentboxd.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agentboxd.com/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://api.agentbrink.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://mcp.agentbrokerindex.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://agentbuffs.com/api/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://mcp.agentcat.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"agentcat:read agentcat:write\", resource_metadata=\"https://mcp.agentcat.com/.well-known/oauth-protected-resource/mcp\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://mcp.agentcdn.com/c/{publisher}/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://agentcheckoutapi.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://mcp.agentcollect.com/public-mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agentcollect.com/.well-known/oauth-protected-resource/public-mcp\", scope=\"mcp:read\"",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://agentcompanyindex.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://agentcosthub.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://agentcreditdata.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 400,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://agentdataapi.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://agentdataco.com/mcp",
-   "ts": "2026-12-14T02:21:46Z",
+   "ts": "2026-12-21T02:18:08Z",
    "status": 200,
    "sid": false,
    "auth": "",

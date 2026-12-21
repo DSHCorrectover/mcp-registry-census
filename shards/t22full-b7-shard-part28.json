@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://terastudio.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.thecoindaily.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.thecoindaily.co/.well-known/oauth-protected-resource/mcp\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.theoldways.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://data.thinair.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://data.thinair.co/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://data.thinair.co/sse",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://geo.thinair.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://geo.thinair.co/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://geo.thinair.co/sse",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://docusign-navigator.thisdot.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://docusign-navigator.thisdot.co/.well-known/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://totalcms.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://mcp.trak.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://api.trooth.co/os/semanto/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://mcp.trooth.co",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.truemarkets.co/marketdata/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://truerent.co/api/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://api.trypitch.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,19 +188,19 @@
   },
   {
    "url": "https://app.trysubstrate.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
-   "status": 502,
+   "ts": "2026-12-21T02:20:30Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://app.trysubstrate.co/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://up-mcp.unpluggedfeed.workers.dev",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -213,20 +213,19 @@
   },
   {
    "url": "https://undercart.co/api/mcp",
-   "ts": "2026-12-14T02:16:56Z",
-   "status": 0,
+   "ts": "2026-12-21T02:20:30Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://undercart.co/.well-known/oauth-protected-resource\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://api.uniall.co/v1/agent/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +238,7 @@
   },
   {
    "url": "https://api.uptimex.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -251,7 +250,7 @@
   },
   {
    "url": "https://api.usegro.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.usegro.co/.well-known/oauth-protected-resource\", scope=\"openid profile email offline_access\"",
@@ -263,7 +262,7 @@
   },
   {
    "url": "https://mcp.usercall.co",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.usercall.co/.well-known/oauth-protected-resource\"",
@@ -275,7 +274,7 @@
   },
   {
    "url": "https://app.utmkit.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.utmkit.co/.well-known/oauth-protected-resource/mcp\", scope=\"links:read campaigns:read analytics:read rules:read links:write campaigns:write\"",
@@ -287,7 +286,7 @@
   },
   {
    "url": "https://mcp.valid.co/api/mcp/",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -299,7 +298,7 @@
   },
   {
    "url": "https://mcp.valid.co/mcp",
-   "ts": "2026-12-14T02:16:56Z",
+   "ts": "2026-12-21T02:20:30Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.valid.co/.well-known/oauth-protected-resource/mcp\"",

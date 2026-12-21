@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://my.votawallet.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://my.votawallet.app/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://www.voxball.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://waapi.app/mcp/waapi",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://waapi.app/.well-known/oauth-protected-resource/mcp/waapi\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://wallek.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://walletprofit.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://wandria.app/api/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://wandria.app/.well-known/oauth-protected-resource\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://api.warplink.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://cloudapi.wasync.app/api/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://dealer-direct-mcp.web.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -116,32 +116,32 @@
   },
   {
    "url": "https://dealerdirect.herrington.ai/mcp",
-   "ts": "2026-12-14T02:06:45Z",
-   "status": 200,
+   "ts": "2026-12-21T02:16:12Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mindset-mcp-183316982259.europe-west2.run.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
-   "status": 401,
+   "ts": "2026-12-21T02:16:12Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
    "v1": "unreachable",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://yutai-mcp.web.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://webas.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://wecommander.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://app.weekbird.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://weekendflights.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://mcp.weeklane.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://weelist.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://weelist.app/mcp/.well-known/oauth-protected-resource\", scope=\"email\"",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://wefill.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://wefill.app/.well-known/oauth-protected-resource/mcp\", scope=\"lists\"",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://www.wellintel.app/api/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.wellintel.app/.well-known/oauth-protected-resource\"",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://wemoveat.app/api/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://wemoveat.app/.well-known/oauth-protected-resource\"",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://wenbu.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://werify.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://werify.app/.well-known/oauth-protected-resource\"",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://api.whatsable.app/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.whatsable.app/.well-known/oauth-protected-resource/mcp\"",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://api.whatsmoving.app/api/mcp",
-   "ts": "2026-12-14T02:06:45Z",
+   "ts": "2026-12-21T02:16:12Z",
    "status": 403,
    "sid": false,
    "auth": "",

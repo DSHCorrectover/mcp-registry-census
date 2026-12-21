@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://genmc.app/api/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://geoa.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.geolith.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.geometry.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://mcp.get-cuoco.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.get-cuoco.app/.well-known/oauth-protected-resource\"",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://getandiamo.app/api/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"mcp\", resource_metadata=\"https://getandiamo.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://getarchboard.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,31 +91,31 @@
   },
   {
    "url": "https://mcp.getautomata.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer realm=\"claude-whatsapp-mcp\", error=\"invalid_token\"",
+   "auth": "Bearer realm=\"claude-whatsapp-mcp\", resource_metadata=\"https://mcp.getautomata.app/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.getautomata.app/mcp/{token}",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 401,
    "sid": false,
-   "auth": "Bearer realm=\"claude-whatsapp-mcp\", error=\"invalid_token\"",
+   "auth": "Bearer realm=\"claude-whatsapp-mcp\", resource_metadata=\"https://mcp.getautomata.app/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.getbeep.app",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.getbeep.app/.well-known/oauth-protected-resource\"",
@@ -127,12 +127,11 @@
   },
   {
    "url": "https://getcallme.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:01Z",
+   "status": 503,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -140,7 +139,7 @@
   },
   {
    "url": "https://api.getdevboard.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -152,7 +151,7 @@
   },
   {
    "url": "https://getdialer.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +163,7 @@
   },
   {
    "url": "https://getdialer.app/sse",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +175,7 @@
   },
   {
    "url": "https://api.getdomus.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,7 +187,7 @@
   },
   {
    "url": "https://getdroppy.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -200,7 +199,7 @@
   },
   {
    "url": "https://mcp.getdumpling.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -212,7 +211,7 @@
   },
   {
    "url": "https://mcp.getengram.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +223,7 @@
   },
   {
    "url": "https://deals-mcp.getfleek.app/registry/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -236,7 +235,7 @@
   },
   {
    "url": "https://mcp.getfleek.app/registry/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -248,7 +247,7 @@
   },
   {
    "url": "https://getgothere.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -261,7 +260,7 @@
   },
   {
    "url": "https://getjopp.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -273,7 +272,7 @@
   },
   {
    "url": "https://connector.getmargen.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +284,7 @@
   },
   {
    "url": "https://getmyluna.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +296,7 @@
   },
   {
    "url": "https://jangbogi.getnunchi.app/mcp",
-   "ts": "2026-12-14T02:00:09Z",
+   "ts": "2026-12-21T02:16:01Z",
    "status": 404,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.mastermindshq.business/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://munch.business/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://munch.business/.well-known/oauth-protected-resource/mcp\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.buzzy.buzz/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Buzzy\", resource_metadata=\"https://app.buzzy.buzz/.well-known/oauth-protected-resource/mcp\", as_uri=\"https://app.buzzy.buzz/.well-known/oauth-authorization-server\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.limitless.buzz/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://ai-belarus.by/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://ai-tender.by/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://app.authorized.by/api/public/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -93,7 +93,7 @@
   },
   {
    "url": "https://digitalpassport.by/api/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://manda.bz/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mana.bzh/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -131,7 +131,7 @@
   },
   {
    "url": "https://905trades.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://acrescout.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -155,20 +155,20 @@
   },
   {
    "url": "https://adv-it-performance.ca/api/mcp",
-   "ts": "2026-12-14T02:10:45Z",
-   "status": 0,
+   "ts": "2026-12-21T02:20:24Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.revoir.agenceelan.ca/api/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Revoir\", resource_metadata=\"https://api.revoir.agenceelan.ca/.well-known/oauth-protected-resource\"",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://mcp.ai-arena.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://ailist.airiskmanagement.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://aproximite.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -218,7 +218,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/mcp",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -231,7 +231,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-rights",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -244,7 +244,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-monuments",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-fedlaw",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -270,7 +270,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-corps",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -283,7 +283,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-tenders",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -296,7 +296,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-recalls",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -309,7 +309,7 @@
   },
   {
    "url": "https://mcp.arrowmem.ca/x402-vehicle-recalls",
-   "ts": "2026-12-14T02:10:45Z",
+   "ts": "2026-12-21T02:20:24Z",
    "status": 200,
    "sid": false,
    "auth": "",

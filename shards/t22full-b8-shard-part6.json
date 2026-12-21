@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://agoramerit.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.agorantis.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.agorantis.com/.well-known/oauth-protected-resource/mcp\"",
@@ -30,20 +30,19 @@
   },
   {
    "url": "https://agoraverify.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
-   "status": 200,
+   "ts": "2026-12-21T02:16:21Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
-   "v1": "no-mcp",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://agorean.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +55,7 @@
   },
   {
    "url": "https://api.agoreta.com/where-when/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -68,7 +67,7 @@
   },
   {
    "url": "https://www.agrodiler.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +80,7 @@
   },
   {
    "url": "https://agtnames.com/api/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -94,7 +93,7 @@
   },
   {
    "url": "https://artemisia.comercial-asb-sl.workers.dev/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -107,7 +106,7 @@
   },
   {
    "url": "https://www.aguasto.com/mcp/docs",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -119,7 +118,7 @@
   },
   {
    "url": "https://www.aguasto.com/mcp/tools",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -131,7 +130,7 @@
   },
   {
    "url": "https://mcp.agwcrew.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -143,7 +142,7 @@
   },
   {
    "url": "https://mcp.ahasend.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.ahasend.com/.well-known/oauth-protected-resource/mcp\"",
@@ -155,7 +154,7 @@
   },
   {
    "url": "https://ahmtransfer.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +166,7 @@
   },
   {
    "url": "https://api.ahrefs.com/mcp/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.ahrefs.com/.well-known/oauth-protected-resource\"",
@@ -179,7 +178,7 @@
   },
   {
    "url": "https://ahsuite.com/api/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://ahsuite.com/.well-known/oauth-protected-resource\"",
@@ -191,7 +190,7 @@
   },
   {
    "url": "https://app.ai-agents-pitstop.com/mcp/workspace/",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -203,7 +202,7 @@
   },
   {
    "url": "https://mcp.ai-agents-pitstop.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +214,7 @@
   },
   {
    "url": "https://lab.ai-andromeda.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -227,20 +226,20 @@
   },
   {
    "url": "https://mcp.ai-architectures.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:21Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.ai-arez.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"arez\", resource_metadata=\"https://api.ai-arez.com/.well-known/oauth-protected-resource/mcp\"",
@@ -252,7 +251,7 @@
   },
   {
    "url": "https://ai-for-av.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://ai-gist.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -276,8 +275,8 @@
   },
   {
    "url": "https://ai-law-tracker.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
-   "status": 503,
+   "ts": "2026-12-21T02:16:21Z",
+   "status": 404,
    "sid": false,
    "auth": "",
    "serverInfo": false,
@@ -288,7 +287,7 @@
   },
   {
    "url": "https://www.ai-maxx.com/api/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +299,7 @@
   },
   {
    "url": "https://ai-phd.com/mcp",
-   "ts": "2026-12-14T02:19:50Z",
+   "ts": "2026-12-21T02:16:21Z",
    "status": 403,
    "sid": false,
    "auth": "",

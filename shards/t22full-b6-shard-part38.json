@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://notizli.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://notizli.ch/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.opencaselaw.ch",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.opencaselaw.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.opencaselaw.ch/sse",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +56,7 @@
   },
   {
    "url": "https://transport.opendata.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -69,7 +69,7 @@
   },
   {
    "url": "https://vornamen.opendata.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -82,7 +82,7 @@
   },
   {
    "url": "https://api.overpass.ch/v1/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -95,7 +95,7 @@
   },
   {
    "url": "https://api.overpass.ch/v1/{api_key}/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -108,7 +108,7 @@
   },
   {
    "url": "https://api.overpass.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.overpass.ch/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -120,7 +120,7 @@
   },
   {
    "url": "https://patrician.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -132,7 +132,7 @@
   },
   {
    "url": "https://mcp.pfx.ch/api/server",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -144,7 +144,7 @@
   },
   {
    "url": "https://www.qrsuisse.ch/mcp/docs",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -157,7 +157,7 @@
   },
   {
    "url": "https://servicekuhn.ch/wp-json/kuhn-sr/v1/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -170,7 +170,7 @@
   },
   {
    "url": "https://mcp.sidelined.ch",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -182,7 +182,7 @@
   },
   {
    "url": "https://mcp.signetex.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -194,7 +194,7 @@
   },
   {
    "url": "https://cwghnqlpeeocjsjfhgyk.supabase.co/functions/v1/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -207,7 +207,7 @@
   },
   {
    "url": "https://mcp.spekt.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -220,7 +220,7 @@
   },
   {
    "url": "https://spickme.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://swisslivingindex.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -245,7 +245,7 @@
   },
   {
    "url": "https://www.tasters.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://www.tasters.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -257,7 +257,7 @@
   },
   {
    "url": "https://www.the-orbit.ch/api/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -269,7 +269,7 @@
   },
   {
    "url": "https://the-orbit.ch/api/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -281,7 +281,7 @@
   },
   {
    "url": "https://ticketick.ch/api/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -293,7 +293,7 @@
   },
   {
    "url": "https://uviqora.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -305,7 +305,7 @@
   },
   {
    "url": "https://valetvoisin.ch/mcp",
-   "ts": "2026-12-14T02:12:26Z",
+   "ts": "2026-12-21T02:22:10Z",
    "status": 200,
    "sid": false,
    "auth": "",

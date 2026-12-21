@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://countlink.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://countrymanager.app/api/loc/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.courtrules.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.courtrules.app/.well-known/oauth-protected-resource\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://www.craftme.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://crawlie.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://api.createhq.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://api.creatica.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://api.lexatlas.creatora.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.creatordb.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.creatordb.app/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://www.creatorscompanion.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.creatorscompanion.app/mcp/oauth-protected-resource\"",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://api.cretia.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://cuedecks.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://mcp.cutgpt.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://dailystudio.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://dataclue.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://datafast.app/api/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://datafast.app/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://datasnipe.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://datasnipe.app/.well-known/oauth-protected-resource\", scope=\"mcp:tools\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://api.datasourcecorp.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://datingprofile.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://dayheart.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://my.dayroute.app/api/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +261,7 @@
   },
   {
    "url": "https://mcp.dazbench.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.dazbench.app/.well-known/oauth-protected-resource\"",
@@ -273,7 +273,7 @@
   },
   {
    "url": "https://mcp.dealermax.app/mcp/",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://mcp.dealmonitor.app/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -298,7 +298,7 @@
   },
   {
    "url": "https://decibelshield.app/api/mcp",
-   "ts": "2026-12-14T01:59:21Z",
+   "ts": "2026-12-21T02:21:31Z",
    "status": 200,
    "sid": false,
    "auth": "",

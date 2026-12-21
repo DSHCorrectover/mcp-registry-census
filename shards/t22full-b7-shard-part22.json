@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mdeuxprom.test/mcp/offres",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,19 +18,19 @@
   },
   {
    "url": "https://app-promoters.m2agent.co/mcp/offres",
-   "ts": "2026-12-14T02:15:39Z",
-   "status": 403,
+   "ts": "2026-12-21T02:19:14Z",
+   "status": 308,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://machins.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://macrocyber.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://madbroad.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -68,7 +68,7 @@
   },
   {
    "url": "https://www.maisoneclaire.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -81,7 +81,7 @@
   },
   {
    "url": "https://majorlabs.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -94,7 +94,7 @@
   },
   {
    "url": "https://mantrana.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -106,7 +106,7 @@
   },
   {
    "url": "https://marketmayhem.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://mcp.masqot.co",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://www.meetclair.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://app.mentorstack.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.mentorstack.co/.well-known/oauth-protected-resource\"",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://www.meterapp.co/api/mcp/fleet",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://www.meterapp.co/api/mcp/rider",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://mcp.milemarker.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://mcp.milemarker.co",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://mcp.mindcase.co/",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.mindcase.co/.well-known/oauth-protected-resource\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://mindlify.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mindlify.co/.well-known/oauth-protected-resource\"",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://missedtakes.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://motifyme.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -255,7 +255,7 @@
   },
   {
    "url": "https://mcp.mudeer.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mudeer.co/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"",
@@ -267,7 +267,7 @@
   },
   {
    "url": "https://mcp.mudeer.co/mcp/readonly",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mudeer.co/.well-known/oauth-protected-resource/mcp/readonly\", scope=\"read\"",
@@ -279,7 +279,7 @@
   },
   {
    "url": "https://mcp-canvas.mural.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp-canvas.mural.co/.well-known/oauth-protected-resource/mcp\"",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://myaiguide.co/api/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mcp.mycheck.co/mcp",
-   "ts": "2026-12-14T02:15:39Z",
+   "ts": "2026-12-21T02:19:14Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mycheck.co/.well-known/oauth-protected-resource/mcp\"",

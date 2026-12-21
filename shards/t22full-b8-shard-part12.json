@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.adgpt.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Sign in to AdGPT to continue\", resource_metadata=\"https://mcp.adgpt.com/.well-known/oauth-protected-resource/mcp\", scope=\"adgpt\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://developers.aditus.com/api/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://audit.adityaarsharma.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -43,7 +43,7 @@
   },
   {
    "url": "https://mcp.adlibapi.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -55,7 +55,7 @@
   },
   {
    "url": "https://api.adliftr.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://admakeai.com/api/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://admaxxer.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"admaxxer-mcp\", resource_metadata=\"https://admaxxer.com/.well-known/oauth-protected-resource\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://admaxxer.com/mcp/sse",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,20 +104,20 @@
   },
   {
    "url": "https://verify.admeldo.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
-   "status": 200,
+   "ts": "2026-12-21T02:17:38Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.adminlanding.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://admit-coach.com/mcp/sse",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -142,20 +142,20 @@
   },
   {
    "url": "https://admit-coach.com/api/mcp/",
-   "ts": "2026-12-14T02:21:07Z",
-   "status": 0,
+   "ts": "2026-12-21T02:17:38Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://admitbase.com/api/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -168,7 +168,7 @@
   },
   {
    "url": "https://admitprotocol.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://mcp.adologyai.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Access token expired or invalid. Reconnect the Adology connector to re-authenticate.\", resource_metadata=\"https://mcp.adologyai.com/.well-known/oauth-protected-resource/mcp\"",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://api.adona-robot.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://spkftjsjduykrvzeuzld.supabase.co/functions/v1/mcp-server",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://spkftjsjduykrvzeuzld.supabase.co/functions/v1/mcp-server/.well-known/oauth-protected-resource\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://adpilotmcp.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -229,19 +229,19 @@
   },
   {
    "url": "https://adrecast.com/api/mcp",
-   "ts": "2026-12-14T02:21:07Z",
-   "status": 401,
+   "ts": "2026-12-21T02:17:38Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer realm=\"mcp\", error=\"invalid_token\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.adrenalinelist.com/api/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://leadgen-mcp.adrianhomelab.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -267,7 +267,7 @@
   },
   {
    "url": "https://leadgen-mcp.adrianhomelab.com/mcp?src=mcp-registry",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -280,7 +280,7 @@
   },
   {
    "url": "https://mall-mcp.adrianhomelab.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -292,7 +292,7 @@
   },
   {
    "url": "https://aacf.adriansaxton.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -304,7 +304,7 @@
   },
   {
    "url": "https://adsbiq.com/mcp",
-   "ts": "2026-12-14T02:21:07Z",
+   "ts": "2026-12-21T02:17:38Z",
    "status": 403,
    "sid": false,
    "auth": "",

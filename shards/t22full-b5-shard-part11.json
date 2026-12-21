@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.longspan.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.longspan.app/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.lotsstore.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"LOTS MCP\", resource_metadata=\"https://api.lotsstore.app/.well-known/oauth-protected-resource\", scope=\"mcp:read mcp:write offline_access\", error=\"invalid_token\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.loutre.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://answer-engine-ready.lovable.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://jessica-hill-holm.lovable.app/api/public/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://local-schema-beacon.lovable.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://peppol-invoice-compass.lovable.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://privacy-pill-consent-studio.lovable.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://release-ripple-roadmap.lovable.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://api.lovedone.app/mcp/v1",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://api.lovedone.app/mcp/vendor/v1",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://www.loveoracle.app/api/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.lowbird.app",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.lowbird.app/.well-known/oauth-protected-resource\", scope=\"lowbird\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.lowbird.app/public",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://api.lpsignal.app/v1/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://api.lpsignal.app/v1/mcp/public",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://luala.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://mcp.lucid.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://luckdrop.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://luckpanda.app/mcp/public",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://lufthaven.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://lukija.app/api/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.lumaion.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 402,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://lyricvideogenerator.app/api/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://mcp.maclookup.app/mcp",
-   "ts": "2026-12-14T02:01:47Z",
+   "ts": "2026-12-21T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://cite.specterlaw.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"cite:research\", resource_metadata=\"https://cite.specterlaw.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.speko.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"openid profile email speko:read speko:write speko:execute speko:billing speko:credentials speko:compliance speko:phone\", resource_metadata=\"https://mcp.speko.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.spellar.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://dash.spellwarden.ai/api/v1/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://dash.spellwarden.ai/.well-known/oauth-protected-resource\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://spelunking.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://www.spendline.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://spendpoint.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://www.spicygen.ai/api/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.spiderbrain.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.spiderbrain.ai/.well-known/oauth-protected-resource\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://splitthetab.ai/api/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://splitthetab.ai/api/mcp/account",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://splitthetab.ai/.well-known/oauth-protected-resource/api/mcp/account\"",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://api.spmos.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.spmos.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://spoe.ai/api/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://sportapi.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://mcp.spotafraud.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://api.spritecook.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://mcp.sprites.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://ssid.ai/mcp/http",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://stablenews.ai/mcp/news",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,32 +242,31 @@
   },
   {
    "url": "https://data.stackeasy.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
-   "status": 401,
+   "ts": "2026-12-21T02:15:46Z",
+   "status": 521,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://data.stackeasy.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://stackrate.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
-   "status": 200,
+   "ts": "2026-12-21T02:15:46Z",
+   "status": 404,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://stackrates.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -279,7 +278,7 @@
   },
   {
    "url": "https://staffbots.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -291,7 +290,7 @@
   },
   {
    "url": "https://staffpick.ai/mcp",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://staffpick.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -303,7 +302,7 @@
   },
   {
    "url": "https://mcp.starpresence.ai/",
-   "ts": "2026-12-14T01:54:00Z",
+   "ts": "2026-12-21T02:15:46Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.starpresence.ai/.well-known/oauth-protected-resource\", scope=\"profile email\"",

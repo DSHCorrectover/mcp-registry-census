@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://imotai.bg/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://namerimidom.bg/mcp/public",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://sportpoint.bg/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://suno.bi/api/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://besorah.bible/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://vineverse.bible/api/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://void.bible/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://scope.bid/api/mcp/aec",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://scope.bid/.well-known/oauth-protected-resource/api/mcp/aec\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://scope.bid/api/mcp/claims",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://scope.bid/.well-known/oauth-protected-resource/api/mcp/claims\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://scope.bid/api/mcp/legal",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://scope.bid/.well-known/oauth-protected-resource/api/mcp/legal\"",
@@ -126,7 +126,7 @@
   },
   {
    "url": "https://bff.tendera.bid/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"tendera-mcp\", resource_metadata=\"https://bff.tendera.bid/.well-known/oauth-protected-resource/mcp\"",
@@ -138,7 +138,7 @@
   },
   {
    "url": "https://seo.bike/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"seo.bike\", resource_metadata=\"https://seo.bike/.well-known/oauth-protected-resource\", scope=\"audits\"",
@@ -150,7 +150,7 @@
   },
   {
    "url": "https://unstocked.bike/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://mcp.atlarium.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://esst.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://{sysname}.esst.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://api.irishealth.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://lnk.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.noiz.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://mcp.untangle.bio/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.untangle.bio/.well-known/oauth-protected-resource\"",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://agentconcierge.biz/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.icecat.biz",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://dejavu.keepingtrack.biz/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -287,7 +287,7 @@
   },
   {
    "url": "https://killmyidea.biz/api/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://agents.nibiashara.biz/mcp",
-   "ts": "2026-12-14T02:08:54Z",
+   "ts": "2026-12-21T02:18:37Z",
    "status": 200,
    "sid": false,
    "auth": "",

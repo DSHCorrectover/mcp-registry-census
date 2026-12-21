@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.mentionbird.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"mcp:read\", resource_metadata=\"https://mcp.mentionbird.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://merchantflow.ai/api/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.mergesafe.ai",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://sema.merget.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://sema.merget.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.meshive.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://market.meshtool.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.metabind.ai/IgJH0BzIn4LlfnCbcDc7/projects/GLbHk5i3GLlIYcF63XFl",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://docs.metabind.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.metaday.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.metaday.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://metzia.ai/api/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"catalog:read handoff:create\", resource_metadata=\"https://metzia.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://console.microsurveys.ai/api/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://app.mindola.ai/mcp/lens",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 402,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://api.minidesk.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://mino.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://api.minutesmaster.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"meetings:read meetings:write credits:spend\", resource_metadata=\"https://api.minutesmaster.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -188,7 +188,7 @@
   },
   {
    "url": "https://mcp.mirelo.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mirelo.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mirvio.ai/api/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mirvio\", resource=\"https://mirvio.ai/api/mcp\"",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://wikinews.mcp.miso.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://wikinews.mcp.miso.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://mitbbs.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://mitosislabs.ai/api/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://mocop.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://mcp.mocopo.ai/sse",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://mocopo.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://docs.modellix.ai/mcp",
-   "ts": "2026-12-14T01:49:12Z",
+   "ts": "2026-12-21T02:15:06Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -299,13 +299,14 @@
   },
   {
    "url": "https://tool.modellix.ai/mcp/media",
-   "ts": "2026-12-14T01:49:12Z",
-   "status": 400,
+   "ts": "2026-12-21T02:15:06Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "v1": "no-mcp",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   }

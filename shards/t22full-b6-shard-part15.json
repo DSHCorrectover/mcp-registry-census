@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.censible.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://cgctransfers.com.au/wp-json/cgc-gateway/v1/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 406,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://claimdone.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.cryptobuddy.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://feedshine.app/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://feedshine.app/.well-known/oauth-protected-resource/mcp\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://seo.digitaldarts.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://seo.digitaldarts.com.au/.well-known/oauth-protected-resource/mcp\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.dwelldelta.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.feasibly.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://flathive.com.au/api/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.ftcapital.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://getneatly.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.gnetwork.com.au",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.greenslips.com.au/",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -166,7 +166,7 @@
   },
   {
    "url": "https://homereadyaustralia.com.au/mcp/",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://horsetruth.com.au/api/v1/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://iknowthepilot.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://mcp.insuro.com.au",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://www.jobjar.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -230,7 +230,7 @@
   },
   {
    "url": "https://mcp.kangaroogrowth.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://www.kwcommercial.com.au/api/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://api.locio.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.locio.com.au/.well-known/oauth-protected-resource\"",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://mcp.lucidlabs.com.au/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer, realm=\"mcp\", resource_metadata=\"https://mcp.lucidlabs.com.au/.well-known/oauth-protected-resource/mcp\", scope=\"api://lucid-mcp/access_as_user\", error=\"invalid_request\", error_description=\"Missing Bearer token\"",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://gen-lang-client-0753647279.web.app/agent/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -291,7 +291,7 @@
   },
   {
    "url": "https://app.magreader.com.au/agent/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -303,7 +303,7 @@
   },
   {
    "url": "https://mcp-myl-oov7xgbxua-ts.a.run.app/mcp",
-   "ts": "2026-12-14T02:08:21Z",
+   "ts": "2026-12-21T02:17:54Z",
    "status": 200,
    "sid": false,
    "auth": "",

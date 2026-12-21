@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://snuug.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://socialcannon.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://socialcannon.app/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.socialexpert.app/functions/v1/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.socialexpert.app/functions/v1/mcp/oauth-protected-resource\", scope=\"openid\", error=\"invalid_token\", error_description=\"Sign in to connect Social Expert.\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://app.socialrainbow.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://mcp.soclo.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://mcp.soclo.app/mcp/auth",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.sokal.app",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.sokal.app/.well-known/oauth-protected-resource\", scope=\"read full\"",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://mcp.solk.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.solk.app/.well-known/oauth-protected-resource/mcp\", scope=\"crm.read crm.write crm.delete\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://somvia.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://sorsa.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://www.soulstack.app/api/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"SoulStack MCP\", resource_metadata=\"https://www.soulstack.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://api.source.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://mcp.spacecontext.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://crm.sparkscribe.app/crm/api/public-mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +174,7 @@
   },
   {
    "url": "https://mcp.speakeroo.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -186,7 +186,7 @@
   },
   {
    "url": "https://api.spliteo.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://spoonjoy.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://spreadcast.app/api/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://sprkly.app/api/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://squadride.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://srift.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://us-east1-sstracker-launch.cloudfunctions.net/mcpServer",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -272,7 +272,7 @@
   },
   {
    "url": "https://stackpick.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -285,7 +285,7 @@
   },
   {
    "url": "https://stackpulse.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://stamptour.app/mcp",
-   "ts": "2026-12-14T02:04:57Z",
+   "ts": "2026-12-21T02:20:07Z",
    "status": 200,
    "sid": false,
    "auth": "",

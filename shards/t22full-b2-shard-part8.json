@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://deskcrew.ai/api/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -17,19 +17,20 @@
   },
   {
    "url": "https://platform.detectif.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
-   "status": 401,
+   "ts": "2026-12-21T02:07:18Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://platform.detectif.ai/.well-known/oauth-protected-resource/mcp\", scope=\"deepfake:detect speakers:enroll speakers:verify speakers:read speakers:delete credits:read noesis:detect noesis:read\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://dashboard.deutero.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +42,7 @@
   },
   {
    "url": "https://mcp.devicelink.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +55,7 @@
   },
   {
    "url": "https://devtune.ai/api/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://devtune.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://mcp.dforms.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.dforms.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://mcp.diagramzu.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +91,7 @@
   },
   {
    "url": "https://dibri.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://agents.diezx.ai/api/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -116,20 +117,19 @@
   },
   {
    "url": "https://www.dimetrics.ai/api/mcp",
-   "ts": "2026-12-14T01:41:42Z",
-   "status": 0,
+   "ts": "2026-12-21T02:07:18Z",
+   "status": 401,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "401-no-metadata",
    "v6": "https-ok"
   },
   {
    "url": "https://www.dincat.ai/api/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://ts.dinglebear.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://mcp.directcase.ai",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.directcase.ai/.well-known/oauth-protected-resource\"",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://directories.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"directories-ai\", resource_metadata=\"https://directories.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://mcp.discoveria.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://app.dispatchmind.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://dispatchmind.ai/find/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +213,19 @@
   },
   {
    "url": "https://api.distilla.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
+   "status": 401,
+   "sid": false,
+   "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.distilla.ai/.well-known/oauth-protected-resource/mcp\"",
+   "serverInfo": false,
+   "v1": "proper-auth-challenge",
+   "v2": "n/a",
+   "v4": "rfc9728-posed",
+   "v6": "https-ok"
+  },
+  {
+   "url": "https://mcp.divid.ai/mcp",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -225,20 +237,8 @@
    "v6": "https-ok"
   },
   {
-   "url": "https://mcp.divid.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
-   "status": 401,
-   "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.divid.ai/.well-known/oauth-protected-resource/mcp\", scope=\"planner\"",
-   "serverInfo": false,
-   "v1": "proper-auth-challenge",
-   "v2": "n/a",
-   "v4": "rfc9728-posed",
-   "v6": "https-ok"
-  },
-  {
    "url": "https://mcp.divinci.app/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://tv.djwizard.ai/mcp/",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://mcp.djzs.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://dockito.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://mcp.docnexus.ai/mcp",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.docnexus.ai/.well-known/oauth-protected-resource\"",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://api.docspeed.ai/mcp/",
-   "ts": "2026-12-14T01:41:42Z",
+   "ts": "2026-12-21T02:07:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.docspeed.ai/.well-known/oauth-protected-resource/mcp/\", scope=\"documents\"",

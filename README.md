@@ -93,3 +93,12 @@ Supplementary time-series track ("new active surface vs legacy surface"), folded
 - Full-population verdicts (n=54): anonymous handshake success 19 (35.2%) | auth required 32 (59.3%) | `Mcp-Session-Id` returned 5 (9.3%) | timeout/connection error 3 (5.6%).
 - Honest boundaries: 401 here = "auth layer present" (compliance-side), a different dimension from the T0 census "17.1% no-auth-layer" exposure metric — not to be conflated; `updated_since` covers update activity (incl. version bumps), not only new listings; batch1 (10 endpoints) raw rows were overwritten by a later batch — its 7 OK / 0 SID / 3 auth counts survive from the run's stdout summary only (archive discipline: run-id'd raw dumps before overwrite, fixed since); endpoint state drifts (probed 2026-12-17 16:2x CST).
 - Artifacts: `windows/newlistings-20261214/` (urls.txt anchor list, batch2/batch3 raw rows, 判读 record). Panel-independent: this track does not alter the fixed 6,423-endpoint T0 panel (added=removed=0 discipline).
+
+## T22 full endpoint re-judgment — 2026-12-21 (T0+27d, weekly)
+
+Third consecutive weekly full-universe re-judgment (registration 202611240000004, update cycle: weekly):
+
+- 6,423 endpoints (b2-b8) re-probed, unchanged v1 five-class schema, zero-injection methodology (one benign initialize per endpoint); 257 shards re-probed in parallel batch runners, panel fixed → added=0, removed=0.
+- Delta vs T0 = **1,572 verdict changes (24.5% over 27 days)**. Weekly series: 12-08 1,398/14d (21.8%) → 12-14 1,445/20d (22.5%) → 12-21 1,572/27d (24.5%).
+- Reach face: unreachable 1,936 → 1,134 (dominant transition unreachable→blocked-403, n=877); exposure 1,173 → 1,217, anon rate 36.7% → **37.8%** (Wilson 95% CI [36.2%, 39.5%]); drift (no-mcp) rate 13.2% → **12.7%**.
+- Artifacts: `results/delta-t22-20261221.json` + `results/verdicts-t0-t22-20261221.jsonl`; prior weekly verdict files stay frozen (time-series per-week snapshots); data-lock re-pinned via `tools/manifest-rebuild-1221.py` (single latest pin per file).

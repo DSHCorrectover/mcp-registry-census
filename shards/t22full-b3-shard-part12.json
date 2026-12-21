@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://openstays.ai/api/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.openswitchboard.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.openswitchboard.ai/.well-known/oauth-protected-resource\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.opinly.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.opinly.ai/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.opper.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.opper.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://roofing-mcp.opsrev.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://roofing-mcp.opsrev.ai/.well-known/oauth-protected-resource/mcp\", scope=\"roofing:read roofing:write\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://scout.optimly.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://optionomics.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://optionscanner.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.optux.ai",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://nimrod.orchis.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"nimrod\", resource_metadata=\"https://nimrod.orchis.ai/.well-known/oauth-protected-resource\", scope=\"mcp\"",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://organicus.ai/api/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://organicus.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"read write approve\"",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://index.organizewith.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://index.organizewith.ai/.well-known/oauth-protected-resource/mcp\", scope=\"media:search media:read library:read library:write library:delete\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://www.orggen.ai/api/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://relay.orgsdk.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -177,7 +177,7 @@
   },
   {
    "url": "https://origozero.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.origozero.ai/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"authorization required\"",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://www.oriiion.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -202,7 +202,7 @@
   },
   {
    "url": "https://orionbi.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://orionbi.ai/.well-known/oauth-protected-resource\"",
@@ -214,7 +214,7 @@
   },
   {
    "url": "https://api.orisu.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -226,7 +226,7 @@
   },
   {
    "url": "https://my.orq.ai/v2/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:tools mcp:resources\", resource_metadata=\"https://my.orq.ai/.well-known/oauth-protected-resource/v2/mcp\"",
@@ -238,7 +238,7 @@
   },
   {
    "url": "https://oruk.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -251,7 +251,7 @@
   },
   {
    "url": "https://mcp.otbstudio.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://auth.otbstudio.ai/.well-known/oauth-protected-resource\"",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://mcp.ototo.ai",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"unauthorized\", error_description=\"Authorization needed\", resource_metadata=\"https://mcp.ototo.ai/.well-known/oauth-protected-resource\"",
@@ -275,7 +275,7 @@
   },
   {
    "url": "https://outfitmaker.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://outfitmaker.ai/mcp/wardrobe",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"wardrobe:read looks:write\", resource_metadata=\"https://outfitmaker.ai/.well-known/oauth-protected-resource/mcp/wardrobe\"",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://mcp.outlit.ai/mcp",
-   "ts": "2026-12-14T01:50:10Z",
+   "ts": "2026-12-21T02:16:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Outlit MCP requires an Authorization: Bearer token. Use the workspace MCP URL and complete OAuth in your MCP client. Legacy or headless clients that do not support OAuth must send their configured bearer credential.\", resource_metadata=\"https://mcp.outlit.ai/.well-known/oauth-protected-resource/mcp\"",

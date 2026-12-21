@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://wiremi-marketing-mcp-pqlquijg3q-uk.a.run.app/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://any.cab/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.alert.camp/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"AlertCamp MCP\", resource_metadata=\"https://api.alert.camp/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://aindex.capital/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://cre.capital/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://dearhuman.cards/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://dev.cards/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://getbrief.cards/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://ai.klaro.cards/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"default\", resource_metadata=\"https://ai.klaro.cards/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://mcp.octagon.cards/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://wabisabi.cards/api/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://fysio.care/api/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://nove.care/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://shop.vide.care/wp-json/vide/v1/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://api.vitena.care/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +191,7 @@
   },
   {
    "url": "https://aisafe.careers/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://desarrolladores.casa/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://sub1.find-me.casa",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 402,
    "sid": false,
    "auth": "",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://mcp.blackpool.cash/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -240,7 +240,7 @@
   },
   {
    "url": "https://flat.cash/api/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://forage.cash/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://mcp.gage.cash/mcp?via=registry",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://mcp.u.cash/",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://wire.cash/mcp",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://mcp.2022.cat",
-   "ts": "2026-12-14T02:11:15Z",
+   "ts": "2026-12-21T02:21:04Z",
    "status": 200,
    "sid": false,
    "auth": "",

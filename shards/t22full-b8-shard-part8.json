@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://aicasepredict.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://aicdapi.com/api/v1/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://aicitely.com/api/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://aicommentexporter.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://aicontentdrop.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.aicreatorlibrary.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,20 +78,20 @@
   },
   {
    "url": "https://aidailybrew.com/api/mcp",
-   "ts": "2026-12-14T02:20:16Z",
-   "status": 0,
+   "ts": "2026-12-21T02:16:46Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://aidatacloser.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://aidatafindersfee.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://aidatalicensingdeals.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://aidatamarketplaces.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://aidatapartnerprogram.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://aidataprovenance.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://aidatareferral.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,7 +175,7 @@
   },
   {
    "url": "https://mcp.aidememo.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -187,7 +187,7 @@
   },
   {
    "url": "https://mcp.aidemos.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -200,7 +200,7 @@
   },
   {
    "url": "https://mcp.aidenix.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -212,7 +212,7 @@
   },
   {
    "url": "https://atlas.aidenix.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +224,7 @@
   },
   {
    "url": "https://mcp.aideprecations.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://aidesignblueprint.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -250,7 +250,7 @@
   },
   {
    "url": "https://aidevboard.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://aidoos.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://aidoptio.com/api/v1/mcp.php",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://mcp.aariclothing.com/mcp",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://mcp.aave.com",
-   "ts": "2026-12-14T02:20:16Z",
+   "ts": "2026-12-21T02:16:46Z",
    "status": 0,
    "sid": false,
    "auth": "",

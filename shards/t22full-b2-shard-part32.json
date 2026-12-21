@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.izap.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"iZap MCP\", resource_metadata=\"https://api.izap.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.jackhamr.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://backend.janney.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://backend.janney.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://docs-mcp.januaport.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.january.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"january-mcp\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://jasonlovell.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://jawz.ai/api/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://agents.jaxon.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://agents.jaxon.ai/.well-known/oauth-protected-resource\"",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://mcp.jeda.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -116,7 +116,7 @@
   },
   {
    "url": "https://mcp.jerry.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -129,7 +129,7 @@
   },
   {
    "url": "https://jobero.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://joinmultiplayer.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,19 +154,20 @@
   },
   {
    "url": "https://mcp.joinparley.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
-   "status": 401,
+   "ts": "2026-12-21T02:12:18Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.semaphore.link/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email offline_access\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://jopp.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -179,7 +180,7 @@
   },
   {
    "url": "https://joxo.ai/api/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://joxo.ai/.well-known/oauth-protected-resource\"",
@@ -191,7 +192,7 @@
   },
   {
    "url": "https://api.joyrise.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.joyrise.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -203,7 +204,7 @@
   },
   {
    "url": "https://api.judt.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.judt.ai/.well-known/oauth-protected-resource/mcp\", scope=\"apps:read apps:write\"",
@@ -215,7 +216,7 @@
   },
   {
    "url": "https://mcp.jurisnet.ai/public/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.jurisnet.ai/.well-known/oauth-protected-resource/public/mcp\"",
@@ -227,7 +228,7 @@
   },
   {
    "url": "https://jurisprudencias.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -239,19 +240,20 @@
   },
   {
    "url": "https://app.jurnie.io/mcp",
-   "ts": "2026-12-14T01:46:48Z",
-   "status": 401,
+   "ts": "2026-12-21T02:12:18Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://app.jurnie.io/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:read mcp:write\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.just-done.ai/",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -263,7 +265,7 @@
   },
   {
    "url": "https://justautomate.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +277,7 @@
   },
   {
    "url": "https://justbidit.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -287,7 +289,7 @@
   },
   {
    "url": "https://justcopy.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://justcopy.ai/.well-known/oauth-protected-resource/mcp\", scope=\"sites:read sites:write sites:publish agents:read agents:ask\"",
@@ -299,7 +301,7 @@
   },
   {
    "url": "https://mcp.justdeploy.ai/mcp",
-   "ts": "2026-12-14T01:46:48Z",
+   "ts": "2026-12-21T02:12:18Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.justdeploy.ai/.well-known/oauth-protected-resource\"",

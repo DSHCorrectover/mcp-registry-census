@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://www.tru-stock.ai/api/mcp/public",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://trustgrowth.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"TrustGrowth\", resource_metadata=\"https://trustgrowth.ai/.well-known/oauth-protected-resource\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.truverif.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://truvon.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://app.trybrief.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.trybrief.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://trycanonical.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.tryclaro.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_request\", error_description=\"Authorization required.\", resource_metadata=\"https://mcp.tryclaro.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://trydock.ai/api/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://app.trytofu.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.trytofu.ai/.well-known/oauth-protected-resource/mcp\", scope=\"tofu\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://serp.tsoden.ai/mcp/free",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://serp.tsoden.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://serp.tsoden.ai/.well-known/oauth-protected-resource/mcp\", scope=\"mcp\"",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://tts.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"tts.ai\", resource_metadata=\"https://tts.ai/.well-known/oauth-protected-resource\", scope=\"speech\"",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://www.tukey.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +164,7 @@
   },
   {
    "url": "https://mcp.tulina.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.tulina.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -176,7 +176,7 @@
   },
   {
    "url": "https://mcp.tume.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -189,7 +189,7 @@
   },
   {
    "url": "https://tunapay.ai/gw/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://tunapay.ai/gw/.well-known/oauth-protected-resource\", scope=\"pay\"",
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://tunapay.ai/gw/p/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://mcp-data.tunnelmind.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +225,7 @@
   },
   {
    "url": "https://mcp.tunnelmind.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +237,7 @@
   },
   {
    "url": "https://mcp.sigil.tunnelmind.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -249,7 +249,7 @@
   },
   {
    "url": "https://mcp.turingtap.ai/sse",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -262,7 +262,7 @@
   },
   {
    "url": "https://turnzero.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://turnzero.ai/.well-known/oauth-protected-resource\", scope=\"tzcloud\"",
@@ -274,7 +274,7 @@
   },
   {
    "url": "https://api.tuteliq.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.tuteliq.ai/.well-known/oauth-protected-resource\"",
@@ -286,7 +286,7 @@
   },
   {
    "url": "https://tutorping.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -299,7 +299,7 @@
   },
   {
    "url": "https://api.twelfth.ai/mcp",
-   "ts": "2026-12-14T01:55:30Z",
+   "ts": "2026-12-21T02:17:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.twelfth.ai/.well-known/oauth-protected-resource\"",

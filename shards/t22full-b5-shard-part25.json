@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.quantdaily.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://queryatlas.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://quotalis.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://borough.qwady.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://racecalendar.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://agentworkmark-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://airy-enthusiasm-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://api-production-24833.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -104,7 +104,7 @@
   },
   {
    "url": "https://autopay-site-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -117,7 +117,7 @@
   },
   {
    "url": "https://chainguard-studio-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://engine-production-3bdc.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://payments-intel-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://proving-ground-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 500,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://rent-check-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://wod-api-production.up.railway.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -193,7 +193,7 @@
   },
   {
    "url": "https://randomcolorgenerator.app/api/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -205,7 +205,7 @@
   },
   {
    "url": "https://rankbrain.app/api/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing API key. Pass Authorization: Bearer <key>, or use the address https://rankbrain.app/api/mcp?key=<key> in apps without a header field. Get a free key at https://rankbrain.app/start\", resource_metadata=\"https://rankbrain.app/.well-known/oauth-protected-resource\"",
@@ -217,7 +217,7 @@
   },
   {
    "url": "https://www.ranya.app/api/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.ranya.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -229,7 +229,7 @@
   },
   {
    "url": "https://rarylib.app/api/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,7 +242,7 @@
   },
   {
    "url": "https://mcp.raster.app/",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.raster.app/.well-known/oauth-protected-resource\"",
@@ -254,7 +254,7 @@
   },
   {
    "url": "https://mcp.readingjourney.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -266,7 +266,7 @@
   },
   {
    "url": "https://api.readlink.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.readlink.app/.well-known/oauth-protected-resource/mcp\"",
@@ -278,7 +278,7 @@
   },
   {
    "url": "https://readshore.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -290,7 +290,7 @@
   },
   {
    "url": "https://mcp.readwithleaf.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.readwithleaf.app/.well-known/oauth-protected-resource\"",
@@ -302,7 +302,7 @@
   },
   {
    "url": "https://realalpha.app/mcp",
-   "ts": "2026-12-14T02:03:53Z",
+   "ts": "2026-12-21T02:18:56Z",
    "status": 403,
    "sid": false,
    "auth": "",

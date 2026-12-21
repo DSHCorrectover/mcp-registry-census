@@ -5,19 +5,20 @@
  "results": [
   {
    "url": "https://mcp.naturali.ai/",
-   "ts": "2026-12-14T01:49:30Z",
-   "status": 401,
+   "ts": "2026-12-21T02:15:13Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.naturali.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://naumu.ai/api/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +30,7 @@
   },
   {
    "url": "https://mcp.navad.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +42,7 @@
   },
   {
    "url": "https://nayeret.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +54,7 @@
   },
   {
    "url": "https://mcp.ndaa.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://market.near.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://market.near.ai/.well-known/oauth-protected-resource\"",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://{host}/api/v1/construction/mcp/",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://needwing.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://needwing.ai/.well-known/oauth-protected-resource/mcp\", scope=\"research engage agent:register agent:engage\"",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://needwing.ai/mcp/trial",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://mcp.nefesh.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +129,7 @@
   },
   {
    "url": "https://onlarfokemwasskttroh.supabase.co/functions/v1/neo-mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.neocapital.ai/.well-known/oauth-protected-resource\"",
@@ -140,20 +141,20 @@
   },
   {
    "url": "https://mcp.neopress.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
-   "status": 200,
+   "ts": "2026-12-21T02:15:13Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.nerdit.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.nerdit.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://nerdnoir.ai/api/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,20 +179,7 @@
   },
   {
    "url": "https://mcp.netloop.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
-   "status": 200,
-   "sid": false,
-   "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
-   "v4": "n/a",
-   "v6": "https-ok"
-  },
-  {
-   "url": "https://mcp.netloop.ai/sse",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -203,8 +191,21 @@
    "v6": "https-ok"
   },
   {
+   "url": "https://mcp.netloop.ai/sse",
+   "ts": "2026-12-21T02:15:13Z",
+   "status": 200,
+   "sid": false,
+   "auth": "",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
+   "v4": "n/a",
+   "v6": "https-ok"
+  },
+  {
    "url": "https://www.neuralpartners.ai/api/sasha/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +217,7 @@
   },
   {
    "url": "https://api.neuralverge.ai/functions/v1/mcp-server",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +230,7 @@
   },
   {
    "url": "https://mcp.neuralverge.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -242,7 +243,7 @@
   },
   {
    "url": "https://app.neuroviz.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "",
@@ -254,7 +255,7 @@
   },
   {
    "url": "https://newdesk.ai/api/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -267,7 +268,7 @@
   },
   {
    "url": "https://api.newzai.ai/mcp/",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.newzai.ai/.well-known/oauth-protected-resource\"",
@@ -279,7 +280,7 @@
   },
   {
    "url": "https://api.newzai.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 307,
    "sid": false,
    "auth": "",
@@ -291,7 +292,7 @@
   },
   {
    "url": "https://nexez.app/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -304,7 +305,7 @@
   },
   {
    "url": "https://mcp.nexrex.ai/mcp",
-   "ts": "2026-12-14T01:49:30Z",
+   "ts": "2026-12-21T02:15:13Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.nexrex.ai/.well-known/oauth-protected-resource/mcp\", scope=\"nexrex:read\"",

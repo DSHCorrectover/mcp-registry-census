@@ -5,12 +5,12 @@
  "results": [
   {
    "url": "https://atendio.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "ERR:URLError",
+   "note": "ERR:TimeoutError",
    "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://auditon.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.auditro.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.auditro.co/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://api.authhub.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.authhub.co/.well-known/oauth-protected-resource/mcp\", scope=\"openid profile email\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://openings.avagama.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://aworkado.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://awsys.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://mcp.axiom.co/sse",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.axiom.co/.well-known/oauth-protected-resource/sse\"",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://mcp.axiom.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.axiom.co/.well-known/oauth-protected-resource/mcp\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://barmaan.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://dial.behaf.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://dial.behaf.co/.well-known/oauth-protected-resource\"",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://besteor.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -152,7 +152,7 @@
   },
   {
    "url": "https://bestprintondemand.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://mcp.betterchess.co",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://bibigpt.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://bibigpt.co/.well-known/oauth-protected-resource-mcp\", scope=\"read\"",
@@ -190,7 +190,7 @@
   },
   {
    "url": "https://bidcatch.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -203,7 +203,7 @@
   },
   {
    "url": "https://bindler.co/mcp/rpc",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -215,7 +215,7 @@
   },
   {
    "url": "https://bitcoinyield.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -227,7 +227,7 @@
   },
   {
    "url": "https://api.bizverify.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://www.blackcarservice.co/api/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -252,7 +252,7 @@
   },
   {
    "url": "https://api.blocksee.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.blocksee.co/.well-known/oauth-protected-resource/mcp\"",
@@ -264,7 +264,7 @@
   },
   {
    "url": "https://api.blueticks.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://api.blueticks.co/mcp\", resource_metadata=\"https://api.blueticks.co/.well-known/oauth-protected-resource\"",
@@ -276,7 +276,7 @@
   },
   {
    "url": "https://answers.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -288,7 +288,7 @@
   },
   {
    "url": "https://chat.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -300,7 +300,7 @@
   },
   {
    "url": "https://comments.bootstrapware.co/mcp",
-   "ts": "2026-12-14T02:14:24Z",
+   "ts": "2026-12-21T02:17:29Z",
    "status": 403,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.kubana.cloud/mcp/app-platform",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/app-platform\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://api.kubana.cloud/mcp/dns",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/dns\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://api.kubana.cloud/mcp/domains",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/domains\"",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://api.kubana.cloud/mcp/shared-hosting",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/shared-hosting\"",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://api.kubana.cloud/mcp/vps",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/vps\"",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://api.kubana.cloud/mcp/webmail",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://api.kubana.cloud/.well-known/oauth-protected-resource/mcp/webmail\"",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://kurado.cloud/api/ai/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://lcas.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://mcp.lumberroom.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://mcp.mengi.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mengi.cloud/.well-known/oauth-protected-resource\"",
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://mcp.metrifyr.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.metrifyr.cloud/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"Your Metrifyr session is missing, expired, or invalid. In Claude, open Settings -> Connectors and reconnect Metrifyr to sign in again.\"",
@@ -137,7 +137,7 @@
   },
   {
    "url": "https://mcp.mobula.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.mobula.cloud/.well-known/oauth-protected-resource\"",
@@ -149,7 +149,7 @@
   },
   {
    "url": "https://mcp.mynextadventure.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +161,7 @@
   },
   {
    "url": "https://mcp.mynextadventure.cloud/sse",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://api.nordicdata.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -185,7 +185,7 @@
   },
   {
    "url": "https://secdb.nttzen.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -198,7 +198,7 @@
   },
   {
    "url": "https://app.opendocs.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.opendocs.cloud/.well-known/oauth-protected-resource/mcp\", scope=\"docs:read docs:write\"",
@@ -210,7 +210,7 @@
   },
   {
    "url": "https://tickets.pandy.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -222,7 +222,7 @@
   },
   {
    "url": "https://tickets.pandy.cloud/mcp/organizer",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -234,7 +234,7 @@
   },
   {
    "url": "https://api.postdata.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://prince.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -259,7 +259,7 @@
   },
   {
    "url": "https://files.projectsend.site/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://files.projectsend.site/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:own mcp:read mcp:write\"",
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://{subdomain}.projectsend.site/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -284,7 +284,7 @@
   },
   {
    "url": "https://mcp.redu.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -297,7 +297,7 @@
   },
   {
    "url": "https://mcp.serpent.cloud/mcp",
-   "ts": "2026-12-14T02:13:41Z",
+   "ts": "2026-12-21T02:16:47Z",
    "status": 403,
    "sid": false,
    "auth": "",
