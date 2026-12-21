@@ -1,0 +1,325 @@
+[
+ {
+  "name": "t0",
+  "url": "https://app.adplay.ai/mcp/maker",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://app.adplay.ai/.well-known/oauth-protected-resource/mcp/maker\", scope=\"adplay:read adplay:write\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Sign in to AdPlay to use this conn"
+ },
+ {
+  "name": "t1",
+  "url": "https://app.adplay.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://app.adplay.ai/.well-known/oauth-protected-resource/mcp\", scope=\"adplay:read adplay:write adplay:ads\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Sign in to AdPlay to use this conn"
+ },
+ {
+  "name": "t2",
+  "url": "https://api.affogato.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.affogato.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\": \"invalid_token\", \"error_description\": \"Authentication required\"}"
+ },
+ {
+  "name": "t3",
+  "url": "https://public.agami.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://public.agami.ai/.well-known/oauth-protected-resource\"",
+  "note": "{\"error\":\"Not authenticated\"}"
+ },
+ {
+  "name": "t4",
+  "url": "https://api.agent-neo.ai/api/v1/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "",
+  "note": "{\"code\":\"UNAUTHORIZED\",\"msg\":\"not authorized\"} "
+ },
+ {
+  "name": "t5",
+  "url": "https://agentplaybooks.ai/api/mcp/manage",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://agentplaybooks.ai/.well-known/oauth-protected-resource/api/mcp/manage\"",
+  "note": "{\"jsonrpc\":\"2.0\",\"id\":null,\"error\":{\"code\":-32001,\"message\":\"Authentication requ"
+ },
+ {
+  "name": "t6",
+  "url": "https://agentpublish.ai/api/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://agentpublish.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"agent\"",
+  "note": "{\"error\":\"invalid_token\"}"
+ },
+ {
+  "name": "t7",
+  "url": "https://agentsmcp.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://agentsmcp.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Missing Authorization header\"}"
+ },
+ {
+  "name": "t11",
+  "url": "https://door.tools.airshelf.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer",
+  "note": "{\"error\":\"A valid bearer token is required.\"}"
+ },
+ {
+  "name": "t9",
+  "url": "https://ainativeoperators.ai/design-hub/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t10",
+  "url": "https://aircaps.ai/docs/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "sse:event: message data: {\"result\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{\"tools\":{\"listChanged\":false},\"resources\""
+ },
+ {
+  "name": "t8",
+  "url": "https://ailattice.ai/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t14",
+  "url": "https://evo.alison.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://evo.alison.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"detail\": \"invalid or missing API key\"}"
+ },
+ {
+  "name": "t15",
+  "url": "https://almutun.ai/mcp",
+  "status": 0,
+  "sid": false,
+  "auth": "",
+  "note": "ERR:fetch failed"
+ },
+ {
+  "name": "t12",
+  "url": "https://aistlabs.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://aistlabs.ai/.well-known/oauth-protected-resource\"",
+  "note": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Missing or invalid credentials\",\"acti"
+ },
+ {
+  "name": "t13",
+  "url": "https://api.alexein.ai/v1/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://api.alexein.ai/.well-known/oauth-protected-resource/v1/mcp\", scope=\"memory:read memory:write offline_access\"",
+  "note": "{\"jsonrpc\":\"2.0\",\"id\":null,\"error\":{\"code\":-32600,\"message\":\"Sign in to Alexein,"
+ },
+ {
+  "name": "t17",
+  "url": "https://console.anosys.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://console.anosys.ai/.well-known/oauth-protected-resource\"",
+  "note": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"Missing authentication creden"
+ },
+ {
+  "name": "t16",
+  "url": "https://open.amz666.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "",
+  "note": "{\"error\":\"invalid_api_key\"}"
+ },
+ {
+  "name": "t18",
+  "url": "https://switchboard.anywhereintelligence.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"switchboard\", resource_metadata=\"https://switchboard.anywhereintelligence.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\":{\"code\":\"unauthorized\",\"message\":\"Switchboard doesn't recognize this co"
+ },
+ {
+  "name": "t19",
+  "url": "https://app.aqta.ai/api/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t22",
+  "url": "https://mcp.arpi.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://ruo-mcp.arpi.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\": \"invalid_token\", \"error_description\": \"Authentication required\"}"
+ },
+ {
+  "name": "t21",
+  "url": "https://api.arcopolis.ai/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t23",
+  "url": "https://mcp.aureality.ai/mcp",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t24",
+  "url": "https://mcp.automater.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"automater\", resource_metadata=\"https://mcp.automater.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Missing Authorization header\"}"
+ },
+ {
+  "name": "t26",
+  "url": "https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Missing or invalid access token. P"
+ },
+ {
+  "name": "t27",
+  "url": "https://cytric.apps.azwell.ai/api/mcp",
+  "status": 0,
+  "sid": false,
+  "auth": "",
+  "note": "ERR:fetch failed"
+ },
+ {
+  "name": "t25",
+  "url": "https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"OAuth\", error=\"invalid_token\", error_description=\"Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once.\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Missing or invalid access token. P"
+ },
+ {
+  "name": "t29",
+  "url": "https://api.bluenexus.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://api.bluenexus.ai/.well-known/oauth-protected-resource\"",
+  "note": "{\"statusCode\":401,\"error\":\"UnauthorizedError\",\"message\":\"No token provided\"}"
+ },
+ {
+  "name": "t30",
+  "url": "https://mcp.bolta.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://mcp.bolta.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\": \"unauthorized\", \"error_description\": \"Missing Bearer token\"}"
+ },
+ {
+  "name": "t28",
+  "url": "https://api.bareun.ai/mcp",
+  "status": 200,
+  "sid": true,
+  "auth": "",
+  "note": "OK-INIT",
+  "sidval": "4FED54XRDM…"
+ },
+ {
+  "name": "t32",
+  "url": "https://api.bowmark.ai/mcp/registry",
+  "status": 200,
+  "sid": false,
+  "auth": "",
+  "note": "OK-INIT"
+ },
+ {
+  "name": "t31",
+  "url": "https://borealhost.ai/mcp/",
+  "status": 200,
+  "sid": true,
+  "auth": "",
+  "note": "sse:event: message\r data: {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{\"experimental\":{}",
+  "sidval": "ea324ecdb4…"
+ },
+ {
+  "name": "t33",
+  "url": "https://mcp.brainmemory.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://mcp.brainmemory.ai/.well-known/oauth-protected-resource\", error=\"invalid_token\", error_description=\"missing or invalid token\"",
+  "note": "{\"error\":\"invalid_token\"}"
+ },
+ {
+  "name": "t36",
+  "url": "https://mcp.buivo.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"agent offline_access\", resource_metadata=\"https://mcp.buivo.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\":\"invalid_token\",\"error_description\":\"Missing Authorization header\"}"
+ },
+ {
+  "name": "t35",
+  "url": "https://mcp.breakpass.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.breakpass.ai/.well-known/oauth-protected-resource/mcp\", scope=\"alerts.read alerts.send\"",
+  "note": ""
+ },
+ {
+  "name": "t34",
+  "url": "https://app.brainorb.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://app.brainorb.ai/.well-known/oauth-protected-resource/mcp\", scope=\"brain:read brain:write brain:manage offline_access\"",
+  "note": "{\"error\":\"Connect this MCP server using OAuth.\",\"request_id\":\"96ce2844-f41f-48ce"
+ },
+ {
+  "name": "t20",
+  "url": "https://mcp.architecturestudio.ai/",
+  "status": 0,
+  "sid": false,
+  "auth": "",
+  "note": "ERR:fetch failed"
+ },
+ {
+  "name": "t37",
+  "url": "https://eodata.bvlabs.ai/mcp",
+  "status": 200,
+  "sid": true,
+  "auth": "",
+  "note": "OK-INIT",
+  "sidval": "39d6a1c6-5…"
+ },
+ {
+  "name": "t38",
+  "url": "https://mcp.camly.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"camly\", error=\"invalid_token\", resource_metadata=\"https://mcp.camly.ai/.well-known/oauth-protected-resource\"",
+  "note": "{\"jsonrpc\":\"2.0\",\"id\":null,\"error\":{\"code\":-32001,\"message\":\"Use a Camly access "
+ },
+ {
+  "name": "t39",
+  "url": "https://capitalatlas.ai/api/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer resource_metadata=\"https://capitalatlas.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"openid profile email offline_access atlas:profile.read atlas:funds.read atlas:funds.contacts.read atlas:saved-funds.write atlas:matches.read atlas:vc.read atlas:vc.write\"",
+  "note": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32000,\"message\":\"missing authorization header\""
+ }
+]

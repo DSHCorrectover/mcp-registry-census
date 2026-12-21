@@ -1,0 +1,36 @@
+[
+ {
+  "name": "ai.cartesia/mcp",
+  "url": "https://mcp.cartesia.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://mcp.cartesia.ai/.well-known/oauth-protected-resource/mcp\"",
+  "note": "{\"error\": \"invalid_token\", \"error_description\": \"Authentication required\"}"
+ },
+ {
+  "name": "ai.cellect/data",
+  "url": "https://www.cellect.ai/api/data/mcp",
+  "status": 200,
+  "sid": true,
+  "auth": "",
+  "note": "OK-INIT",
+  "sidval": "cd_0aab062…"
+ },
+ {
+  "name": "ai.casily/casily",
+  "url": "https://casily.ai/mcp",
+  "status": 401,
+  "sid": false,
+  "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://casily.ai/api/public/oauth-protected-resource\"",
+  "note": "{\"error\":\"unauthorized\"}"
+ },
+ {
+  "name": "ai.carsjudge/carsjudge",
+  "url": "https://carsjudge.ai/mcp",
+  "status": 200,
+  "sid": true,
+  "auth": "",
+  "note": "OK-INIT",
+  "sidval": "cj1-fd0fbb…"
+ }
+]

@@ -85,3 +85,11 @@ Honest boundary: 600/6,417 = 9.4% slice (published sample, fixed seed) — a mig
 ## T2 independent replication slice — seed 20261217
 
 Second independent 600-endpoint slice (43/600 overlap with T1), identical method. **Replicates the T1 finding**: SEP-2243 mismatch accepted by 73 of 77 new-capable endpoints (T1: 67/71); migration slices stable (legacy 21.0%, stateless 9.0%). DOI: **10.5281/zenodo.25273314**. Summary SHA-256 00697c3f…, all artifacts in `MANIFEST.sha256`.
+
+## New-listings window audit — 2026-12-14 window (published 2026-12-17)
+
+Supplementary time-series track ("new active surface vs legacy surface"), folded into the 2026-12-21 weekly update as scheduled material: full population of registry rows with `updated_since=2026-12-14` (100 rows via cursor pagination; 54 unique remote HTTP endpoints after dedup — zero sampling, zero omission; the wider 12-07 window measured only 56, so the recent active surface is itself small). Method: one benign `initialize` per endpoint, zero injection; probe script public at mcp-session-audit@76c9162.
+
+- Full-population verdicts (n=54): anonymous handshake success 19 (35.2%) | auth required 32 (59.3%) | `Mcp-Session-Id` returned 5 (9.3%) | timeout/connection error 3 (5.6%).
+- Honest boundaries: 401 here = "auth layer present" (compliance-side), a different dimension from the T0 census "17.1% no-auth-layer" exposure metric — not to be conflated; `updated_since` covers update activity (incl. version bumps), not only new listings; batch1 (10 endpoints) raw rows were overwritten by a later batch — its 7 OK / 0 SID / 3 auth counts survive from the run's stdout summary only (archive discipline: run-id'd raw dumps before overwrite, fixed since); endpoint state drifts (probed 2026-12-17 16:2x CST).
+- Artifacts: `windows/newlistings-20261214/` (urls.txt anchor list, batch2/batch3 raw rows, 判读 record). Panel-independent: this track does not alter the fixed 6,423-endpoint T0 panel (added=removed=0 discipline).
