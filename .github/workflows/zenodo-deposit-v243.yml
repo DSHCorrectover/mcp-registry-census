@@ -7,32 +7,11 @@ jobs:
   deposit:
     runs-on: ubuntu-latest
     steps:
-      - name: Download bundle from ecr release
-        run: |
-          curl -sSL -o bundle.tar.gz https://github.com/DSHCorrectover/ecr-verdict-baseline/releases/download/v243-calibration/v243-calibration-bundle.tar.gz
-          sha256sum bundle.tar.gz
-      - name: Create deposition (legacy API)
-        id: dep
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run deposit script
         env:
-          ZT: ${{ secrets.ZENODO_TOKEN }}
-        run: |
-          curl -sS -X POST -H "Authorization: Bearer $ZT" -H "Content-Type: application/json" \
-            -d @- https://zenodo.org/api/deposit/depositions > dep.json <<'JSON'
-{"metadata":{"title":"Rubric v2.4.3 Public Calibration Log and Hash-Pinned Artifacts for Agent Tool Classification (2026-12-21)","upload_type":"publication","publication_type":"report","creators":[{"name":"Guigui Wang","affiliation":"Correctover"}],"description":"<p>Public calibration record for classification rubric v2.4.3 (canonical SHA-256 d0c2d6d7..., 88 lines): protocol, acceptance results including not-passed agreement statistics at the signed comparison basis (temperature 1, seed 20261220, bootstrap 2000; verdict alpha 0.6074 CI [0.5351,0.6822]; families alpha 0.5779 CI [0.5090,0.6472] - below the 0.70 probe line, reported as-is), a 48/48 structural verification of the SEND-ALLOW design, and the retirement of a mis-grouped blacklist category (all 8 gold labels correct). Bundle: calibration log, canonical rubric, gold label set gold-v3.4.jsonl (43dd419d..., 2158 rows), acceptance criteria rev2 (2d79e3c2...), amendment provenance notes (179f86bb...).</p>","access_right":"open","license":"cc-by-4.0","related_identifiers":[{"identifier":"10.5281/zenodo.21405255","relation":"isSupplementTo","scheme":"doi"},{"identifier":"https://github.com/DSHCorrectover/ecr-verdict-baseline","relation":"isSupplementTo"}]}}
-JSON
-          python3 -c "import json;d=json.load(open('dep.json'));print('DEPID='+str(d['id']));print('BUCKET='+d['links']['bucket'])" | tee dep_meta.txt
-      - name: Upload bundle
-        env:
-          ZT: ${{ secrets.ZENODO_TOKEN }}
-        run: |
-          BUCKET=$(grep BUCKET= dep_meta.txt | cut -d= -f2-)
-          curl -sS -X PUT -H "Authorization: Bearer $ZT" -H "Content-Type: application/octet-stream" \
-            --data-binary @bundle.tar.gz "$BUCKET/v243-calibration-bundle.tar.gz" -o up.json
-          python3 -c "import json;d=json.load(open('up.json'));print('UP checksum:',d.get('checksum'),'size:',d.get('filesize'))"
-      - name: Publish
-        env:
-          ZT: ${{ secrets.ZENODO_TOKEN }}
-        run: |
-          DEPID=$(grep DEPID= dep_meta.txt | cut -d= -f2-)
-          curl -sS -X POST -H "Authorization: Bearer $ZT" "https://zenodo.org/api/deposit/depositions/$DEPID/actions/publish" -o pub.json
-          python3 -c "import json;d=json.load(open('pub.json'));print('DOI='+str(d.get('doi')));print('RECORD='+str((d.get('links') or {}).get('record_html')))"
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 tools/zenodo_deposit_v243.py
