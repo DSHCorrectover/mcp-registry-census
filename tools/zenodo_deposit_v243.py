@@ -30,7 +30,7 @@ META = {
 }
 
 def hdr(ct=None):
-    h = {"Authorization": "Bearer " + TOK, "User-Agent": "correctover-deposit/1.0"}
+    h = {"Authorization": "Bearer " + TOK, "User-Agent": "Correctover-Audit/1.0 (+https://correctover.com)"}
     if ct: h["Content-Type"] = ct
     return h
 

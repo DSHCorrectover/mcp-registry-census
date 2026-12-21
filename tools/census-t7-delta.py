@@ -118,7 +118,22 @@ if __name__ == '__main__':
         assert d['endpoints_t0'] == 6423 == d['endpoints_t1']
         print('SELFTEST PASS: 零 diff，端点级 6423/6423，管道无自我注入')
     else:
-        i = sys.argv.index('--t1')
-        label = sys.argv[sys.argv.index('--label') + 1] if '--label' in sys.argv else 't1'
-        t1 = load_t1(sys.argv[i + 1:])
+        if '--t1' not in sys.argv:
+            raise SystemExit('FAIL: 需要 --t1 <T1明细.json...>（干净拒收，不裸 traceback）')
+        argv = sys.argv[1:]
+        # 修 2026-12-14 参数序坑：--label 曾被吞进 --t1 路径列表致干净拒收（OPEN-ITEMS #18）
+        # 现行规则：--t1 只收其后的非 -- 开头 token；--label 允许出现在任意位置。
+        i = argv.index('--t1')
+        t1paths = []
+        for tok in argv[i + 1:]:
+            if tok.startswith('--'):
+                break
+            t1paths.append(tok)
+        label = 't1'
+        for j, tok in enumerate(argv):
+            if tok == '--label' and j + 1 < len(argv):
+                label = argv[j + 1]
+        if not t1paths:
+            raise SystemExit('FAIL: --t1 后无明细文件（干净拒收，不裸 traceback）')
+        t1 = load_t1(t1paths)
         write_out(t0, t1, diff(t0, t1), label)
