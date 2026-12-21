@@ -1,6 +1,8 @@
 name: zenodo-deposit-v243
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [zenodo-deposit-v243]
 jobs:
   deposit:
     runs-on: ubuntu-latest
