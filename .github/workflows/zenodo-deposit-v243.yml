@@ -11,6 +11,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Probe token presence
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 -c "
+import os
+n=len(os.environ.get('ZENODO_TOKEN',''))
+print('token_len:', n)
+assert n > 20, 'ZENODO_TOKEN secret empty/missing in repo context'
+"
       - name: Run deposit script
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
