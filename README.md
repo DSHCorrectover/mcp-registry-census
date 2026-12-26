@@ -1,5 +1,13 @@
 # mcp-registry-census — MCP 官方 Registry 全量安全普查 T0 快照（确权 v1.0）
 
+## The gap this repository addresses
+
+Your existing MCP / agent control plane already handles authentication and policy. What is still missing: **proof that a specific tool call stayed within the authorization that was actually granted**, and that a third party can re-verify that decision offline without trusting any console. This repository provides one concrete, reproducible piece of that evidence layer.
+
+→ [**First-customer pilot — request via issue**](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [Pilot spec](https://github.com/DSHCorrectover/agent-audit/blob/main/PILOT.md) · [Engagement details](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
+
+
+
 > Notes, vectors, and replay scripts for our upstream verification work are collected at [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield)
 
 **Correctover = AI Reliability** | 确权主体：王桂桂（Guigui Wang）| T0: 2026-11-24
