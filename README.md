@@ -1,5 +1,7 @@
 # mcp-registry-census — MCP 官方 Registry 全量安全普查 T0 快照（确权 v1.0）
 
+<p align="center"><img src="assets/social-preview.png" alt="Correctover — independently verifiable verdict data for AI agent actions" width="720"></p>
+
 ## The gap this repository addresses
 
 Your existing MCP / agent control plane already handles authentication and policy. What is still missing: **proof that a specific tool call stayed within the authorization that was actually granted**, and that a third party can re-verify that decision offline without trusting any console. This repository provides one concrete, reproducible piece of that evidence layer.
