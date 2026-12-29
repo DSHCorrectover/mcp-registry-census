@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://daiku.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://daiku.ai/.well-known/oauth-protected-resource/mcp\", scope=\"browser\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://daishi.ai/mcp/studio",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://daishi.ai/.well-known/oauth-protected-resource/mcp/studio\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://daishi.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,19 +42,20 @@
   },
   {
    "url": "https://dandex.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
-   "status": 401,
+   "ts": "2026-12-28T01:43:25Z",
+   "status": 200,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://dandex.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
+   "v1": "no-mcp",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.darim.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://docs.darkfunnels.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +80,7 @@
   },
   {
    "url": "https://mcp.darkfunnels.ai/mcp?features=all",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.darkfunnels.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid email\"",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://app.databrush.ai/api/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://datacenterindex.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,19 +116,20 @@
   },
   {
    "url": "https://dataconnector.ai/api/mcp",
-   "ts": "2026-12-21T02:06:50Z",
-   "status": 403,
+   "ts": "2026-12-28T01:43:25Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "v1": "blocked-403",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://dataecho.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +141,7 @@
   },
   {
    "url": "https://mcp.dataforb2b.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +153,7 @@
   },
   {
    "url": "https://gateway.datagrout.ai/connect",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"DataGrout\", resource_metadata=\"https://gateway.datagrout.ai/.well-known/oauth-protected-resource/connect\", scope=\"mcp\"",
@@ -163,7 +165,7 @@
   },
   {
    "url": "https://mcp.datamerge.ai",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -176,7 +178,7 @@
   },
   {
    "url": "https://api-v3.dataparrot.ai/api/v3/data-parrot/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -188,32 +190,31 @@
   },
   {
    "url": "https://www.datareaktor.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
-   "auth": "ApiKey header=\"x-api-key\"",
+   "auth": "Bearer resource_metadata=\"https://www.datareaktor.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
    "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://datasnack.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
-   "status": 0,
+   "ts": "2026-12-28T01:43:25Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://datasnack.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://datasnack.ai/mcp/public",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://datephotos.ai/api/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://mcp.day-trade.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.day-trade.ai/.well-known/oauth-protected-resource/mcp\", scope=\"profile signals:read analyses:read analyses:run watchlists:read watchlists:write journal:read journal:write strategies:read analyst:ask scan:run coach:review webhooks:write\"",
@@ -249,7 +250,7 @@
   },
   {
    "url": "https://mcp.dayanak.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.dayanak.ai/.well-known/oauth-protected-resource/mcp\", scope=\"dayanak:oku dayanak:hesap dayanak:tools\"",
@@ -261,7 +262,7 @@
   },
   {
    "url": "https://www.dayora.ai/api/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Dayora\", resource_metadata=\"https://www.dayora.ai/.well-known/oauth-protected-resource/api/mcp\", scope=\"journal:read journal:write\"",
@@ -273,7 +274,7 @@
   },
   {
    "url": "https://api.daysaway.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -285,7 +286,7 @@
   },
   {
    "url": "https://api.daystruct.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://deal.ai/mcp",
-   "ts": "2026-12-21T02:06:50Z",
+   "ts": "2026-12-28T01:43:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", scope=\"shopping\", resource_metadata=\"https://deal.ai/.well-known/oauth-protected-resource/mcp\"",

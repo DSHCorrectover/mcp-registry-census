@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://fairagent.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.goodleads.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,20 +30,19 @@
   },
   {
    "url": "https://inite.club/api/mcp",
-   "ts": "2026-12-21T02:17:12Z",
-   "status": 200,
+   "ts": "2026-12-28T02:17:20Z",
+   "status": 403,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "v1": "blocked-403",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://8p5dmrjzl1.execute-api.eu-north-1.amazonaws.com/poc/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -56,7 +55,7 @@
   },
   {
    "url": "https://mcp.lity.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -69,7 +68,7 @@
   },
   {
    "url": "https://www.mdldm.club/api/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mdldm\", resource_metadata=\"https://www.mdldm.club/.well-known/oauth-protected-resource/api/mcp\", scope=\"grok-bots\"",
@@ -81,7 +80,7 @@
   },
   {
    "url": "https://parser.club/api/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -94,7 +93,7 @@
   },
   {
    "url": "https://pilotex.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -106,7 +105,7 @@
   },
   {
    "url": "https://mcp.savings.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -119,7 +118,7 @@
   },
   {
    "url": "https://members.mcp.savings.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://members.mcp.savings.club/.well-known/oauth-protected-resource/mcp\", scope=\"membership:read\"",
@@ -131,7 +130,7 @@
   },
   {
    "url": "https://www.thedinnertable.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -144,7 +143,7 @@
   },
   {
    "url": "https://api.vaper.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -157,7 +156,7 @@
   },
   {
    "url": "https://worldorder.club/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -169,7 +168,7 @@
   },
   {
    "url": "https://www.550wai.cn/mcp/cn",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.550wai.cn/.well-known/oauth-protected-resource/mcp/cn\", scope=\"mcp:read tasks:submit tasks:delete media:upload\"",
@@ -181,7 +180,7 @@
   },
   {
    "url": "https://www.550wai.cn/mcp/global",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.550wai.cn/.well-known/oauth-protected-resource/mcp/global\", scope=\"mcp:read tasks:submit tasks:delete media:upload\"",
@@ -193,7 +192,7 @@
   },
   {
    "url": "https://mcp.aigoes.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -206,7 +205,7 @@
   },
   {
    "url": "https://www.bioinformatics.com.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -219,7 +218,7 @@
   },
   {
    "url": "https://mcp.grapecity.com.cn/mcp/gcexcel",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -232,7 +231,7 @@
   },
   {
    "url": "https://mcp.grapecity.com.cn/mcp/spreadjs",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -245,7 +244,7 @@
   },
   {
    "url": "https://ai.ihaola.com.cn/api/mcp/haola-pe",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -258,7 +257,7 @@
   },
   {
    "url": "https://shizi-ai.com.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -271,7 +270,7 @@
   },
   {
    "url": "https://www.showdoc.com.cn/mcp.php",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -284,7 +283,7 @@
   },
   {
    "url": "https://soloteam.com.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -297,7 +296,7 @@
   },
   {
    "url": "https://www.tpool.com.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -310,7 +309,7 @@
   },
   {
    "url": "https://xiaozhaobao.com.cn/mcp",
-   "ts": "2026-12-21T02:17:12Z",
+   "ts": "2026-12-28T02:17:20Z",
    "status": 403,
    "sid": false,
    "auth": "",

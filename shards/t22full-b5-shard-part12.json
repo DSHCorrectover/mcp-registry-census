@@ -5,19 +5,20 @@
  "results": [
   {
    "url": "https://mcp.made.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
-   "status": 401,
+   "ts": "2026-12-28T02:04:45Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.made.app/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://magnt.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://magnt.app/.well-known/oauth-protected-resource/mcp\"",
@@ -29,7 +30,7 @@
   },
   {
    "url": "https://mahonia.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +43,7 @@
   },
   {
    "url": "https://mcp.mailcoach.app",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.mailcoach.app/.well-known/oauth-protected-resource\"",
@@ -54,7 +55,7 @@
   },
   {
    "url": "https://mailera.app/api/public/v1/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Mailera API key\"",
@@ -66,7 +67,7 @@
   },
   {
    "url": "https://mailera.app/api/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +79,7 @@
   },
   {
    "url": "https://mcp.mailsocket.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 410,
    "sid": false,
    "auth": "",
@@ -90,7 +91,7 @@
   },
   {
    "url": "https://my.mailstream.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +103,7 @@
   },
   {
    "url": "https://api.mailtea.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -114,7 +115,7 @@
   },
   {
    "url": "https://makefx.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -126,7 +127,7 @@
   },
   {
    "url": "https://makeroo.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -138,7 +139,7 @@
   },
   {
    "url": "https://malinois.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -150,7 +151,7 @@
   },
   {
    "url": "https://api.managebetcodes.app/v1/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -163,20 +164,20 @@
   },
   {
    "url": "https://mcp.manawa.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
-   "status": 200,
+   "ts": "2026-12-28T02:04:45Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message\r data: {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"pro",
-   "v1": "no-mcp",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.manilo.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.manilo.app/.well-known/oauth-protected-resource\"",
@@ -188,7 +189,7 @@
   },
   {
    "url": "https://mapledger.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -201,7 +202,7 @@
   },
   {
    "url": "https://marketframe.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://marketgenius.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://api.markwise.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://marselia.app/api/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -250,7 +251,7 @@
   },
   {
    "url": "https://mcp.mashop.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mashop-mcp\", error=\"invalid_token\", error_description=\"Provide an OAuth access token issued by mcp.mashop.app/oauth/token.\", resource_metadata=\"https://mcp.mashop.app/.well-known/oauth-protected-resource\"",
@@ -262,7 +263,7 @@
   },
   {
    "url": "https://api.mastheads.app/v1/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.mastheads.app/.well-known/oauth-protected-resource/v1/mcp\"",
@@ -274,7 +275,7 @@
   },
   {
    "url": "https://www.mathapex.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://mcp.maxworth.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.maxworth.app/.well-known/oauth-protected-resource\", scope=\"email profile\"",
@@ -298,7 +299,7 @@
   },
   {
    "url": "https://mcp-public.maxworth.app/mcp",
-   "ts": "2026-12-21T02:17:33Z",
+   "ts": "2026-12-28T02:04:45Z",
    "status": 200,
    "sid": false,
    "auth": "",

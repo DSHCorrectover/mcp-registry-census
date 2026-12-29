@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://adscove.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://adscove.com/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://adseezy.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://hostel-mcp.adserr.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.adskub.com",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://www.adspendspy.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://www.adspendspy.com/mcp-demo",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://mcp.adspirer.com/",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -89,7 +89,7 @@
   },
   {
    "url": "https://mcp.adspirer.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"adspirer\", scope=\"openid profile email mcp.full campaigns:read campaigns:write performance:read accounts:read\", resource_metadata=\"https://mcp.adspirer.com/.well-known/oauth-protected-resource/mcp\"",
@@ -101,7 +101,7 @@
   },
   {
    "url": "https://adsuploader.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://adsuploader.com/.well-known/oauth-protected-resource\"",
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://adswipefile.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://adswipefile.com/.well-known/oauth-protected-resource/api/mcp\", scope=\"mcp:read mcp:write\"",
@@ -125,19 +125,20 @@
   },
   {
    "url": "https://adtrendlab.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
-   "status": 401,
+   "ts": "2026-12-28T02:24:57Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://adtrendlab.com/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://www.aduanafacilandorra.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 308,
    "sid": false,
    "auth": "",
@@ -149,7 +150,7 @@
   },
   {
    "url": "https://advertiserleads.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -161,7 +162,7 @@
   },
   {
    "url": "https://adviserry.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -174,7 +175,7 @@
   },
   {
    "url": "https://mcp.advisorfinder.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -187,7 +188,7 @@
   },
   {
    "url": "https://mcp.advisoriq.com",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -199,7 +200,7 @@
   },
   {
    "url": "https://advisorn.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -212,7 +213,7 @@
   },
   {
    "url": "https://mcp.advisorppc.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"mcp\", resource_metadata=\"https://mcp.advisorppc.com/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:tools\"",
@@ -224,7 +225,7 @@
   },
   {
    "url": "https://api.advocatemcp.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://adwhispr.com/api/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://adwhispr.com/.well-known/oauth-protected-resource\"",
@@ -249,7 +250,7 @@
   },
   {
    "url": "https://revit-mcp.pages.dev/mcp/navisworks",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -261,7 +262,7 @@
   },
   {
    "url": "https://revit-mcp.pages.dev/mcp/revit",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -273,7 +274,7 @@
   },
   {
    "url": "https://app.aegeanbot.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -286,7 +287,7 @@
   },
   {
    "url": "https://api.aegeanintel.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -299,7 +300,7 @@
   },
   {
    "url": "https://aeoinspector.com/mcp",
-   "ts": "2026-12-21T02:17:51Z",
+   "ts": "2026-12-28T02:24:57Z",
    "status": 200,
    "sid": false,
    "auth": "",

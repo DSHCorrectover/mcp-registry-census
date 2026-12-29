@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.secondpage.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.secondpage.cc/.well-known/oauth-protected-resource/mcp\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.sendhq.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://siterender.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://smoothsign.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.squatch.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://api.ssearch.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -80,7 +80,7 @@
   },
   {
    "url": "https://mcp.tamloot.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.tamloot.cc/.well-known/oauth-protected-resource/mcp\"",
@@ -92,7 +92,7 @@
   },
   {
    "url": "https://thecolony.cc/mcp/",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -105,7 +105,7 @@
   },
   {
    "url": "https://ticktape.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://vibepost.cc/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"vibepost\", resource_metadata=\"https://vibepost.cc/.well-known/oauth-protected-resource/mcp\"",
@@ -130,7 +130,7 @@
   },
   {
    "url": "https://mcp.wealthos.cc",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.wealthos.cc/.well-known/oauth-protected-resource\"",
@@ -142,7 +142,7 @@
   },
   {
    "url": "https://lawncare.center/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -155,7 +155,7 @@
   },
   {
    "url": "https://mem.center/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://mylink.center/api/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mylink.center/api/mcp/.well-known/oauth-protected-resource\"",
@@ -179,7 +179,7 @@
   },
   {
    "url": "https://ostrov.center/api/public/v1/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -192,19 +192,20 @@
   },
   {
    "url": "https://pay.trustai.center/mcp",
-   "ts": "2026-12-21T02:21:42Z",
-   "status": 402,
+   "ts": "2026-12-28T02:14:52Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://ai.neytom.cfd/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -216,7 +217,7 @@
   },
   {
    "url": "https://mcp.1820.ch/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -229,7 +230,7 @@
   },
   {
    "url": "https://aarven.ch/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -241,7 +242,7 @@
   },
   {
    "url": "https://agentready.ch/api/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -254,7 +255,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/0700/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -267,7 +268,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/0700/sse",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -280,7 +281,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/companies/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -293,7 +294,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/executive/mcp",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -306,7 +307,7 @@
   },
   {
    "url": "https://api.antevo.ch/mcp/executive/sse",
-   "ts": "2026-12-21T02:21:42Z",
+   "ts": "2026-12-28T02:14:52Z",
    "status": 200,
    "sid": true,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://platform-api.viite.ai/api/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://platform-api.viite.ai/api/auth/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.villiers.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://mcp.vinano.ai/api/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.viralspin.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.viralspin.ai/.well-known/oauth-protected-resource\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://api.visarun.ai/api/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -67,7 +67,7 @@
   },
   {
    "url": "https://vishot.ai/api/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -79,55 +79,59 @@
   },
   {
    "url": "https://mcp.vistazo.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
-   "status": 401,
+   "ts": "2026-12-28T01:58:39Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"mcp.vistazo.ai\", resource_metadata=\"https://mcp.vistazo.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.visualdimension.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
-   "status": 401,
+   "ts": "2026-12-28T01:58:39Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", scope=\"openid\", resource_metadata=\"https://mcp.visualdimension.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.visualdimension.ai/mcp-apikey",
-   "ts": "2026-12-21T02:18:15Z",
-   "status": 401,
+   "ts": "2026-12-28T01:58:39Z",
+   "status": 0,
    "sid": false,
    "auth": "",
    "serverInfo": false,
+   "note": "ERR:URLError",
    "v1": "unreachable",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.visuary.ai/av",
-   "ts": "2026-12-21T02:18:15Z",
-   "status": 401,
+   "ts": "2026-12-28T01:58:39Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://mcp.visuary.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.viuz.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +143,7 @@
   },
   {
    "url": "https://mcp.vocallab.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +155,7 @@
   },
   {
    "url": "https://mcp.vocasa.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -164,7 +168,7 @@
   },
   {
    "url": "https://mcp.vocci.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer scope=\"profile offline_access email\", resource_metadata=\"https://mcp.vocci.ai/.well-known/oauth-protected-resource\"",
@@ -176,7 +180,7 @@
   },
   {
    "url": "https://api.voicecapture.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing bearer token\", resource_metadata=\"https://api.voicecapture.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -188,7 +192,7 @@
   },
   {
    "url": "https://mcp.hmsovereign.com/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.hmsovereign.com/.well-known/oauth-protected-resource/mcp\"",
@@ -200,7 +204,7 @@
   },
   {
    "url": "https://api.vokse.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.vokse.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -212,7 +216,7 @@
   },
   {
    "url": "https://app.vortexiq.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -224,7 +228,7 @@
   },
   {
    "url": "https://mcp.voxplo.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -236,7 +240,7 @@
   },
   {
    "url": "https://api.vruum.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://api.vruum.ai/.well-known/oauth-protected-resource\"",
@@ -248,7 +252,7 @@
   },
   {
    "url": "https://mcp.vuela.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer, realm=\"vuela-mcp\", as_uri=\"https://app.vuela.ai/.well-known/oauth-authorization-server\", resource=\"https://mcp.vuela.ai\", error=\"invalid_token\"",
@@ -260,7 +264,7 @@
   },
   {
    "url": "https://mcp.vulx.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.vulx.ai/.well-known/oauth-protected-resource/mcp\", scope=\"vulx:read vulx:scan offline_access\"",
@@ -272,7 +276,7 @@
   },
   {
    "url": "https://api.vynn.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -284,7 +288,7 @@
   },
   {
    "url": "https://mcp.vysion.ai/mcp",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -296,7 +300,7 @@
   },
   {
    "url": "https://waiter24.ai/mcp/kingpizza",
-   "ts": "2026-12-21T02:18:15Z",
+   "ts": "2026-12-28T01:58:39Z",
    "status": 403,
    "sid": false,
    "auth": "",

@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://mcp.shipeasy.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://app.shippp.ai/api/mcp/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.shippp.ai/api/auth/.well-known/oauth-protected-resource\"",
@@ -29,7 +29,7 @@
   },
   {
    "url": "https://mcp.shipstar.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://mcp.shiwake.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -53,7 +53,7 @@
   },
   {
    "url": "https://shopfetch.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://shorti.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://shorti.ai/mcp/me",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://shorti.ai/.well-known/oauth-protected-resource/mcp/me\", scope=\"shorti:read\"",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://shotclick.ai/api/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://api.shreddy.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -116,20 +116,19 @@
   },
   {
    "url": "https://mcp.shumi.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
-   "status": 200,
+   "ts": "2026-12-28T01:55:25Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer scope=\"shumi:read\", resource_metadata=\"https://mcp.shumi.ai/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
-   "v1": "no-mcp",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://shurco.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -142,7 +141,7 @@
   },
   {
    "url": "https://shuut.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -154,7 +153,7 @@
   },
   {
    "url": "https://shystudio.ai/app/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://shystudio-engine.fly.dev/api/mcp/resource\", scope=\"mcp\"",
@@ -166,7 +165,7 @@
   },
   {
    "url": "https://foodlog.sig.ai/api/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -179,7 +178,7 @@
   },
   {
    "url": "https://sightnote.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -191,7 +190,7 @@
   },
   {
    "url": "https://mcp.signal8.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -204,7 +203,7 @@
   },
   {
    "url": "https://signalharness.ai/api/agent/services/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 503,
    "sid": false,
    "auth": "",
@@ -216,7 +215,7 @@
   },
   {
    "url": "https://mcp.signalnodus.ai/",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -228,7 +227,7 @@
   },
   {
    "url": "https://countersign.signalry.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +240,7 @@
   },
   {
    "url": "https://countersign.signalry.ai/mcp?ref=mcp-registry",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -254,7 +253,7 @@
   },
   {
    "url": "https://docs.sikaru.ai/_mcp/server",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -266,7 +265,7 @@
   },
   {
    "url": "https://simpledock.ai/api/v1/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://simpledock.ai/.well-known/oauth-protected-resource\", scope=\"locations:read locations:write appointments:read appointments:receive appointments:write analytics:read\"",
@@ -278,7 +277,7 @@
   },
   {
    "url": "https://simplepages.ai/api/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Simplepages MCP\", resource_metadata=\"https://simplepages.ai/.well-known/oauth-protected-resource\"",
@@ -290,7 +289,7 @@
   },
   {
    "url": "https://api.simpleserve.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -302,7 +301,7 @@
   },
   {
    "url": "https://app.simplio3d.ai/mcp",
-   "ts": "2026-12-21T02:19:18Z",
+   "ts": "2026-12-28T01:55:25Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Simplio3D MCP\", resource_metadata=\"https://app.simplio3d.ai/.well-known/oauth-protected-resource\", scope=\"docs:read workspace:read projects:read assets:read materials:read configurator:read pricing:read forms:read workflows:read\"",

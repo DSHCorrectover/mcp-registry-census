@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.figa.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.flowfeed.cc",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://app.halite.cc/api/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://app.halite.cc/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.healthmcp.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://heatpulse.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.app.hiremike.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.app.hiremike.cc/.well-known/oauth-protected-resource\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://hlist.cc/api/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://hrva.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://mcp.hyperhuman.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://context.joules.cc/",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://deck.kadal.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -139,7 +139,7 @@
   },
   {
    "url": "https://store.kadal.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -151,7 +151,7 @@
   },
   {
    "url": "https://api.kreatix.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Kreatix\", resource_metadata=\"https://api.kreatix.cc/.well-known/oauth-protected-resource/mcp\", scope=\"kreatix\"",
@@ -163,7 +163,7 @@
   },
   {
    "url": "https://map-maker.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -175,19 +175,19 @@
   },
   {
    "url": "https://modly.cc/api/mcp",
-   "ts": "2026-12-21T02:21:29Z",
-   "status": 401,
+   "ts": "2026-12-28T02:14:38Z",
+   "status": 403,
    "sid": false,
-   "auth": "Bearer",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "v1": "blocked-403",
    "v2": "n/a",
-   "v4": "401-no-metadata",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.opendocs.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.opendocs.cc/.well-known/oauth-protected-resource/mcp\", scope=\"docs:read docs:write integrations workspace:admin offline_access\"",
@@ -199,7 +199,7 @@
   },
   {
    "url": "https://orionlabsone.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -211,20 +211,19 @@
   },
   {
    "url": "https://perfectclock.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
-   "status": 200,
+   "ts": "2026-12-28T02:14:38Z",
+   "status": 403,
    "sid": false,
    "auth": "",
    "serverInfo": false,
-   "note": "event: message data: {\"result\":{\"protocolVersion\":\"2025-06-1",
-   "v1": "no-mcp",
+   "v1": "blocked-403",
    "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://pipic.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -237,7 +236,7 @@
   },
   {
    "url": "https://placetobe.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -250,7 +249,7 @@
   },
   {
    "url": "https://api.prosp.cc/mcp-rpc",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -263,7 +262,7 @@
   },
   {
    "url": "https://builder.registrai.cc/api/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -275,7 +274,7 @@
   },
   {
    "url": "https://roboparts.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -287,7 +286,7 @@
   },
   {
    "url": "https://ai-deals.rockpool.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -299,7 +298,7 @@
   },
   {
    "url": "https://scopeai.cc/mcp",
-   "ts": "2026-12-21T02:21:29Z",
+   "ts": "2026-12-28T02:14:38Z",
    "status": 403,
    "sid": false,
    "auth": "",

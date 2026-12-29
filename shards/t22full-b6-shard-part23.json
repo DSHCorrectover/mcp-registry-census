@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://buscazap.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://mcp.cabrapi.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://captario.com.br/api/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://mcp.carpedia.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://mcp.carpedia.com.br/.well-known/oauth-protected-resource\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.cartena.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://www.casadoartesao.com.br/api/v1/agent/mcp/",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -79,7 +79,7 @@
   },
   {
    "url": "https://cervejabarata.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -91,7 +91,7 @@
   },
   {
    "url": "https://api.cleanfin.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.cleanfin.com.br/.well-known/oauth-protected-resource/mcp\", scope=\"mcp:leitura\"",
@@ -103,20 +103,19 @@
   },
   {
    "url": "https://mcp.datamarket.cnovatech.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
-   "status": 0,
+   "ts": "2026-12-28T02:12:59Z",
+   "status": 401,
    "sid": false,
-   "auth": "",
+   "auth": "Bearer resource_metadata=\"https://mcp.datamarket.cnovatech.com.br/.well-known/oauth-protected-resource/mcp\"",
    "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
+   "v1": "proper-auth-challenge",
    "v2": "n/a",
-   "v4": "n/a",
+   "v4": "rfc9728-posed",
    "v6": "https-ok"
   },
   {
    "url": "https://cnpjcompleto.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -128,7 +127,7 @@
   },
   {
    "url": "https://codeatlas.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -140,7 +139,7 @@
   },
   {
    "url": "https://www.criptonoticias.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 429,
    "sid": false,
    "auth": "",
@@ -152,7 +151,7 @@
   },
   {
    "url": "https://csolar.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -164,7 +163,7 @@
   },
   {
    "url": "https://commerce.designmaster.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -177,7 +176,7 @@
   },
   {
    "url": "https://doutorchamada.com.br/api/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -190,7 +189,7 @@
   },
   {
    "url": "https://mcp.drmaisvida.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -202,7 +201,7 @@
   },
   {
    "url": "https://elden.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://elden.com.br/.well-known/oauth-protected-resource\"",
@@ -214,7 +213,7 @@
   },
   {
    "url": "https://ementai.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"ementai\", resource_metadata=\"https://ementai.com.br/.well-known/oauth-protected-resource\"",
@@ -226,7 +225,7 @@
   },
   {
    "url": "https://emissaoja.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -239,7 +238,7 @@
   },
   {
    "url": "https://erp.erppro.com.br/api/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -251,7 +250,7 @@
   },
   {
    "url": "https://www.escoladeradio.com.br/api/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -264,7 +263,7 @@
   },
   {
    "url": "https://mcp.felku.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.felku.com.br/.well-known/oauth-protected-resource/mcp\"",
@@ -276,7 +275,7 @@
   },
   {
    "url": "https://finjabs.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -289,7 +288,7 @@
   },
   {
    "url": "https://api.fipex.com.br/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +300,7 @@
   },
   {
    "url": "https://www.foxnfe.com.br/api/v1/mcp",
-   "ts": "2026-12-21T02:19:30Z",
+   "ts": "2026-12-28T02:12:59Z",
    "status": 403,
    "sid": false,
    "auth": "",

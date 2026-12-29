@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.pitchboost.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://pixeldojo.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"pixeldojo-mcp\", resource_metadata=\"https://pixeldojo.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://api.pixelengine.ai/functions/v1/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"pixel-engine\", error=\"invalid_token\", error_description=\"Missing or invalid Authorization header. Expected: Bearer <api_key>\", resource_metadata=\"https://api.pixelengine.ai/functions/v1/mcp/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://pixeloa.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://plainvoice.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Plainvoice MCP\", resource_metadata=\"https://plainvoice.ai/.well-known/oauth-protected-resource\", scope=\"rewrite\"",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://planetrack.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.playdrop.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://mcp.plcs.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://mcp.plcs.ai/.well-known/oauth-protected-resource\"",
@@ -102,7 +102,7 @@
   },
   {
    "url": "https://plero.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"No authorization provided\", resource_metadata=\"https://plero.ai/.well-known/oauth-protected-resource\"",
@@ -114,7 +114,7 @@
   },
   {
    "url": "https://plith.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -127,7 +127,7 @@
   },
   {
    "url": "https://plith.ai/api/mcp/rigor",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -140,7 +140,7 @@
   },
   {
    "url": "https://api.plori.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.plori.ai/.well-known/oauth-protected-resource/mcp\"",
@@ -152,19 +152,20 @@
   },
   {
    "url": "https://mcp.ploti.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
-   "status": 401,
+   "ts": "2026-12-28T01:52:38Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer realm=\"ploti-mcp\", resource_metadata=\"https://mcp.ploti.ai/.well-known/oauth-protected-resource\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://plugmcp.ai/mcp-server",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -176,7 +177,7 @@
   },
   {
    "url": "https://plyto.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -189,7 +190,7 @@
   },
   {
    "url": "https://pocketdrives.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -201,7 +202,7 @@
   },
   {
    "url": "https://mcp.podshare.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -213,7 +214,7 @@
   },
   {
    "url": "https://point11.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://point11.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -225,7 +226,7 @@
   },
   {
    "url": "https://point11.ai/api/mcp?products={products}",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://point11.ai/.well-known/oauth-protected-resource/api/mcp\"",
@@ -237,7 +238,7 @@
   },
   {
    "url": "https://polargate.ai/api/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -250,7 +251,7 @@
   },
   {
    "url": "https://polemia.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -263,7 +264,7 @@
   },
   {
    "url": "https://polskaszkola.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -276,7 +277,7 @@
   },
   {
    "url": "https://api.{region}.poly.ai/builder-mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -289,7 +290,7 @@
   },
   {
    "url": "https://docs.poly.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
+   "ts": "2026-12-28T01:52:38Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -302,14 +303,15 @@
   },
   {
    "url": "https://mcp.pomerado.ai/mcp",
-   "ts": "2026-12-21T02:16:41Z",
-   "status": 401,
+   "ts": "2026-12-28T01:52:38Z",
+   "status": 0,
    "sid": false,
-   "auth": "Bearer resource_metadata=\"https://mcp.pomerado.ai/.well-known/oauth-protected-resource/mcp\"",
+   "auth": "",
    "serverInfo": false,
-   "v1": "proper-auth-challenge",
+   "note": "ERR:URLError",
+   "v1": "unreachable",
    "v2": "n/a",
-   "v4": "rfc9728-posed",
+   "v4": "n/a",
    "v6": "https-ok"
   }
  ]

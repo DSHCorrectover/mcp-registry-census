@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://app.liftchat.app/api/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.liftchat.app/api/.well-known/oauth-protected-resource\", scope=\"read write\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://lightgen.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://my.lilysecurity.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://my.lilysecurity.app/.well-known/oauth-protected-resource\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://limonene.app/api/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"store:read\", resource_metadata=\"https://limonene.app/.well-known/oauth-protected-resource/api/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://mcp.linear.app/sse",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 404,
    "sid": false,
    "auth": "",
@@ -66,7 +66,7 @@
   },
   {
    "url": "https://mcp.linear.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp\", scope=\"read write\"",
@@ -78,7 +78,7 @@
   },
   {
    "url": "https://mcp.linear.app/mcp/readonly",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp/readonly\", scope=\"read write\"",
@@ -90,7 +90,7 @@
   },
   {
    "url": "https://lingard.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://www.linkgpt.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://www.linkgpt.app/.well-known/oauth-protected-resource/mcp\", scope=\"linkgpt\"",
@@ -115,7 +115,7 @@
   },
   {
    "url": "https://liqflow.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://liquidvision.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -141,7 +141,7 @@
   },
   {
    "url": "https://mcp.listenbox.app/",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -154,7 +154,7 @@
   },
   {
    "url": "https://mcp.listenbox.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -167,7 +167,7 @@
   },
   {
    "url": "https://mcp.listentosadhu.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -180,7 +180,7 @@
   },
   {
    "url": "https://mcp.listspace.app",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"Listspace MCP\", scope=\"listspace:read listspace:write\", resource_metadata=\"https://mcp.listspace.app/.well-known/oauth-protected-resource\"",
@@ -192,7 +192,7 @@
   },
   {
    "url": "https://respite-api.liveintently.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -204,7 +204,7 @@
   },
   {
    "url": "https://livtakt.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://livtakt.app/.well-known/oauth-protected-resource\"",
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://lizt.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://lizt.app/.well-known/oauth-protected-resource/mcp\", scope=\"lists\"",
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://mcp.llmaudit.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -241,7 +241,7 @@
   },
   {
    "url": "https://api.loan-it.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://localcmd.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Authentication required\", resource_metadata=\"https://localcmd.app/.well-known/oauth-protected-resource/mcp\", scope=\"devices:read sessions:manage files:read files:write commands:execute processes:control localhost:access\"",
@@ -265,7 +265,7 @@
   },
   {
    "url": "https://localhum.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://mcp.locize.app",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://mcp.locize.app\", resource_metadata=\"https://mcp.locize.app/.well-known/oauth-protected-resource\"",
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://mcp.lonepair.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -301,7 +301,7 @@
   },
   {
    "url": "https://longbook.app/mcp",
-   "ts": "2026-12-21T02:17:18Z",
+   "ts": "2026-12-28T02:04:41Z",
    "status": 403,
    "sid": false,
    "auth": "",

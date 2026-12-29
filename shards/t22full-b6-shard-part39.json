@@ -5,7 +5,7 @@
  "results": [
   {
    "url": "https://api.vetari.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.vetari.ch/.well-known/oauth-protected-resource\"",
@@ -17,7 +17,7 @@
   },
   {
    "url": "https://mcp.vidit.ch/mcp/r",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": true,
    "auth": "",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://icloud.mcp.visin.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"icloud\", resource_metadata=\"https://icloud.mcp.visin.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -42,7 +42,7 @@
   },
   {
    "url": "https://padi.mcp.visin.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"padi\", resource_metadata=\"https://padi.mcp.visin.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -54,7 +54,7 @@
   },
   {
    "url": "https://suunto.mcp.visin.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"suunto\", resource_metadata=\"https://suunto.mcp.visin.ch/.well-known/oauth-protected-resource/mcp\"",
@@ -66,19 +66,20 @@
   },
   {
    "url": "https://mcp.was-ist-mcp.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
-   "status": 503,
-   "sid": false,
+   "ts": "2026-12-28T02:15:33Z",
+   "status": 200,
+   "sid": true,
    "auth": "",
    "serverInfo": false,
-   "v1": "unreachable",
-   "v2": "n/a",
+   "note": "event: message\r data: {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"pro",
+   "v1": "no-mcp",
+   "v2": "session-bound",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://mcp.wejob.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -91,7 +92,7 @@
   },
   {
    "url": "https://mcp.yesbusiness.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -103,7 +104,7 @@
   },
   {
    "url": "https://zenarion.ch/api/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 403,
    "sid": false,
    "auth": "",
@@ -115,7 +116,7 @@
   },
   {
    "url": "https://app.zeno-works.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -128,7 +129,7 @@
   },
   {
    "url": "https://app.zitli.ch/api/zitli/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://app.zitli.ch/.well-known/oauth-protected-resource/api/zitli/mcp\"",
@@ -140,7 +141,7 @@
   },
   {
    "url": "https://zuerstzuhause.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -153,7 +154,7 @@
   },
   {
    "url": "https://zuerstzuhause.ch/mcp/konto",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer realm=\"https://zuerstzuhause.ch\", resource_metadata=\"https://zuerstzuhause.ch/.well-known/oauth-protected-resource/mcp/konto\"",
@@ -165,7 +166,7 @@
   },
   {
    "url": "https://mcp.zzd.ch/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -178,7 +179,7 @@
   },
   {
    "url": "https://orbit.channel/api/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -191,7 +192,7 @@
   },
   {
    "url": "https://1233.chat/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 405,
    "sid": false,
    "auth": "",
@@ -203,7 +204,7 @@
   },
   {
    "url": "https://mcp.airys.chat/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"mcp:read\", resource_metadata=\"https://mcp.airys.chat/.well-known/oauth-protected-resource\"",
@@ -215,7 +216,7 @@
   },
   {
    "url": "https://www.askli.chat/api/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", scope=\"profile\", resource_metadata=\"https://www.askli.chat/.well-known/oauth-protected-resource/api/mcp\"",
@@ -227,7 +228,7 @@
   },
   {
    "url": "https://avva.chat/mcp-catalog",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -240,7 +241,7 @@
   },
   {
    "url": "https://mcp.avva.chat/mcp-catalog",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 200,
    "sid": false,
    "auth": "",
@@ -253,20 +254,20 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/books",
-   "ts": "2026-12-21T02:22:22Z",
-   "status": 0,
+   "ts": "2026-12-28T02:15:33Z",
+   "status": 200,
    "sid": false,
    "auth": "",
-   "serverInfo": false,
-   "note": "ERR:URLError",
-   "v1": "unreachable",
-   "v2": "n/a",
+   "serverInfo": true,
+   "err": null,
+   "v1": "exposure",
+   "v2": "no-session-binding(exposure,MAY)",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.conecto.chat/mcp/calendar",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 0,
    "sid": false,
    "auth": "",
@@ -279,7 +280,7 @@
   },
   {
    "url": "https://api.conecto.chat/v1/mcp",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 401,
    "sid": false,
    "auth": "Bearer resource_metadata=\"https://api.conecto.chat/.well-known/oauth-protected-resource/v1/mcp\", scope=\"tools\"",
@@ -291,20 +292,20 @@
   },
   {
    "url": "https://api.conecto.chat/mcp/crm",
-   "ts": "2026-12-21T02:22:22Z",
-   "status": 200,
+   "ts": "2026-12-28T02:15:33Z",
+   "status": 0,
    "sid": false,
    "auth": "",
-   "serverInfo": true,
-   "err": null,
-   "v1": "exposure",
-   "v2": "no-session-binding(exposure,MAY)",
+   "serverInfo": false,
+   "note": "ERR:URLError",
+   "v1": "unreachable",
+   "v2": "n/a",
    "v4": "n/a",
    "v6": "https-ok"
   },
   {
    "url": "https://api.conecto.chat/mcp/esign",
-   "ts": "2026-12-21T02:22:22Z",
+   "ts": "2026-12-28T02:15:33Z",
    "status": 0,
    "sid": false,
    "auth": "",
