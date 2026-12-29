@@ -112,3 +112,7 @@ Third consecutive weekly full-universe re-judgment (registration 202611240000004
 - Delta vs T0 = **1,572 verdict changes (24.5% over 27 days)**. Weekly series: 12-08 1,398/14d (21.8%) → 12-14 1,445/20d (22.5%) → 12-21 1,572/27d (24.5%).
 - Reach face: unreachable 1,936 → 1,134 (dominant transition unreachable→blocked-403, n=877); exposure 1,173 → 1,217, anon rate 36.7% → **37.8%** (Wilson 95% CI [36.2%, 39.5%]); drift (no-mcp) rate 13.2% → **12.7%**.
 - Artifacts: `results/delta-t22-20261221.json` + `results/verdicts-t0-t22-20261221.jsonl`; prior weekly verdict files stay frozen (time-series per-week snapshots); data-lock re-pinned via `tools/manifest-rebuild-1221.py` (single latest pin per file).
+
+---
+
+**Want an independent verdict on your agent's actions?** [Open an Audit Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=audit-request.yml) or a [Data Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=data-request.yml) — offline-replayable evidence packs, no opinions. First-time audit requests are free while the registry is in beta.
