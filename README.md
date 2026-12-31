@@ -116,3 +116,7 @@ Third consecutive weekly full-universe re-judgment (registration 202611240000004
 ---
 
 **Want an independent verdict on your agent's actions?** [Open an Audit Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=audit-request.yml) or a [Data Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=data-request.yml) — offline-replayable evidence packs, no opinions. First-time audit requests are free while the registry is in beta.
+
+## Commercial licensing
+
+This repo carries the weekly-updated public snapshot. Exclusive snapshot licenses, the full 42,163-server survey supply, the 229,827-vector ECR verdict library, and DOI-anchored divergence baselines (Ed25511/PQC) are available under commercial terms: [Buy Sheet](https://correctover.pages.dev/buy-sheet).
