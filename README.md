@@ -119,4 +119,4 @@ Third consecutive weekly full-universe re-judgment (registration 202611240000004
 
 ## Commercial licensing
 
-This repo carries the weekly-updated public snapshot. Exclusive snapshot licenses, the full 42,163-server survey supply, the 229,827-vector ECR verdict library, and DOI-anchored divergence baselines (Ed25511/PQC) are available under commercial terms: [Buy Sheet](https://correctover.pages.dev/buy-sheet).
+This repo carries the weekly-updated public snapshot. Exclusive snapshot licenses, the full 42,163-server survey supply, the 229,827-vector ECR verdict library, and DOI-anchored divergence baselines (Ed25519/PQC) are available under commercial terms: [Buy Sheet](https://correctover.pages.dev/buy-sheet).
